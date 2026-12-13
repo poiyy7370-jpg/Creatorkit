@@ -1,6 +1,25 @@
+
+import type { Metadata } from "next";
 import ToolSearch from "@/components/ToolSearch";
 import ToolCard from "@/components/ToolCard";
-import { tools } from "@/lib/tools";
+import { tools, site } from "@/lib/tools";
+
+export const metadata: Metadata = {
+  title: "Free Online Tools for Content Creators",
+  description:
+    "Use free online tools for YouTube, Instagram, TikTok and digital marketing. Create hashtags, thumbnails, QR codes and more with CreatorKit.",
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    siteName: site.name,
+    title: "Free Online Tools for Content Creators | CreatorKit",
+    description:
+      "Explore free browser-based tools for content creators and digital marketers.",
+    url: site.url,
+    type: "website",
+  },
+};
 
 export default function Home() {
   return (

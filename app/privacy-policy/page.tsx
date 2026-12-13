@@ -1,9 +1,23 @@
+
 import type { Metadata } from "next";
 import Link from "next/link";
+import { site } from "@/lib/tools";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy",
-  description: "Learn how CreatorKit handles information, files, cookies and privacy.",
+  title: "Privacy Policy | CreatorKit",
+  description:
+    "Read CreatorKit's Privacy Policy to understand how website information, cookies, advertising, image and video processing, and third-party services are handled.",
+  alternates: {
+    canonical: "/privacy-policy",
+  },
+  openGraph: {
+    siteName: site.name,
+    title: "Privacy Policy | CreatorKit",
+    description:
+      "Learn how CreatorKit handles privacy, technical information, cookies, advertising and browser-based tools.",
+    url: `${site.url.replace(/\/+$/, "")}/privacy-policy`,
+    type: "website",
+  },
 };
 
 export default function PrivacyPolicyPage() {
@@ -18,7 +32,7 @@ export default function PrivacyPolicyPage() {
             Privacy <span className="gold-text">Policy</span>
           </h1>
           <p className="text-slate-400">
-            Last updated: November 14, 2026
+            Last updated: December 12, 2026
           </p>
         </div>
 
@@ -114,9 +128,13 @@ export default function PrivacyPolicyPage() {
           <h2 className="mb-4 text-2xl font-bold text-white">Contact</h2>
           <p className="leading-8 text-slate-300">
             CreatorKit is a product by MZ Digital Marketing.
-           For privacy-related questions, contact us at creatorkit.support@gmail.com.
+            For privacy-related questions, contact us at
+            creatorkit.support@gmail.com.
           </p>
-          <Link href="/contact" className="mt-4 inline-block text-amber-400 hover:underline">
+          <Link
+            href="/contact"
+            className="mt-4 inline-block text-amber-400 hover:underline"
+          >
             Visit Contact Us
           </Link>
         </section>

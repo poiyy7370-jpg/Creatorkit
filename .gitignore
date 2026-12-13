@@ -1,3 +1,6 @@
 .next
 node_modules
 .env.local
+
+.vs/
+lib/tools.ts.backup

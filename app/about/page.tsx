@@ -1,10 +1,23 @@
+
 import Link from "next/link";
 import type { Metadata } from "next";
+import { site } from "@/lib/tools";
 
 export const metadata: Metadata = {
-  title: "About Us",
+  title: "About CreatorKit | MZ Digital Marketing",
   description:
-    "Learn about CreatorKit, a digital tools platform by MZ Digital Marketing, offering practical tools for creators and marketers.",
+    "Learn about CreatorKit, a digital tools platform by MZ Digital Marketing. Discover our mission, tools and commitment to helping creators and digital marketers.",
+  alternates: {
+    canonical: "/about",
+  },
+  openGraph: {
+    siteName: site.name,
+    title: "About CreatorKit | MZ Digital Marketing",
+    description:
+      "Learn about CreatorKit, our mission and the digital tools we build for creators and marketers.",
+    url: `${site.url.replace(/\/+$/, "")}/about`,
+    type: "website",
+  },
 };
 
 export default function AboutPage() {

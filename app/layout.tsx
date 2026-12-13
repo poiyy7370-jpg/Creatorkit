@@ -1,3 +1,4 @@
+
 import "./globals.css";
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -18,6 +19,7 @@ export const metadata: Metadata = {
     title: `${site.name} – ${site.tagline}`,
     description:
       "Free browser-based tools for content creators and digital marketers.",
+    url: site.url,
     type: "website",
   },
 };
@@ -146,6 +148,14 @@ export default function RootLayout({
 
                   <Link href="/privacy-policy" className="hover:text-amber-400">
                     Privacy Policy
+                  </Link>
+
+                  <Link href="/terms" className="hover:text-amber-400">
+                    Terms & Conditions
+                  </Link>
+
+                  <Link href="/disclaimer" className="hover:text-amber-400">
+                    Disclaimer
                   </Link>
                 </div>
 

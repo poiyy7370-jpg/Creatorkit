@@ -1,6 +1,7 @@
+
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { tools } from "@/lib/tools";
+import { tools, site } from "@/lib/tools";
 import AdSlot from "@/components/AdSlot";
 import WordCounter from "@/components/tools/WordCounter";
 import CharacterCounter from "@/components/tools/CharacterCounter";
@@ -43,21 +44,29 @@ export function generateMetadata({
   params: { slug: string };
 }): Metadata {
   const t = tools.find((x) => x.slug === params.slug);
+
   if (!t) return {};
 
-  const title = t.seoTitle;
-  const description = t.metaDescription;
-  const canonical = `https://creatorkit-three.vercel.app/tools/${t.slug}`;
+  const title = t.seoTitle || `${t.name} - Free Online Tool`;
+  const description =
+    t.metaDescription ||
+    t.description ||
+    `Use CreatorKit's free ${t.name} online tool. Simple and easy-to-use tools for content creators.`;
+
+  const baseUrl = site.url.replace(/\/+$/, "");
+  const canonical = `${baseUrl}/tools/${t.slug}`;
 
   return {
     title,
     description,
-    alternates: { canonical },
+    alternates: {
+      canonical,
+    },
     openGraph: {
+      siteName: site.name,
       title,
       description,
       url: canonical,
-      siteName: "CreatorKit",
       type: "website",
     },
     twitter: {
@@ -104,17 +113,20 @@ export default function ToolPage({
         </h2>
 
         <ol className="list-decimal space-y-2 pl-6 text-slate-600 dark:text-slate-400">
-         {(t.howToUse ?? []).map((step, index) => (
-  <li key={index}>{step}</li>
-))}
+          {(t.howToUse ?? []).map((step, index) => (
+            <li key={index}>{step}</li>
+          ))}
         </ol>
 
         <h2 className="text-2xl font-bold">
           Frequently Asked Questions
         </h2>
 
-       {(t.faqs ?? []).map((faq, index) => (
-          <div key={index} className="border-b border-slate-200 py-4 dark:border-slate-700">
+        {(t.faqs ?? []).map((faq, index) => (
+          <div
+            key={index}
+            className="border-b border-slate-200 py-4 dark:border-slate-700"
+          >
             <h3 className="font-semibold">{faq.question}</h3>
             <p className="mt-2 text-slate-600 dark:text-slate-400">
               {faq.answer}

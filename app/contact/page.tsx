@@ -1,10 +1,23 @@
+
 import type { Metadata } from "next";
 import Link from "next/link";
+import { site } from "@/lib/tools";
 
 export const metadata: Metadata = {
-  title: "Contact Us",
+  title: "Contact CreatorKit | Support & Business Inquiries",
   description:
-    "Get in touch with CreatorKit for questions, feedback and support.",
+    "Contact CreatorKit for questions, feedback, technical support or business inquiries. Reach the MZ Digital Marketing team through our official email.",
+  alternates: {
+    canonical: "/contact",
+  },
+  openGraph: {
+    siteName: site.name,
+    title: "Contact CreatorKit | Support & Business Inquiries",
+    description:
+      "Get in touch with CreatorKit for support, feedback and business inquiries.",
+    url: `${site.url.replace(/\/+$/, "")}/contact`,
+    type: "website",
+  },
 };
 
 export default function ContactPage() {

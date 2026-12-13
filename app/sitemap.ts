@@ -1,3 +1,4 @@
+
 import type { MetadataRoute } from "next";
 import { tools, site } from "@/lib/tools";
 
@@ -8,6 +9,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/about",
     "/contact",
     "/privacy-policy",
+    "/terms",
+    "/disclaimer",
     ...tools.map((tool) => `/tools/${tool.slug}`),
   ];
 
