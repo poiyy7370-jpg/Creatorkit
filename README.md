@@ -12,7 +12,7 @@ Run `npm run build` before deploying.
 Push the branch to GitHub and deploy it through Vercel. Set `NEXT_PUBLIC_SITE_URL` to the canonical production URL.
 
 ## Advertising
-`components/AdSlot.tsx` renders nothing until `NEXT_PUBLIC_ADS_ENABLED=true`. Do not enable ad slots until the AdSense account and site are approved and the ad placements have been reviewed.
+`components/AdSlot.tsx` renders nothing until `NEXT_PUBLIC_ADS_ENABLED=true`. Keep ad slots disabled until the AdSense account and site are approved and real ad-unit configuration is available. Empty ad containers are intentionally not displayed.
 
 ## Analytics and privacy
 Optional Google Analytics 4 support is available through `NEXT_PUBLIC_GA_ID`. Leave it blank until a real measurement ID is available. When configured, the analytics script loads only after a visitor allows optional analytics in the privacy notice. Visitors can reopen Privacy settings from the bottom-left corner.
