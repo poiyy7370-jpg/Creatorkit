@@ -4,24 +4,7 @@ export type ToolGuide = {
   workflow: string[];
   qualityTips: string[];
   limitations: string;
-  example: string;,
-
-  "image-pdf-to-text": {
-    overview: "OCR (optical character recognition) identifies printed characters in an image or scanned PDF and turns them into editable text. The source scan strongly affects the result, so document preparation and proofreading are important parts of the workflow.",
-    bestFor: ["Extracting text from scanned notes and printed pages", "Making image-based PDF content searchable and editable", "Preparing text for later editing or quotation"],
-    workflow: ["Use a sharp, well-lit image or a clear PDF scan.", "Choose the correct recognition language before starting.", "Wait for each PDF page to be processed.", "Review line breaks, punctuation, names and numbers.", "Copy or download the corrected text."],
-    qualityTips: ["Prefer straight, high-resolution scans with strong contrast.", "Keep the whole page visible and avoid shadows over text.", "Select the document's actual language; mixed-language pages may need manual correction.", "Proofread tables, columns, handwriting and special characters carefully."],
-    limitations: "OCR is not perfect and may misread handwriting, decorative fonts, low-contrast text, tables or complex layouts. The OCR engine and language data are downloaded from a public CDN on first use; recognition itself runs in the browser.",
-    example: "A student can select a clear scan of printed class notes, choose English or Urdu recognition, and download the extracted text for editing."
-  },
-  "image-pdf-converter": {
-    overview: "Image-to-PDF conversion places each selected image on its own PDF page. PDF-to-image conversion renders each document page into a raster image. Output resolution and compression affect file size and visual detail.",
-    bestFor: ["Combining document photos into one shareable PDF", "Creating image copies of PDF pages", "Preparing page images for presentations or visual review"],
-    workflow: ["Select the images in the order you want them to appear in the PDF.", "Choose an appropriate image quality and create the PDF.", "For PDF export, select the source document and output format.", "Choose a rendering resolution that suits your intended use.", "Preview the pages and download the results."],
-    qualityTips: ["Use original images rather than screenshots of already compressed images.", "Choose PNG for crisp text and diagrams; JPG can reduce file size for photographs.", "Use a higher render scale when fine print needs to remain legible.", "Keep the original PDF because exported images are raster copies, not editable document text."],
-    limitations: "Very large PDFs and high-resolution exports can use substantial browser memory. PDF pages become images and may no longer contain selectable text. Conversion libraries are loaded from a public CDN when needed.",
-    example: "A user can combine several photographed pages into one PDF, or export a selected PDF as separate PNG pages for use in a slide deck."
-  },
+  example: string;
 };
 
 export const toolGuides: Record<string, ToolGuide> = {
@@ -128,5 +111,22 @@ export const toolGuides: Record<string, ToolGuide> = {
     qualityTips: ["Avoid excessive sharpening, saturation or contrast.", "Check skin tones and fine details at normal size.", "Keep an unedited copy so that you can return to the original."],
     limitations: "The current feature provides visual effects and image adjustments; it is not a guarantee of true AI reconstruction or recovery of missing detail. Results vary by image.",
     example: "A creator can compare a subtle contrast adjustment with the original photo and choose the version that preserves important details."
-  }
+  },
+
+  "image-pdf-to-text": {
+    overview: "OCR (optical character recognition) identifies printed characters in an image or scanned PDF and turns them into editable text. The source scan strongly affects the result, so document preparation and proofreading are important parts of the workflow.",
+    bestFor: ["Extracting text from scanned notes and printed pages", "Making image-based PDF content searchable and editable", "Preparing text for later editing or quotation"],
+    workflow: ["Use a sharp, well-lit image or a clear PDF scan.", "Choose the correct recognition language before starting.", "Wait for each PDF page to be processed.", "Review line breaks, punctuation, names and numbers.", "Copy or download the corrected text."],
+    qualityTips: ["Prefer straight, high-resolution scans with strong contrast.", "Keep the whole page visible and avoid shadows over text.", "Select the document's actual language; mixed-language pages may need manual correction.", "Proofread tables, columns, handwriting and special characters carefully."],
+    limitations: "OCR is not perfect and may misread handwriting, decorative fonts, low-contrast text, tables or complex layouts. The OCR engine and language data are downloaded from a public CDN on first use; recognition itself runs in the browser.",
+    example: "A user can select a clear scan, choose English or Urdu recognition, and download the extracted text for editing."
+  },
+  "image-pdf-converter": {
+    overview: "Image-to-PDF conversion places each selected image on its own PDF page. PDF-to-image conversion renders each document page into a raster image. Output resolution and compression affect file size and visual detail.",
+    bestFor: ["Combining document photos into one shareable PDF", "Creating image copies of PDF pages", "Preparing page images for presentations or visual review"],
+    workflow: ["Select the images in the order you want them to appear in the PDF.", "Choose an appropriate image quality and create the PDF.", "For PDF export, select the source document and output format.", "Choose a rendering resolution that suits your intended use.", "Preview the pages and download the results."],
+    qualityTips: ["Use original images rather than screenshots of already compressed images.", "Choose PNG for crisp text and diagrams; JPG can reduce file size for photographs.", "Use a higher render scale when fine print needs to remain legible.", "Keep the original PDF because exported images are raster copies, not editable document text."],
+    limitations: "Very large PDFs and high-resolution exports can use substantial browser memory. PDF pages become images and may no longer contain selectable text. Conversion libraries are loaded from a public CDN when needed.",
+    example: "A user can combine several photographed pages into one PDF, or export a PDF as separate PNG pages."
+  },
 };
