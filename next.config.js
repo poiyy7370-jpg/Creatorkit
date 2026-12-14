@@ -24,12 +24,6 @@ const nextConfig = {
           },
         ],
       },
-      {
-        source: "/:path*.(jpg|jpeg|png|webp|avif|svg|ico)",
-        headers: [
-          { key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" },
-        ],
-      },
     ];
   },
 };
