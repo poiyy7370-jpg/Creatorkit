@@ -22,7 +22,8 @@ export default function VideoToShorts() {
   const [file, setFile] = useState<File | null>(null);
   const [previewUrl, setPreviewUrl] = useState("");
   const [duration, setDuration] = useState("30");
-  const [shortCount, setShortCount] = useState("3");\n  const [framing, setFraming] = useState<"fill"|"fit">("fill");
+  const [shortCount, setShortCount] = useState("3");
+  const [framing, setFraming] = useState<"fill"|"fit">("fill");
   const [videoDuration, setVideoDuration] = useState(0);
   const [highlights, setHighlights] = useState<Highlight[]>([]);
   const [outputs, setOutputs] = useState<ShortOutput[]>([]);
