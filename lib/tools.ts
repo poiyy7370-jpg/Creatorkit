@@ -314,10 +314,10 @@ export const tools: Tool[] = [
     slug: "qr-code-generator",
     name: "QR Code Generator",
     category: "Image",
-    description: "Make a QR code from any text or URL and download it as PNG.",
-    seoTitle: "Free QR Code Generator Online | CreatorKit",
-    metaDescription: "Create QR codes from text or URLs and download them as PNG images using this free QR code generator.",
-    content: "CreatorKit QR Code Generator lets you turn text or website URLs into QR code images. QR codes make it easier for people to access a link or read information by scanning the code with a compatible device. Create a code for websites, contact information, promotions or other text-based uses and download it as a PNG image.",
+    description: "Create a customizable QR code from text or a website URL and download it as a PNG.",
+    seoTitle: "Free QR Code Generator Online – Custom PNG | CreatorKit",
+    metaDescription: "Create a free QR code from any text or URL. Customize its size, colors and error correction, then download a PNG ready to test and share.",
+    content: "Use CreatorKit's free QR code generator to turn a website address or plain text into a scannable QR code image. Enter the exact content, choose an output size, set the code and background colors, and select an error-correction level before generating the PNG. This is a static QR code: the destination or encoded text is fixed when you create it, so changing a web page later will not change the code. You can use a QR image on a flyer, event poster, menu, presentation, product insert or digital screen. Before printing or sharing it, scan the downloaded image with a phone camera and confirm that it opens the right destination.
     howToUse: [
       "Open the QR Code Generator.",
       "Enter a website URL or text.",
@@ -327,20 +327,36 @@ export const tools: Tool[] = [
     ],
     faqs: [
       {
-        question: "Is the QR Code Generator free?",
-        answer: "Yes, you can create QR codes with CreatorKit for free."
+        question: "Is CreatorKit QR Code Generator free?",
+        answer: "Yes. You can create a QR code from text or a URL and download the PNG without creating an account."
       },
       {
-        question: "Can I create a QR code for a website?",
-        answer: "Yes, enter your website URL to generate a QR code."
+        question: "Can I make a QR code for a website link?",
+        answer: "Yes. Paste the full website URL into the text field, generate the code, then scan it to confirm that it opens the intended page."
       },
       {
-        question: "Can I download my QR code?",
-        answer: "Yes, the tool lets you download the generated QR code as a PNG image."
+        question: "Can I customize the QR code?",
+        answer: "Yes. You can change the output size, code color, background color and error-correction level before generating it."
       },
       {
-        question: "Do QR codes expire?",
-        answer: "A downloaded static QR code does not normally expire, but the website or destination it points to must remain available."
+        question: "Does this generator create static or dynamic QR codes?",
+        answer: "It creates static QR codes. The encoded text or URL is fixed in the downloaded image and cannot be edited afterward."
+      },
+      {
+        question: "Will my QR code expire?",
+        answer: "A static QR code image does not have an automatic expiry date. However, a website link can stop working if its destination is moved, deleted or taken offline."
+      },
+      {
+        question: "How do I check whether a QR code works?",
+        answer: "Scan the downloaded PNG with a phone camera or QR scanner. Check the decoded text or destination before printing or publishing the image."
+      },
+      {
+        question: "What is QR code error correction?",
+        answer: "Error correction adds redundancy that can help a QR code remain readable if part of it is damaged. Higher levels can make the pattern denser, so test the final image at its intended size."
+      },
+      {
+        question: "Can I change the destination after downloading the QR code?",
+        answer: "No. This tool creates a static code. To change the destination, generate and download a new QR code with the updated URL."
       }
     ],
     added: "2026-11-13",
