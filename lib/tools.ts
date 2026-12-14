@@ -136,9 +136,9 @@ export const tools: Tool[] = [
     slug: "youtube-title-generator",
     name: "YouTube Title Generator",
     category: "YouTube",
-    description: "Get title ideas from proven formats for your topic.",
+    description: "Brainstorm YouTube video titles from your topic and main takeaway. Explore alternative angles and choose wording that accurately describes your video.",
     seoTitle: "Free YouTube Title Generator | CreatorKit",
-    metaDescription: "Create engaging YouTube title ideas for your videos with this free online YouTube title generator.",
+    metaDescription: "Generate YouTube title ideas from your video topic. Compare clear, relevant title options and customize the best fit for free.",
     content: "CreatorKit YouTube Title Generator helps video creators brainstorm title ideas for their YouTube content. A clear and interesting title helps viewers understand what a video is about. Enter your video topic and explore different title suggestions. You can adapt the ideas to match your content, audience and channel style.",
     howToUse: [
       "Open the YouTube Title Generator.",
@@ -163,7 +163,23 @@ export const tools: Tool[] = [
       {
         question: "Should I include keywords in my title?",
         answer: "Using relevant keywords naturally can help viewers understand your video's topic."
-      }
+      },
+      {
+        question: "How do I create a clear YouTube title?",
+        answer: "Describe the video's real subject and main benefit in concise language. Avoid promises or claims that the video does not support."
+      },
+      {
+        question: "Can I generate multiple title styles?",
+        answer: "Use the suggestions to compare different angles, then edit the wording to match your audience and the actual video."
+      },
+      {
+        question: "Should I put keywords in my YouTube title?",
+        answer: "Include the main topic naturally when it helps viewers understand the video. Avoid repeating keywords unnaturally."
+      },
+      {
+        question: "Can a title generator guarantee more views?",
+        answer: "No. Generated titles are brainstorming suggestions, not performance predictions. Audience interest and the video itself also matter."
+      },
     ],
     popular: true,
     added: "2026-11-12",
@@ -172,9 +188,9 @@ export const tools: Tool[] = [
     slug: "youtube-description-generator",
     name: "YouTube Description Generator",
     category: "YouTube",
-    description: "Build a structured description with keywords, hashtags and a call to action.",
+    description: "Create a structured YouTube description draft with a clear summary, useful links, chapters and a call to action. Review every detail before publishing.",
     seoTitle: "Free YouTube Description Generator | CreatorKit",
-    metaDescription: "Generate structured YouTube video descriptions with keywords, hashtags and calls to action for free.",
+    metaDescription: "Create clear YouTube video descriptions with summaries, chapters, links and calls to action. Draft and edit for free.",
     content: "CreatorKit YouTube Description Generator helps creators prepare organized descriptions for their videos. A useful description can explain the video topic, provide relevant information and guide viewers toward links or other content. Generate a starting draft using your topic and customize it with accurate details before publishing.",
     howToUse: [
       "Open the YouTube Description Generator.",
@@ -199,7 +215,23 @@ export const tools: Tool[] = [
       {
         question: "Should I review generated descriptions?",
         answer: "Yes, always check the generated text and update it with accurate information about your video."
-      }
+      },
+      {
+        question: "What should a YouTube video description include?",
+        answer: "Start with an accurate summary, then add useful links, chapters or timestamps, credits and a relevant next step when they apply."
+      },
+      {
+        question: "Can this generator create video chapters?",
+        answer: "It can help draft description text, but you must add and verify timestamps yourself against the finished video."
+      },
+      {
+        question: "Does a generated description improve rankings automatically?",
+        answer: "No. A draft cannot guarantee rankings or views. Keep it accurate, useful and relevant to the actual video."
+      },
+      {
+        question: "Can I paste generated text directly into YouTube?",
+        answer: "Review and edit it first. Check links, names, claims, timestamps and any details that the tool cannot independently verify."
+      },
     ],
     added: "2026-11-13",
   },
@@ -207,9 +239,9 @@ export const tools: Tool[] = [
     slug: "instagram-bio-generator",
     name: "Instagram Bio Generator",
     category: "Instagram",
-    description: "Bio ideas in five styles, kept within Instagram's 150-character limit.",
+    description: "Generate Instagram bio ideas for personal profiles, creators and businesses. Choose a style, personalize the wording and check the character count.",
     seoTitle: "Free Instagram Bio Generator | CreatorKit",
-    metaDescription: "Create creative Instagram bio ideas in different styles. Generate a profile bio that fits Instagram's character limit.",
+    metaDescription: "Create Instagram bio ideas for creators, personal profiles and businesses. Explore styles, check the character count and customize your bio for free.",
     content: "CreatorKit Instagram Bio Generator helps users create profile bio ideas for personal accounts, creators, influencers and businesses. A good bio introduces who you are and what your profile offers. Explore different writing styles and customize the result to reflect your personality, brand or interests.",
     howToUse: [
       "Open the Instagram Bio Generator.",
@@ -234,7 +266,23 @@ export const tools: Tool[] = [
       {
         question: "What is Instagram's bio character limit?",
         answer: "Instagram bios have a 150-character limit. Check your final text before saving it to your profile."
-      }
+      },
+      {
+        question: "How do I write a useful Instagram bio?",
+        answer: "Explain what the account is about, who it helps or what it shares, and include a clear next step only when useful."
+      },
+      {
+        question: "Can I make a bio for a business or creator account?",
+        answer: "Yes. Enter the real subject, service or creator focus and customize the suggestions so they accurately represent the profile."
+      },
+      {
+        question: "Will the generated bio fit Instagram's limit?",
+        answer: "Check the character count shown by the tool and confirm the final text in Instagram before saving, because platform rules can change."
+      },
+      {
+        question: "Should I add emojis and hashtags to my bio?",
+        answer: "Use them only when they improve clarity. A short, readable description is more useful than filling the bio with unrelated symbols or tags."
+      },
     ],
     popular: true,
     added: "2026-11-13",
@@ -365,9 +413,9 @@ export const tools: Tool[] = [
     slug: "youtube-thumbnail-resizer",
     name: "YouTube Thumbnail Resizer",
     category: "YouTube",
-    description: "Convert any image to a 1280x720 thumbnail under YouTube's 2 MB limit.",
+    description: "Prepare an image for a YouTube thumbnail using a 1280 × 720 canvas. Resize, review the crop and check the final file before upload.",
     seoTitle: "YouTube Thumbnail Resizer – 1280x720 | CreatorKit",
-    metaDescription: "Resize images to YouTube's recommended 1280x720 thumbnail dimensions with this free online tool.",
+    metaDescription: "Resize images for YouTube thumbnails with a 1280 × 720 canvas. Prepare a clear thumbnail image online with CreatorKit.",
     content: "CreatorKit YouTube Thumbnail Resizer helps creators prepare images for YouTube video thumbnails. The tool is designed to resize images to the commonly recommended 1280 x 720 pixel dimensions. A properly sized thumbnail can help present your video clearly across devices. Review the final image and file size before uploading it to YouTube.",
     howToUse: [
       "Open the YouTube Thumbnail Resizer.",
@@ -392,7 +440,23 @@ export const tools: Tool[] = [
       {
         question: "Should my thumbnail file be under 2 MB?",
         answer: "YouTube's thumbnail upload requirements include a maximum file size of 2 MB for many supported image formats. Check YouTube's current requirements before uploading."
-      }
+      },
+      {
+        question: "What size is commonly used for a YouTube thumbnail?",
+        answer: "A 16:9 image at 1280 × 720 pixels is commonly recommended. Check YouTube's current upload requirements before publishing."
+      },
+      {
+        question: "Does resizing design my thumbnail?",
+        answer: "No. This tool changes image dimensions; it does not automatically create a complete thumbnail design or guarantee more clicks."
+      },
+      {
+        question: "Will enlarging a small image make it sharper?",
+        answer: "Not necessarily. Enlarging a low-resolution source can make it look soft because resizing cannot restore missing detail."
+      },
+      {
+        question: "What should I check before uploading?",
+        answer: "Review the crop, text readability, image clarity, format and file size, then confirm the current requirements in YouTube."
+      },
     ],
     added: "2026-11-13",
   },
@@ -435,9 +499,9 @@ export const tools: Tool[] = [
     slug: "long-video-to-shorts",
     name: "Long Video to Shorts Converter",
     category: "Video",
-    description: "Turn long videos into vertical 15, 30 or 60-second clips directly in your browser.",
+    description: "Create a short clip from a longer video using the available duration and framing controls. Preview the result before downloading and sharing.",
     seoTitle: "Long Video to Shorts Converter Online | CreatorKit",
-    metaDescription: "Convert long videos into vertical 15, 30 or 60-second clips directly in your browser with CreatorKit.",
+    metaDescription: "Turn a longer video into a focused short clip. Choose a useful moment, preview the framing and prepare a vertical video for sharing.",
     content: "CreatorKit Long Video to Shorts Converter helps creators prepare shorter vertical video clips from longer videos. Short-form videos are commonly used on YouTube Shorts and other vertical video platforms. Select a source video, choose the available clip duration and process the video in your browser. Review the output before publishing it.",
     howToUse: [
       "Open the Long Video to Shorts Converter.",
@@ -464,7 +528,23 @@ export const tools: Tool[] = [
       {
         question: "Can I use the converted clips on YouTube Shorts?",
         answer: "You can prepare vertical clips for YouTube Shorts, but make sure your final video meets YouTube's current format and duration requirements."
-      }
+      },
+      {
+        question: "Can I convert any long video into a short?",
+        answer: "Use a video format supported by the browser tool. Large files may take longer and use more device memory."
+      },
+      {
+        question: "How do I choose a good short clip?",
+        answer: "Select one focused moment with enough context to make sense on its own, and avoid cutting off the key explanation."
+      },
+      {
+        question: "Does the tool automatically publish to YouTube Shorts?",
+        answer: "No. It prepares a video file for download; review it and upload it to your chosen platform yourself."
+      },
+      {
+        question: "Why should I preview the exported clip?",
+        answer: "Check the full clip for framing, sound, timing and context before sharing it."
+      },
     ],
     added: "2026-11-13",
   },
