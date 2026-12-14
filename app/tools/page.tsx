@@ -6,7 +6,7 @@ import { tools, site } from "@/lib/tools";
 export const metadata: Metadata = {
   title: "Free Online Tools for Creators",
   description:
-    "Explore CreatorKit's free online tools for YouTube, Instagram, TikTok and digital marketing. Create hashtags, generate titles, resize images, make QR codes and more.",
+    "Browse free tools for YouTube, Instagram and content creation. Generate hashtags and titles, resize images, and create QR codes online.",
   alternates: {
     canonical: "/tools",
   },
@@ -45,7 +45,12 @@ export default function All() {
         content work. Pick a category to narrow the list.
       </p>
 
-      <ToolExplorer />
+      <section aria-labelledby="tool-directory-heading" className="mt-8">
+        <h2 id="tool-directory-heading" className="mb-5 text-2xl font-bold text-white">
+          Browse Tools by Category
+        </h2>
+        <ToolExplorer />
+      </section>
     </>
   );
 }

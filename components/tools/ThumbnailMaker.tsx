@@ -313,7 +313,10 @@ export default function ThumbnailMaker() {
   }
 
   return (
-    <div className="space-y-5">
+    <section aria-labelledby="thumbnail-maker-controls" className="space-y-5">
+      <h2 id="thumbnail-maker-controls" className="text-xl font-bold text-white">
+        Customize Your Thumbnail
+      </h2>
       <div>
         <label className="mb-2 block text-sm font-semibold">
           Choose platform
@@ -548,6 +551,6 @@ export default function ThumbnailMaker() {
           Reset entire design
         </button>
       </div>
-    </div>
+    </section>
   );
 }
