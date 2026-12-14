@@ -22,7 +22,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPolicyPage() {
   return (
-    <main className="min-h-screen px-5 py-16 text-slate-200">
+    <div className="min-h-screen px-5 py-16 text-slate-200">
       <div className="mx-auto max-w-4xl">
         <div className="mb-12 text-center">
           <p className="mb-3 text-sm font-bold uppercase tracking-widest text-amber-400">
@@ -58,7 +58,7 @@ export default function PrivacyPolicyPage() {
         <section className="mb-8 rounded-2xl border border-amber-400/20 bg-slate-900 p-7">
           <h2 className="mb-4 text-2xl font-bold text-white">Image and Video Processing</h2>
           <p className="mb-4 leading-8 text-slate-300">
-            Our current AI Photo Enhancer uses browser-based image processing.
+            Our Photo Enhancer is a browser-based image editor with image adjustment controls.
             Selected images are processed locally in your browser and are
             not uploaded to CreatorKit by this tool.
           </p>
@@ -157,6 +157,6 @@ export default function PrivacyPolicyPage() {
           </Link>
         </div>
       </div>
-    </main>
+    </div>
   );
 }

@@ -22,7 +22,7 @@ export const metadata: Metadata = {
 
 export default function AboutPage() {
   return (
-    <main className="min-h-screen bg-slate-950 px-5 py-16 text-slate-200">
+    <div className="min-h-screen bg-slate-950 px-5 py-16 text-slate-200">
       <div className="mx-auto max-w-4xl">
         <div className="mb-12 text-center">
           <p className="mb-3 text-sm font-bold uppercase tracking-widest text-amber-400">
@@ -58,7 +58,7 @@ export default function AboutPage() {
           </h2>
           <ul className="space-y-3 leading-7 text-slate-300">
             <li>• YouTube thumbnail resizing and creation tools</li>
-            <li>• AI photo enhancement tools</li>
+            <li>• Photo editing and enhancement tools</li>
             <li>• Video-to-shorts conversion tools</li>
             <li>• Helpful tools for content creators and marketers</li>
           </ul>
@@ -133,6 +133,6 @@ export default function AboutPage() {
           </Link>
         </div>
       </div>
-    </main>
+    </div>
   );
 }
