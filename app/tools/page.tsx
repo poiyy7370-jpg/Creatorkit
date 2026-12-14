@@ -4,6 +4,8 @@ import ToolSearch from "@/components/ToolSearch";
 import JsonLd from "@/components/JsonLd";
 import { tools, site } from "@/lib/tools";
 
+const baseUrl = site.url.replace(/\/+$/, "");
+
 export const metadata: Metadata = {
   title: "Free Online Tools for Creators",
   description:
@@ -16,14 +18,12 @@ export const metadata: Metadata = {
     title: "Free Online Tools for Creators | CreatorKit",
     description:
       "Search practical free tools for content creation, social media and digital marketing.",
-    url: \`\${site.url.replace(/\/+$/, "")}/tools\`,
+    url: baseUrl + "/tools",
     type: "website",
   },
 };
 
 export default function All() {
-  const baseUrl = site.url.replace(/\/+$/, "");
-
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "ItemList",
@@ -32,7 +32,7 @@ export default function All() {
       "@type": "ListItem",
       position: i + 1,
       name: t.name,
-      url: \`\${baseUrl}/tools/\${t.slug}\`,
+      url: baseUrl + "/tools/" + t.slug,
     })),
   };
 
