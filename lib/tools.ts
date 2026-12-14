@@ -163,7 +163,7 @@ export const tools: Tool[] = [
       {
         question: "Should I include keywords in my title?",
         answer: "Using relevant keywords naturally can help viewers understand your video's topic."
-      }
+      },
       {
         question: "How do I create a clear YouTube title?",
         answer: "Describe the video's real subject and main benefit in concise language. Avoid promises or claims that the video does not support."
@@ -215,7 +215,7 @@ export const tools: Tool[] = [
       {
         question: "Should I review generated descriptions?",
         answer: "Yes, always check the generated text and update it with accurate information about your video."
-      }
+      },
       {
         question: "What should a YouTube video description include?",
         answer: "Start with an accurate summary, then add useful links, chapters or timestamps, credits and a relevant next step when they apply."
@@ -266,7 +266,7 @@ export const tools: Tool[] = [
       {
         question: "What is Instagram's bio character limit?",
         answer: "Instagram bios have a 150-character limit. Check your final text before saving it to your profile."
-      }
+      },
       {
         question: "How do I write a useful Instagram bio?",
         answer: "Explain what the account is about, who it helps or what it shares, and include a clear next step only when useful."
@@ -440,7 +440,7 @@ export const tools: Tool[] = [
       {
         question: "Should my thumbnail file be under 2 MB?",
         answer: "YouTube's thumbnail upload requirements include a maximum file size of 2 MB for many supported image formats. Check YouTube's current requirements before uploading."
-      }
+      },
       {
         question: "What size is commonly used for a YouTube thumbnail?",
         answer: "A 16:9 image at 1280 × 720 pixels is commonly recommended. Check YouTube's current upload requirements before publishing."
@@ -528,7 +528,7 @@ export const tools: Tool[] = [
       {
         question: "Can I use the converted clips on YouTube Shorts?",
         answer: "You can prepare vertical clips for YouTube Shorts, but make sure your final video meets YouTube's current format and duration requirements."
-      }
+      },
       {
         question: "Can I convert any long video into a short?",
         answer: "Use a video format supported by the browser tool. Large files may take longer and use more device memory."
