@@ -21,7 +21,7 @@ export const tools: Tool[] = [
     name: "Word Counter",
     category: "Text",
     description: "Count words, sentences, paragraphs and reading time.",
-    seoTitle: "Free Word Counter Online – Count Words & Sentences | CreatorKit",
+    seoTitle: "Free Word Counter – Count Words & Sentences | CreatorKit",
     metaDescription: "Count words, characters, sentences and paragraphs instantly with CreatorKit's free online word counter.",
     popular: true,
     content: "CreatorKit Word Counter is a free online tool that helps you count words, characters, sentences and paragraphs in your text. It also estimates reading time. It is useful for students, writers, bloggers and content creators. Simply type or paste your text to see instant results. Your text is processed directly in your browser.",
