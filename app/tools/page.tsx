@@ -16,13 +16,13 @@ export const metadata: Metadata = {
     title: "Free Online Tools for Creators | CreatorKit",
     description:
       "Search practical free tools for content creation, social media and digital marketing.",
-    url: `${site.url.replace(/\\/+$/, "")}/tools`,
+    url: \`\${site.url.replace(/\/+$/, "")}/tools\`,
     type: "website",
   },
 };
 
 export default function All() {
-  const baseUrl = site.url.replace(/\\/+$/, "");
+  const baseUrl = site.url.replace(/\/+$/, "");
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -32,7 +32,7 @@ export default function All() {
       "@type": "ListItem",
       position: i + 1,
       name: t.name,
-      url: `${baseUrl}/tools/${t.slug}`,
+      url: \`\${baseUrl}/tools/\${t.slug}\`,
     })),
   };
 
