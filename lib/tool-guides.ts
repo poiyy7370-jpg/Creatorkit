@@ -73,12 +73,12 @@ export const toolGuides: Record<string, ToolGuide> = {
     example: "A presentation author can resize a photo to fit a slide while keeping the aspect ratio so that people and objects do not appear stretched."
   },
   "qr-code-generator": {
-    overview: "A QR code stores text or a destination address that a compatible camera or scanner can read. Before sharing a printed or digital code, test it on more than one device and make sure the destination is correct and trustworthy.",
-    bestFor: ["Sharing a website address on a flyer", "Providing quick access to event information", "Making a scannable copy of short text"],
-    workflow: ["Enter the exact URL or text you want the code to contain.", "Generate the QR image.", "Scan it with a phone camera and confirm the decoded content.", "Download the image and test the final printed or displayed version."],
-    qualityTips: ["Use a short, stable destination URL when possible.", "Keep strong contrast between the code and its background.", "Leave a clear margin around the code and avoid stretching it."],
-    limitations: "A static QR code does not update its destination after creation. If the URL changes or the destination goes offline, the code may stop being useful.",
-    example: "An event organizer can create a QR code for the official event information page and scan the downloaded image before printing it on a poster."
+    overview: "CreatorKit makes static QR code images from plain text or a website URL. You can adjust the image size, foreground and background colors, and error-correction level, then download the result as a PNG. A static code keeps the same encoded content after download; it does not provide destination editing or scan analytics.",
+    bestFor: ["Sharing a website or event page on a printed flyer", "Adding a scannable link to a menu, presentation or product insert", "Making a QR image that contains a short piece of text"],
+    workflow: ["Copy the complete URL or text you want people to scan.", "Paste it into the Text or URL field.", "Choose an output size, code color, background color and error-correction level.", "Generate the QR code and download the PNG.", "Scan the downloaded image with a phone camera and verify the destination before publishing."],
+    qualityTips: ["Use a stable destination URL because the downloaded static code cannot be edited.", "Keep strong contrast between the code and its background.", "Leave a clear margin around the code and avoid stretching the image.", "Test the final PNG at the size and distance people will scan it."],
+    limitations: "The generator creates static QR codes only. It does not change a destination after download, create editable redirect links or report scan counts. If the destination URL changes, make a new QR code and replace the old image.",
+    example: "An event organizer can paste the official registration page URL, choose a high-contrast color pair, generate and download the PNG, then scan it from a printed test copy before adding it to event posters."
   },
   "youtube-thumbnail-resizer": {
     overview: "A thumbnail is a small preview of a video, so its subject and text should remain understandable at reduced size. This tool prepares an image for a common YouTube thumbnail canvas; check the platform's current upload requirements before publishing.",
