@@ -78,10 +78,22 @@ export default function PrivacyPolicyPage() {
             essential website functions and to improve the user experience.
           </p>
           <p className="leading-8 text-slate-300">
-            If third-party advertising services such as Google AdSense
-            are enabled, advertising partners may use cookies to show
-            advertisements, measure performance or personalize ads
-            according to their policies and applicable settings.
+            CreatorKit currently includes the Google AdSense script. Advertising partners
+            may use cookies or similar technologies for ad delivery, measurement and
+            personalization according to their own policies and the visitor's settings.
+            The optional analytics choice on this site does not itself control advertising
+            cookies. Where required, an approved consent-management platform and the
+            applicable regional consent settings must also be configured.
+          </p>
+        </section>
+
+        <section className="mb-8 rounded-2xl border border-amber-400/20 bg-slate-900 p-7">
+          <h2 className="mb-4 text-2xl font-bold text-white">Analytics Preferences</h2>
+          <p className="leading-8 text-slate-300">
+            If an analytics measurement ID is configured, optional analytics are loaded only
+            after a visitor chooses to allow them in the privacy notice. A visitor can reject
+            optional analytics. The preference is stored in this browser so the notice does
+            not appear on every visit. No analytics measurement ID is published by default.
           </p>
         </section>
 
