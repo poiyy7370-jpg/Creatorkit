@@ -14,6 +14,7 @@ export default function AIPhotoEnhancer() {
   const [saturation, setSaturation] = useState(110);
   const [warmth, setWarmth] = useState(0);
   const [rotation, setRotation] = useState(0);
+  const [flip, setFlip] = useState(false);
   const [crop, setCrop] = useState<CropMode>("original");
   const [showOriginal, setShowOriginal] = useState(false);
   const [message, setMessage] = useState("");
@@ -44,6 +45,7 @@ export default function AIPhotoEnhancer() {
 
     rotatedCtx.translate(rotated.width / 2, rotated.height / 2);
     rotatedCtx.rotate(radians);
+    if (flip) rotatedCtx.scale(-1, 1);
     rotatedCtx.drawImage(
       img,
       -img.naturalWidth / 2,
@@ -100,7 +102,7 @@ export default function AIPhotoEnhancer() {
     );
 
     ctx.filter = "none";
-  }, [img, brightness, contrast, saturation, warmth, rotation, crop]);
+  }, [img, brightness, contrast, saturation, warmth, rotation, crop, flip]);
 
   const autoEnhance = () => {
     if (!img) return;
@@ -396,7 +398,7 @@ export default function AIPhotoEnhancer() {
       )}
 
       <p className="text-xs text-slate-500">
-        Your photo is processed locally in your browser. Auto Enhance
+        Your photo is processed locally in your browser. Flip, rotate, crop and Auto Enhance
         uses basic image analysis and visual adjustments. It does not
         use an AI model or create missing image details.
       </p>

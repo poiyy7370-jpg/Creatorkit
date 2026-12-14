@@ -23,6 +23,7 @@ export default function VideoToShorts() {
   const [previewUrl, setPreviewUrl] = useState("");
   const [duration, setDuration] = useState("30");
   const [shortCount, setShortCount] = useState("3");
+  const [framing, setFraming] = useState<"fill"|"fit">("fill");
   const [videoDuration, setVideoDuration] = useState(0);
   const [highlights, setHighlights] = useState<Highlight[]>([]);
   const [outputs, setOutputs] = useState<ShortOutput[]>([]);
@@ -355,7 +356,7 @@ export default function VideoToShorts() {
           "-i", inputName,
           "-t", duration,
           "-vf",
-          "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920",
+          framing === "fill" ? "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920" : "scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2:color=black",
           "-c:v", "libx264",
           "-preset", "ultrafast",
           "-crf", "28",

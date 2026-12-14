@@ -301,6 +301,8 @@ export default function ThumbnailMaker() {
     );
   }
 
+  function resetDesign() { setPlatform("YouTube"); setPhoto(""); setHeadline("YOUR TITLE HERE"); setSubtitle("Make something amazing!"); setTextColor("#ffffff"); setBgColor("#243b80"); setFontSize(76); setOutline(true); setGlow(false); setShadow(true); setTextStyle("impact"); resetEffects(); }
+
   function resetEffects() {
     setEffect("original");
     setBrightness(100);
@@ -538,12 +540,14 @@ export default function ThumbnailMaker() {
         </select>
       </div>
 
-      <button
-        className="btn w-full"
-        onClick={downloadThumbnail}
-      >
-        Download Professional Thumbnail
-      </button>
+      <div className="grid gap-2 sm:grid-cols-2">
+        <button className="btn w-full" onClick={downloadThumbnail}>
+          Download Professional Thumbnail
+        </button>
+        <button type="button" className="w-full rounded-lg border px-4 py-2 text-sm font-semibold" onClick={resetDesign}>
+          Reset entire design
+        </button>
+      </div>
     </div>
   );
 }

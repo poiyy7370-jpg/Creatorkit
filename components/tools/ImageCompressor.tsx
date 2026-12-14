@@ -25,11 +25,11 @@ export default function ImageCompressor() {
     {img && file && <div className="mt-5 space-y-4">
       <div className="grid gap-3 sm:grid-cols-2">
         <label className="text-sm">Quality: {q}%<input type="range" min={10} max={95} value={q} onChange={e => setQ(+e.target.value)} className="w-full" /></label>
-        <label className="text-sm">Output format<select className="input mt-1" value={fmt} onChange={e => setFmt(e.target.value)}><option value="image/webp">WebP (smallest)</option><option value="image/jpeg">JPG</option></select></label>
+        <label className="text-sm">Output format<select className="input mt-1" value={fmt} onChange={e => setFmt(e.target.value)}><option value="image/webp">WebP (recommended)</option><option value="image/jpeg">JPG</option><option value="image/png">PNG (lossless)</option></select></label>
       </div>
       {msg && <p role="alert" className="text-sm text-red-600">{msg}</p>}
       {out && <>
-        <p className="text-sm">Original {fmtBytes(file.size)} → compressed {fmtBytes(out.blob.size)}. {pct >= 0 ? `${pct}% smaller.` : `${-pct}% larger. Lower the quality or try WebP.`}</p>
+        <p className="text-sm">Original {fmtBytes(file.size)} → result {fmtBytes(out.blob.size)}. {pct > 0 ? `${pct}% smaller.` : pct === 0 ? "About the same size." : `${-pct}% larger; try WebP or a lower quality setting.`}</p>
         <div className="grid gap-3 sm:grid-cols-2"><figure><figcaption className="text-xs">Original</figcaption><img src={src} alt="Original" className="max-h-64 rounded border" /></figure><figure><figcaption className="text-xs">Compressed</figcaption><img src={out.url} alt="Compressed" className="max-h-64 rounded border" /></figure></div>
         <button className="btn" onClick={() => downloadBlob(out.blob, `${file.name.replace(/\.[^.]+$/, "")}-compressed.${extOf(fmt)}`)}>Download</button>
       </>}
