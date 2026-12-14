@@ -317,7 +317,7 @@ export const tools: Tool[] = [
     description: "Create a customizable QR code from text or a website URL and download it as a PNG.",
     seoTitle: "Free QR Code Generator Online – Custom PNG | CreatorKit",
     metaDescription: "Create a free QR code from any text or URL. Customize its size, colors and error correction, then download a PNG ready to test and share.",
-    content: "Use CreatorKit's free QR code generator to turn a website address or plain text into a scannable QR code image. Enter the exact content, choose an output size, set the code and background colors, and select an error-correction level before generating the PNG. This is a static QR code: the destination or encoded text is fixed when you create it, so changing a web page later will not change the code. You can use a QR image on a flyer, event poster, menu, presentation, product insert or digital screen. Before printing or sharing it, scan the downloaded image with a phone camera and confirm that it opens the right destination.
+    content: "Use CreatorKit's free QR code generator to turn a website address or plain text into a scannable QR code image. Enter the exact content, choose an output size, set the code and background colors, and select an error-correction level before generating the PNG. This is a static QR code: the destination or encoded text is fixed when you create it, so changing a web page later will not change the code. You can use a QR image on a flyer, event poster, menu, presentation, product insert or digital screen. Before printing or sharing it, scan the downloaded image with a phone camera and confirm that it opens the right destination.",
     howToUse: [
       "Open the QR Code Generator.",
       "Enter a website URL or text.",
