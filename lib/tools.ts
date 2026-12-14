@@ -410,7 +410,7 @@ export const tools: Tool[] = [
   {
     slug: "long-video-to-shorts",
     name: "Long Video to Shorts Converter",
-    category: "AI",
+    category: "Video",
     description: "Turn long videos into vertical 15, 30 or 60-second clips directly in your browser.",
     seoTitle: "Long Video to Shorts Converter Online | CreatorKit",
     metaDescription: "Convert long videos into vertical 15, 30 or 60-second clips directly in your browser with CreatorKit.",
@@ -455,7 +455,7 @@ export const tools: Tool[] = [
     howToUse: [
       "Open the Photo Enhancer tool.",
       "Select a photo from your device.",
-      "Choose an available enhancement style or adjustment.",
+      "Use Auto Enhance or adjust brightness, contrast, saturation and warmth. Rotate or crop the image if needed.",
       "Preview the edited image and make further changes if needed.",
       "Download your enhanced photo."
     ],
@@ -465,8 +465,8 @@ export const tools: Tool[] = [
         answer: "Yes, you can use the available photo enhancement features for free."
       },
       {
-        question: "What enhancement styles are available?",
-        answer: "The tool offers HD-style, HDR-style and 3D-style visual effects and image adjustments."
+        question: "Which editing controls are available?",
+        answer: "You can adjust brightness, contrast, saturation and warmth, rotate the image, choose a crop ratio, and use Auto Enhance for suggested adjustments."
       },
       {
         question: "Can I use the tool for social media photos?",
@@ -481,7 +481,7 @@ export const tools: Tool[] = [
   },
 ];
 
-export const categories = ["YouTube", "Instagram", "Image", "Text", "AI"] as const;
+export const categories = ["YouTube", "Instagram", "Image", "Text", "Video"] as const;
 
 export const site = {
   name: "CreatorKit",
