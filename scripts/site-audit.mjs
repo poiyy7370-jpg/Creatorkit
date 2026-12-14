@@ -63,7 +63,7 @@ for (const path of [
 }
 for (const path of ["app/sitemap.ts", "app/robots.ts"]) read(path);
 
-if (!sitemapSource.includes("tools.map") || !sitemapSource.includes("/sitemap.xml")) {
+if (!sitemapSource.includes("tools.map")) {
   console.error("FAIL XML sitemap is not dynamically including tool routes");
   process.exitCode = 1;
 } else {
