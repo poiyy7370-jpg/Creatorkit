@@ -62,7 +62,7 @@ export default function Home() {
         "@type": "Organization",
         name: "MZ Digital Marketing",
         url: baseUrl,
-        logo: `${baseUrl}/mz-logo.png`,
+        logo: `${baseUrl}mz-logo.png`,
       },
     ],
   };
