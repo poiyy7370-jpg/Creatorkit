@@ -121,7 +121,7 @@ export default function Home() {
                 className="rounded-xl border border-white/10 bg-white/5 px-3 py-5 backdrop-blur-sm"
               >
                 <div className="text-3xl">{icon}</div>
-                <h3 className="mt-2 text-sm font-bold text-white">{title}</h3>
+                <p className="mt-2 text-sm font-bold text-white">{title}</p>
                 <p className="mt-1 text-xs text-slate-400">{subtitle}</p>
               </div>
             ))}
