@@ -31,8 +31,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: `${site.name} – ${site.tagline}`,
-    description:
-      "Free browser-based tools for content creators and digital marketers.",
+    description: "Free browser-based tools for content creators and digital marketers.",
   },
 };
 
@@ -73,12 +72,15 @@ export default function RootLayout({
   return (
     <html lang="en" className="dark" suppressHydrationWarning>
       <head>
-        {/* Google AdSense */}
-        <script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1832129359112931"
-          crossOrigin="anonymous"
-        />
+        {/* Keep advertising disabled until the AdSense account is approved and its required
+            Google-certified CMP / regional consent settings have been configured. */}
+        {process.env.NEXT_PUBLIC_ADSENSE_ENABLED === "true" && (
+          <script
+            async
+            src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1832129359112931"
+            crossOrigin="anonymous"
+          />
+        )}
       </head>
 
       <body className="bg-[#07070d] text-slate-200">
