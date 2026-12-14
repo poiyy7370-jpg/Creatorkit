@@ -7,7 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // The root URL is serialized with a trailing slash; all other routes use
   // Next.js's default slashless path format, matching their canonical tags.
   const pages = [
-    "/",
+    "",
     "/tools",
     "/sitemap",
     "/about",
@@ -19,8 +19,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   return pages.map((path) => ({
-    url: path === "/" ? `${baseUrl}/` : `${baseUrl}${path}`,
+    url: `${baseUrl}${path}`,
     changeFrequency: "weekly",
-    priority: path === "/" ? 1 : 0.8,
+    priority: path === "" ? 1 : 0.8,
   }));
 }
