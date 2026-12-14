@@ -45,9 +45,14 @@ export default function CookiePreferences() {
         >
           <h2 className="text-base font-bold text-white">Your privacy choices</h2>
           <p className="mt-2 text-sm leading-6 text-slate-300">
-            CreatorKit uses essential site storage and may use optional analytics if configured.
-            Choose whether to allow optional analytics. Third-party advertising services may use
-            their own technologies; see our <Link href="/privacy-policy" className="text-amber-300 underline">Privacy Policy</Link>.
+            Essential site storage is used for core website functions. You can choose whether
+            to allow optional analytics. This preference controls analytics only; it is not
+            advertising consent and does not replace a Google-certified consent-management
+            platform where one is required. Read our{" "}
+            <Link href="/privacy-policy" className="text-amber-300 underline">
+              Privacy Policy
+            </Link>{" "}
+            for details.
           </p>
           <div className="mt-4 flex flex-wrap gap-3">
             <button type="button" onClick={() => save("accepted")} className="btn">Allow optional analytics</button>
