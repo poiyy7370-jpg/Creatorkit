@@ -13,7 +13,8 @@ export default function AIPhotoEnhancer() {
   const [contrast, setContrast] = useState(110);
   const [saturation, setSaturation] = useState(110);
   const [warmth, setWarmth] = useState(0);
-  const [rotation, setRotation] = useState(0);\n  const [flip, setFlip] = useState(false);
+  const [rotation, setRotation] = useState(0);
+  const [flip, setFlip] = useState(false);
   const [crop, setCrop] = useState<CropMode>("original");
   const [showOriginal, setShowOriginal] = useState(false);
   const [message, setMessage] = useState("");
@@ -43,7 +44,8 @@ export default function AIPhotoEnhancer() {
         : img.naturalHeight;
 
     rotatedCtx.translate(rotated.width / 2, rotated.height / 2);
-    rotatedCtx.rotate(radians);\n    if (flip) rotatedCtx.scale(-1, 1);
+    rotatedCtx.rotate(radians);
+    if (flip) rotatedCtx.scale(-1, 1);
     rotatedCtx.drawImage(
       img,
       -img.naturalWidth / 2,
