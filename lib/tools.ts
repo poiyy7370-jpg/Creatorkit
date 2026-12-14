@@ -446,14 +446,14 @@ export const tools: Tool[] = [
   },
   {
     slug: "ai-photo-enhancer",
-    name: "AI Photo Enhancer",
-    category: "AI",
-    description: "Enhance photos with HD-style, HDR-style, 3D-style effects and image adjustments.",
-    seoTitle: "Free AI Photo Enhancer Online | CreatorKit",
-    metaDescription: "Enhance photos online with HD-style, HDR-style and 3D-style effects using CreatorKit's photo enhancement tool.",
-    content: "CreatorKit AI Photo Enhancer provides photo adjustment options and visual effects to help improve the appearance of images. Explore HD-style, HDR-style and 3D-style effects, along with available image adjustments. You can use the tool to experiment with different looks for personal photos, social media posts and creative projects. Review the result before downloading it.",
+    name: "Photo Enhancer",
+    category: "Image",
+    description: "Adjust brightness, contrast, saturation, warmth and crop settings in your browser.",
+    seoTitle: "Free Online Photo Enhancer and Image Editor | CreatorKit",
+    metaDescription: "Edit photos in your browser with brightness, contrast, saturation, warmth, rotation and crop controls. No upload required.",
+    content: "CreatorKit Photo Enhancer is a browser-based image editor with practical adjustment controls. It lets you change brightness, contrast, saturation and warmth, rotate an image, choose common crop ratios and download the edited result. Its automatic enhancement applies image adjustments; it is not a generative AI editor or a dedicated AI resolution upscaler. Images are processed locally in your browser.",
     howToUse: [
-      "Open the AI Photo Enhancer tool.",
+      "Open the Photo Enhancer tool.",
       "Select a photo from your device.",
       "Choose an available enhancement style or adjustment.",
       "Preview the edited image and make further changes if needed.",
@@ -461,7 +461,7 @@ export const tools: Tool[] = [
     ],
     faqs: [
       {
-        question: "Is CreatorKit AI Photo Enhancer free?",
+        question: "Is CreatorKit Photo Enhancer free?",
         answer: "Yes, you can use the available photo enhancement features for free."
       },
       {
@@ -473,8 +473,8 @@ export const tools: Tool[] = [
         answer: "Yes, you can edit photos for social media posts and other creative projects."
       },
       {
-        question: "Does this tool guarantee true AI upscaling?",
-        answer: "The current tool provides visual effects and image adjustments. It should not be considered a dedicated AI resolution upscaler."
+        question: "Does this tool use generative AI or upscale image resolution?",
+        answer: "No. The current tool applies browser-based image adjustments and does not provide generative AI editing or dedicated AI resolution upscaling."
       }
     ],
     added: "2026-11-13",

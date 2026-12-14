@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
     default: `${site.name} – ${site.tagline}`,
-    template: `%s | ${site.name}`,
+    template: `%s`,
   },
   description:
     "Free browser-based tools for YouTubers, Instagram users, TikTok creators and bloggers. No sign-up required.",
