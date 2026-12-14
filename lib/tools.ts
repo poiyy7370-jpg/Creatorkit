@@ -478,6 +478,45 @@ export const tools: Tool[] = [
       }
     ],
     added: "2026-11-13",
+  },,
+
+  {
+    slug: "image-pdf-to-text",
+    name: "Image & PDF to Text Converter",
+    category: "Text",
+    description: "Extract editable text from images and PDF documents with browser-based OCR.",
+    seoTitle: "Image & PDF to Text Converter – Free Online OCR | CreatorKit",
+    metaDescription: "Extract text from JPG, PNG and PDF files with free browser-based OCR. Supports English, Urdu and Arabic.",
+    popular: true,
+    content: "CreatorKit Image and PDF to Text Converter uses optical character recognition (OCR) to turn scanned images and PDF pages into editable text. Choose English, Urdu, Arabic or a combined English and Urdu recognition option, review the extracted text, make corrections, and copy or download it as a text file. Processing takes place in your browser.",
+    howToUse: ["Choose an image or PDF file from your device.", "Select the language that best matches the document.", "Start text extraction and wait for the OCR process to finish.", "Review and correct the extracted text in the editor.", "Copy the text or download it as a TXT file."],
+    faqs: [
+      { question: "Which file types can I use?", answer: "You can select common image formats such as JPG, PNG, WebP and BMP, or a PDF document." },
+      { question: "Which languages are supported?", answer: "The tool offers English, Urdu, Arabic and English plus Urdu recognition. Recognition quality depends on scan clarity and language layout." },
+      { question: "Can it extract text from scanned PDFs?", answer: "Yes. PDF pages are rendered in your browser and processed with OCR. It is intended for scanned pages and image-based documents." },
+      { question: "Will the extracted text be perfect?", answer: "OCR can make mistakes with handwriting, blur, unusual fonts, tables and low-quality scans. Always proofread important text." },
+      { question: "Are my files uploaded?", answer: "File recognition runs in your browser. The OCR engine and language data are downloaded from a public CDN when first needed." }
+    ],
+    added: "2026-12-14",
+  },
+  {
+    slug: "image-pdf-converter",
+    name: "Image to PDF & PDF to Image Converter",
+    category: "Image",
+    description: "Combine images into a PDF or export PDF pages as high-resolution PNG and JPG files.",
+    seoTitle: "Image to PDF & PDF to Image Converter Online | CreatorKit",
+    metaDescription: "Convert multiple images into one PDF or export PDF pages as high-resolution PNG and JPG images for free.",
+    popular: true,
+    content: "CreatorKit Image to PDF and PDF to Image Converter provides two browser-based workflows. Combine multiple images into a single PDF with page sizes based on each image, or render PDF pages as PNG or JPG files. Choose output quality and page resolution, preview converted pages, and download your files without uploading source documents to a conversion server.",
+    howToUse: ["To create a PDF, select one or more images from your device.", "Choose the image quality and select Convert images to PDF.", "To export PDF pages, select a PDF document in the second section.", "Choose the output resolution and PNG or JPG format.", "Start conversion and download each page image."],
+    faqs: [
+      { question: "Can I combine multiple images into one PDF?", answer: "Yes. Select multiple images and the tool combines them into one PDF, with one image per page." },
+      { question: "Can I convert PDF pages into images?", answer: "Yes. Each PDF page can be exported as a separate PNG or JPG image." },
+      { question: "Can I choose image resolution?", answer: "Yes. PDF pages can be rendered at standard, high, very high or maximum resolution. Higher settings create larger files and use more memory." },
+      { question: "Are my files uploaded?", answer: "Conversion takes place locally in your browser. The PDF processing libraries are loaded from a public CDN when needed." },
+      { question: "Does the tool support large documents?", answer: "It supports multi-page PDFs, but very large documents or maximum-resolution exports may use substantial device memory. Convert large files in smaller batches if needed." }
+    ],
+    added: "2026-12-14",
   },
 ];
 
