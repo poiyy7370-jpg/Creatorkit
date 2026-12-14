@@ -92,10 +92,10 @@ export const tools: Tool[] = [
     slug: "hashtag-generator",
     name: "Hashtag Generator",
     category: "Instagram",
-    description: "Turn a topic into relevant, copy-ready hashtags.",
+    description: "Generate topic-based hashtag ideas for Instagram, TikTok and YouTube.",
     seoTitle: "Free Hashtag Generator for Instagram | CreatorKit",
-    metaDescription: "Generate relevant Instagram hashtags for your topic. Copy ready-to-use hashtags with CreatorKit for free.",
-    content: "CreatorKit Hashtag Generator helps social media creators find hashtag ideas based on a topic or keyword. Hashtags can help organize content and make posts easier to discover through relevant searches. Enter a subject or keyword to generate hashtag suggestions that you can review and use in your social media posts.",
+    metaDescription: "Generate hashtag ideas for Instagram, TikTok and YouTube from a topic or niche. Review relevant suggestions and copy your selected tags for free.",
+    content: "CreatorKit's free hashtag generator turns a topic or niche into keyword-based hashtag ideas for Instagram, TikTok and YouTube. Enter a clear subject such as home gardening, choose a platform, and select how many suggestions to generate. The tool builds suggestions from the words in your topic and a small set of platform-related tags, then lets you copy them. It does not connect to live trend feeds or report hashtag popularity, search volume or engagement. Use it to brainstorm a starting list, then keep only tags that accurately describe your specific post and audience.",
     howToUse: [
       "Open the Hashtag Generator.",
       "Enter your topic, niche or keyword.",
@@ -105,20 +105,28 @@ export const tools: Tool[] = [
     ],
     faqs: [
       {
-        question: "Is this hashtag generator free?",
-        answer: "Yes, you can generate hashtag ideas using CreatorKit for free."
+        question: "Is CreatorKit Hashtag Generator free?",
+        answer: "Yes. You can generate and copy hashtag ideas without creating an account."
       },
       {
-        question: "Can I use these hashtags on Instagram?",
-        answer: "Yes, you can use relevant suggestions in Instagram posts and captions."
+        question: "Can I use the generator for Instagram, TikTok and YouTube?",
+        answer: "Yes. Choose Instagram, TikTok or YouTube in the platform selector before generating suggestions."
       },
       {
-        question: "Can hashtags help my posts reach more people?",
-        answer: "Relevant hashtags can help categorize your content, but they do not guarantee more views or followers."
+        question: "Does this tool show live trending hashtags?",
+        answer: "No. It creates keyword-based suggestions from your topic and platform selection. It does not fetch live trend rankings, popularity, search volume or engagement data."
+      },
+      {
+        question: "How can I get more relevant hashtag ideas?",
+        answer: "Enter a specific topic or niche, choose the platform where you will publish, and review each suggestion. Remove tags that do not describe the actual post."
+      },
+      {
+        question: "Can hashtags guarantee more views or followers?",
+        answer: "No. Relevant hashtags can help describe and categorize a post, but they cannot guarantee reach, views or followers."
       },
       {
         question: "Should I use every generated hashtag?",
-        answer: "No, choose hashtags that accurately describe your post and audience."
+        answer: "No. Select only the suggestions that accurately match your content and audience."
       }
     ],
     popular: true,

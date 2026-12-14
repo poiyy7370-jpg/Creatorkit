@@ -25,12 +25,12 @@ export const toolGuides: Record<string, ToolGuide> = {
     example: "A creator can draft a short profile bio, check its character length, and trim extra wording while keeping the main message clear."
   },
   "hashtag-generator": {
-    overview: "Hashtags describe the subject or community connected with a post. A useful set is specific to the actual image, video or discussion rather than a long list of popular but unrelated terms. This generator provides ideas; you should review every suggestion before publishing.",
-    bestFor: ["Brainstorming topic-specific tags for a post", "Finding related terms for a content series", "Building a small, consistent hashtag list for a niche"],
-    workflow: ["Enter the main topic, product, activity or audience.", "Generate suggestions and read each one.", "Remove tags that do not accurately describe the post.", "Keep a balanced selection of broad and specific terms, then copy it."],
-    qualityTips: ["Use only tags that match the post.", "Check spelling and whether a tag has an unintended meaning.", "Avoid repeating the same large block of tags on every post; relevance is more useful than volume."],
-    limitations: "Hashtags do not guarantee reach, views or followers. Platform discovery systems change, and the best approach depends on the audience and current platform guidance.",
-    example: "For a short video about home gardening, select relevant gardening and plant-care terms rather than unrelated trending tags."
+    overview: "CreatorKit's hashtag generator is a keyword-based brainstorming tool for Instagram, TikTok and YouTube. It combines the words in a topic or niche with a small set of platform-related terms to create suggestions you can review and copy. It does not read live trend feeds, measure hashtag popularity or predict how many people will see a post. Treat the output as a first draft and keep only tags that accurately describe the content.",
+    bestFor: ["Brainstorming topic-specific tags before publishing a social post", "Finding related wording for a recurring content series", "Preparing a starting list for Instagram, TikTok or YouTube"],
+    workflow: ["Enter one clear topic or niche, such as home gardening or beginner photography.", "Choose the platform where the post will appear.", "Select the number of suggestions and generate the list.", "Read each suggestion, remove generic or unrelated tags, and copy only the relevant ones."],
+    qualityTips: ["Use a specific subject instead of a broad one-word topic when possible.", "Keep a mix of direct topic terms and useful subtopic phrases.", "Check spelling and make sure each tag has the intended meaning.", "Do not assume a generated tag is currently popular; check the platform itself if trend status matters."],
+    limitations: "Suggestions are generated from the words you enter and a small set of platform-related terms. The tool does not access live hashtag trends, search-volume estimates or engagement analytics. Hashtags do not guarantee reach, views or followers, and platform discovery rules can change.",
+    example: "Enter home gardening and choose Instagram. The tool can suggest topic tags such as #homegardening, #home, #gardening and #gardeningtips. Review the list, remove anything that does not fit your specific post, and do not treat the suggestions as a live popularity ranking."
   },
   "youtube-title-generator": {
     overview: "A video title should tell viewers what they will get from the video. A generator can help explore different angles, such as a how-to title, a question or a concise description, but the final wording must match the content viewers will actually see.",
