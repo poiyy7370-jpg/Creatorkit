@@ -1,8 +1,10 @@
-
 import type { Metadata } from "next";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { tools, site } from "@/lib/tools";
 import AdSlot from "@/components/AdSlot";
+import ToolCard from "@/components/ToolCard";
+import JsonLd from "@/components/JsonLd";
 import WordCounter from "@/components/tools/WordCounter";
 import CharacterCounter from "@/components/tools/CharacterCounter";
 import HashtagGenerator from "@/components/tools/HashtagGenerator";
@@ -87,53 +89,150 @@ export default function ToolPage({
 
   if (!t || !C) notFound();
 
+  const baseUrl = site.url.replace(/\/+$/, "");
+  const url = `${baseUrl}/tools/${t.slug}`;
+  const faqs = t.faqs ?? [];
+
+  const related = [
+    ...tools.filter((x) => x.slug !== t.slug && x.category === t.category),
+    ...tools.filter((x) => x.slug !== t.slug && x.category !== t.category),
+  ].slice(0, 3);
+
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        name: t.name,
+        description: t.metaDescription || t.description,
+        url,
+        applicationCategory: "UtilitiesApplication",
+        operatingSystem: "Any (web browser)",
+        offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+        publisher: { "@type": "Organization", name: "MZ Digital Marketing" },
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: baseUrl },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "All Tools",
+            item: `${baseUrl}/tools`,
+          },
+          { "@type": "ListItem", position: 3, name: t.name, item: url },
+        ],
+      },
+      ...(faqs.length > 0
+        ? [
+            {
+              "@type": "FAQPage",
+              mainEntity: faqs.map((faq) => ({
+                "@type": "Question",
+                name: faq.question,
+                acceptedAnswer: { "@type": "Answer", text: faq.answer },
+              })),
+            },
+          ]
+        : []),
+    ],
+  };
+
   return (
     <article className="mx-auto max-w-3xl">
-      <h1 className="text-3xl font-bold">{t.name}</h1>
+      <JsonLd data={jsonLd} />
 
-      <p className="mt-2 mb-6 text-slate-600 dark:text-slate-400">
-        {t.description}
-      </p>
+      <nav aria-label="Breadcrumb" className="mb-5 text-sm text-slate-400">
+        <ol className="flex flex-wrap items-center gap-2">
+          <li>
+            <Link href="/" className="transition-colors hover:text-amber-400">
+              Home
+            </Link>
+          </li>
+          <li aria-hidden="true">/</li>
+          <li>
+            <Link
+              href="/tools"
+              className="transition-colors hover:text-amber-400"
+            >
+              All Tools
+            </Link>
+          </li>
+          <li aria-hidden="true">/</li>
+          <li aria-current="page" className="text-slate-200">
+            {t.name}
+          </li>
+        </ol>
+      </nav>
+
+      <span className="inline-flex rounded-full border border-amber-400/30 bg-amber-400/10 px-3 py-1 text-xs font-semibold text-amber-400">
+        {t.category}
+      </span>
+
+      <h1 className="mt-3 text-3xl font-bold text-white">{t.name}</h1>
+
+      <p className="mb-6 mt-2 text-slate-400">{t.description}</p>
 
       <C />
 
       <AdSlot id={`ad-${t.slug}`} />
 
       <section className="mt-10 space-y-4">
-        <h2 className="text-2xl font-bold">
-          About {t.name}
-        </h2>
+        <h2 className="text-2xl font-bold text-white">About {t.name}</h2>
 
-        <p className="text-slate-600 dark:text-slate-400">
-          {t.content}
-        </p>
+        <p className="leading-7 text-slate-400">{t.content}</p>
 
-        <h2 className="text-2xl font-bold">
+        <h2 className="pt-4 text-2xl font-bold text-white">
           How to Use {t.name}
         </h2>
 
-        <ol className="list-decimal space-y-2 pl-6 text-slate-600 dark:text-slate-400">
+        <ol className="list-decimal space-y-2 pl-6 leading-7 text-slate-400">
           {(t.howToUse ?? []).map((step, index) => (
             <li key={index}>{step}</li>
           ))}
         </ol>
 
-        <h2 className="text-2xl font-bold">
-          Frequently Asked Questions
-        </h2>
+        {faqs.length > 0 && (
+          <>
+            <h2 className="pt-4 text-2xl font-bold text-white">
+              Frequently Asked Questions
+            </h2>
 
-        {(t.faqs ?? []).map((faq, index) => (
-          <div
-            key={index}
-            className="border-b border-slate-200 py-4 dark:border-slate-700"
-          >
-            <h3 className="font-semibold">{faq.question}</h3>
-            <p className="mt-2 text-slate-600 dark:text-slate-400">
-              {faq.answer}
-            </p>
-          </div>
-        ))}
+            {faqs.map((faq, index) => (
+              <div
+                key={index}
+                className="border-b border-slate-700 py-4 last:border-0"
+              >
+                <h3 className="font-semibold text-white">{faq.question}</h3>
+                <p className="mt-2 leading-7 text-slate-400">{faq.answer}</p>
+              </div>
+            ))}
+          </>
+        )}
       </section>
+
+      {related.length > 0 && (
+        <section aria-labelledby="related" className="mt-14">
+          <div className="mb-5 flex flex-wrap items-end justify-between gap-3">
+            <h2 id="related" className="text-2xl font-bold text-white">
+              More Free Tools
+            </h2>
+            <Link
+              href="/tools"
+              className="text-sm font-semibold text-amber-400 transition-colors hover:text-amber-300"
+            >
+              Browse all tools →
+            </Link>
+          </div>
+
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {related.map((r) => (
+              <ToolCard key={r.slug} t={r} />
+            ))}
+          </div>
+        </section>
+      )}
     </article>
   );
 }

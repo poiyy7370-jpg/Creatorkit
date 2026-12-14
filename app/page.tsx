@@ -1,8 +1,11 @@
-
 import type { Metadata } from "next";
+import Link from "next/link";
 import ToolSearch from "@/components/ToolSearch";
 import ToolCard from "@/components/ToolCard";
+import ToolExplorer from "@/components/ToolExplorer";
+import JsonLd from "@/components/JsonLd";
 import { tools, site } from "@/lib/tools";
+import { featuredSlugs } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: "Free Online Tools for Content Creators",
@@ -21,9 +24,52 @@ export const metadata: Metadata = {
   },
 };
 
+const steps = [
+  {
+    title: "Pick a tool",
+    text: "Search or browse by category to find the tool you need.",
+  },
+  {
+    title: "Add your text or file",
+    text: "Type your topic or choose a file from your device. No account needed.",
+  },
+  {
+    title: "Copy or download",
+    text: "Review the result, then copy it or save it to your device.",
+  },
+];
+
 export default function Home() {
+  const baseUrl = site.url.replace(/\/+$/, "");
+
+  const featured = featuredSlugs
+    .map((slug) => tools.find((t) => t.slug === slug))
+    .filter((t): t is (typeof tools)[number] => Boolean(t));
+
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        name: site.name,
+        url: baseUrl,
+        description:
+          "Free browser-based tools for content creators and digital marketers.",
+        publisher: { "@type": "Organization", name: "MZ Digital Marketing" },
+      },
+      {
+        "@type": "Organization",
+        name: "MZ Digital Marketing",
+        url: baseUrl,
+        logo: `${baseUrl}/mz-logo.png`,
+      },
+    ],
+  };
+
   return (
     <div className="space-y-16">
+      <JsonLd data={jsonLd} />
+
       <section className="relative isolate overflow-hidden rounded-3xl border border-amber-400/30 bg-gradient-to-br from-slate-950 via-[#100b24] to-purple-950 px-5 py-16 text-center shadow-2xl sm:px-10 sm:py-24">
         <div className="pointer-events-none absolute -left-20 top-10 h-64 w-64 rounded-full bg-purple-600/20 blur-3xl" />
         <div className="pointer-events-none absolute -right-20 bottom-0 h-64 w-64 rounded-full bg-amber-500/20 blur-3xl" />
@@ -74,45 +120,94 @@ export default function Home() {
                 className="rounded-xl border border-white/10 bg-white/5 px-3 py-5 backdrop-blur-sm"
               >
                 <div className="text-3xl">{icon}</div>
-                <h3 className="mt-2 text-sm font-bold text-white">
-                  {title}
-                </h3>
-                <p className="mt-1 text-xs text-slate-400">
-                  {subtitle}
-                </p>
+                <h3 className="mt-2 text-sm font-bold text-white">{title}</h3>
+                <p className="mt-1 text-xs text-slate-400">{subtitle}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      <section aria-labelledby="pop">
+      {featured.length > 0 && (
+        <section aria-labelledby="featured">
+          <div className="mb-7 flex flex-wrap items-end justify-between gap-3">
+            <div>
+              <h2
+                id="featured"
+                className="text-3xl font-extrabold text-white"
+              >
+                Popular Tools
+              </h2>
+              <p className="mt-2 text-slate-400">
+                Start with the tools creators reach for most.
+              </p>
+            </div>
+
+            <Link
+              href="/tools"
+              className="text-sm font-semibold text-amber-400 transition-colors hover:text-amber-300"
+            >
+              View all {tools.length} tools →
+            </Link>
+          </div>
+
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {featured.map((t) => (
+              <ToolCard key={t.slug} t={t} />
+            ))}
+          </div>
+        </section>
+      )}
+
+      <section aria-labelledby="all-tools">
         <div className="mb-7 flex flex-wrap items-center justify-between gap-3">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-widest text-amber-500">
-              Explore CreatorKit
-            </p>
             <h2
-              id="pop"
-              className="mt-2 text-3xl font-extrabold text-slate-900 dark:text-white"
+              id="all-tools"
+              className="text-3xl font-extrabold text-white"
             >
               All Creator Tools
             </h2>
-            <p className="mt-2 text-slate-600 dark:text-slate-400">
-              Everything you need to create, edit and grow.
+            <p className="mt-2 text-slate-400">
+              Everything you need to create, edit and grow. Filter by
+              category to narrow it down.
             </p>
           </div>
 
-          <span className="rounded-full border border-amber-500/30 bg-amber-500/10 px-4 py-2 text-sm font-semibold text-amber-600 dark:text-amber-400">
+          <span className="rounded-full border border-amber-500/30 bg-amber-500/10 px-4 py-2 text-sm font-semibold text-amber-400">
             {tools.length} Tools Available
           </span>
         </div>
 
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {tools.map((t) => (
-            <ToolCard key={t.slug} t={t} />
+        <ToolExplorer />
+      </section>
+
+      <section aria-labelledby="how-it-works">
+        <h2
+          id="how-it-works"
+          className="text-3xl font-extrabold text-white"
+        >
+          How CreatorKit Works
+        </h2>
+
+        <ol className="mt-7 grid gap-4 sm:grid-cols-3">
+          {steps.map((step, i) => (
+            <li
+              key={step.title}
+              className="rounded-2xl border border-amber-400/20 bg-slate-900/60 p-6"
+            >
+              <span className="flex h-9 w-9 items-center justify-center rounded-full bg-amber-400 text-sm font-black text-black">
+                {i + 1}
+              </span>
+              <h3 className="mt-4 text-lg font-bold text-white">
+                {step.title}
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed text-slate-400">
+                {step.text}
+              </p>
+            </li>
           ))}
-        </div>
+        </ol>
       </section>
 
       <section className="rounded-3xl border border-amber-400/20 bg-slate-900 p-7 sm:p-10">
@@ -163,18 +258,18 @@ export default function Home() {
           </p>
 
           <div className="mt-8 flex flex-wrap gap-4">
-            <a
+            <Link
               href="/about"
               className="font-semibold text-amber-400 hover:text-amber-300"
             >
               Learn More About Us →
-            </a>
-            <a
+            </Link>
+            <Link
               href="/contact"
               className="font-semibold text-amber-400 hover:text-amber-300"
             >
               Contact CreatorKit →
-            </a>
+            </Link>
           </div>
         </div>
       </section>

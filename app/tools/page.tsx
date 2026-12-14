@@ -1,6 +1,6 @@
-
 import type { Metadata } from "next";
-import ToolCard from "@/components/ToolCard";
+import ToolExplorer from "@/components/ToolExplorer";
+import JsonLd from "@/components/JsonLd";
 import { tools, site } from "@/lib/tools";
 
 export const metadata: Metadata = {
@@ -21,15 +21,31 @@ export const metadata: Metadata = {
 };
 
 export default function All() {
+  const baseUrl = site.url.replace(/\/+$/, "");
+
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: "CreatorKit free tools",
+    itemListElement: tools.map((t, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: t.name,
+      url: `${baseUrl}/tools/${t.slug}`,
+    })),
+  };
+
   return (
     <>
-      <h1 className="mb-6 text-3xl font-bold">All Creator Tools</h1>
+      <JsonLd data={jsonLd} />
 
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {tools.map((t) => (
-          <ToolCard key={t.slug} t={t} />
-        ))}
-      </div>
+      <h1 className="text-3xl font-bold text-white">All Creator Tools</h1>
+      <p className="mb-8 mt-2 max-w-2xl text-slate-400">
+        {tools.length} free tools for YouTube, Instagram, TikTok and everyday
+        content work. Pick a category to narrow the list.
+      </p>
+
+      <ToolExplorer />
     </>
   );
 }
