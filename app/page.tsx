@@ -13,14 +13,14 @@ export const metadata: Metadata = {
     "Use free online tools for YouTube, Instagram, TikTok and digital marketing. Create hashtags, thumbnails, QR codes and more with CreatorKit.",
   alternates: {
     // Keep the homepage canonical identical to the root URL in the sitemap.
-    canonical: `${site.url.replace(/\/+$/, "")}/`,
+    canonical: "/",
   },
   openGraph: {
     siteName: site.name,
     title: "Free Online Tools for Content Creators | CreatorKit",
     description:
       "Explore free browser-based tools for content creators and digital marketers.",
-    url: `${site.url.replace(/\/+$/, "")}/`,
+    url: site.url,
     type: "website",
   },
 };
@@ -41,7 +41,7 @@ const steps = [
 ];
 
 export default function Home() {
-  const baseUrl = `${site.url.replace(/\/+$/, "")}/`;
+  const baseUrl = site.url.replace(/\/+$/, "");
 
   const featured = featuredSlugs
     .map((slug) => tools.find((t) => t.slug === slug))
@@ -62,7 +62,7 @@ export default function Home() {
         "@type": "Organization",
         name: "MZ Digital Marketing",
         url: baseUrl,
-        logo: `${baseUrl}mz-logo.png`,
+        logo: `${baseUrl}/mz-logo.png`,
       },
     ],
   };
