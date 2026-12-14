@@ -486,5 +486,5 @@ export const categories = ["YouTube", "Instagram", "Image", "Text", "AI"] as con
 export const site = {
   name: "CreatorKit",
   tagline: "Free Tools. Smarter Creation.",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
+  url: process.env.NEXT_PUBLIC_SITE_URL?.trim().replace(/\/+$/, "") || "https://creatorkit-three.vercel.app",
 };
