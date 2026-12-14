@@ -7,8 +7,8 @@ export default function ImageResizer() {
   const [out, setOut] = useState<{ blob: Blob; url: string } | null>(null); const [msg, setMsg] = useState("");
   useEffect(() => { if (img) { setW(String(img.naturalWidth)); setH(String(img.naturalHeight)); setOut(null); } }, [img]);
   const ratio = img ? img.naturalWidth / img.naturalHeight : 1;
-  const setWidth = (v: string) => { setW(v); if (lock && +v > 0) setH(String(Math.round(+v / ratio))); };
-  const setHeight = (v: string) => { setH(v); if (lock && +v > 0) setW(String(Math.round(+v * ratio))); };
+  const setWidth = (v: string) => { setOut(null); setW(v); if (lock && +v > 0) setH(String(Math.round(+v / ratio))); };
+  const setHeight = (v: string) => { setOut(null); setH(v); if (lock && +v > 0) setW(String(Math.round(+v * ratio))); };
   const run = async () => {
     setMsg(""); const nw = Math.round(+w), nh = Math.round(+h);
     if (!img || !file) return;
@@ -31,10 +31,11 @@ export default function ImageResizer() {
         <label className="text-sm">Height (px)<input className="input mt-1" inputMode="numeric" value={h} onChange={e => setHeight(e.target.value)} /></label>
       </div>
       <label className="flex items-center gap-2 text-sm"><input type="checkbox" checked={lock} onChange={e => setLock(e.target.checked)} />Keep aspect ratio</label>
-      <label className="block text-sm">Output format<select className="input mt-1" value={format} onChange={e=>setFormat(e.target.value)}><option value="original">Keep original format</option><option value="image/webp">WebP</option><option value="image/jpeg">JPG</option><option value="image/png">PNG</option></select></label>\n      <button className="btn" onClick={run}>Resize image</button>
+      <label className="block text-sm">Output format<select className="input mt-1" value={format} onChange={e=>{setFormat(e.target.value);setOut(null);}}><option value="original">Keep original format</option><option value="image/webp">WebP</option><option value="image/jpeg">JPG</option><option value="image/png">PNG</option></select></label>
+      <button className="btn" onClick={run}>Resize image</button>
       {msg && <p role="alert" className="text-sm text-red-600">{msg}</p>}
       {out && <div className="space-y-3"><img src={out.url} alt="Resized preview" className="max-h-72 rounded border" /><p className="text-sm">Result: {Math.round(+w)}×{Math.round(+h)}px, {fmtBytes(out.blob.size)}</p>
-        <button className="btn" onClick={() => downloadBlob(out.blob, `${file.name.replace(/\.[^.]+$/, "")}-${Math.round(+w)}x${Math.round(+h)}.${extOf(file.type)}`)}>Download</button></div>}
+        <button className="btn" onClick={() => downloadBlob(out.blob, `${file.name.replace(/\.[^.]+$/, "")}-${Math.round(+w)}x${Math.round(+h)}.${extOf(out.blob.type)}`)}>Download</button></div>}
     </div>}
   </div>);
 }

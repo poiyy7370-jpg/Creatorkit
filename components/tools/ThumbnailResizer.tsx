@@ -25,8 +25,10 @@ export default function ThumbnailResizer() {
     {err && <p role="alert" className="mt-3 text-sm text-red-600">{err}</p>}
     {img && file && <div className="mt-5 space-y-4">
       <p className="text-sm">Original: {img.naturalWidth}×{img.naturalHeight}px, {fmtBytes(file.size)}</p>
-      <label className="text-sm">Fit method<select className="input mt-1" value={mode} onChange={e => setMode(e.target.value as "cover" | "contain")}><option value="cover">Fill 16:9 (crops edges)</option><option value="contain">Fit whole image (black bars)</option></select></label>
-      <label className="block text-sm">Canvas background<input className="ml-3 h-9 w-16 align-middle" type="color" value={background} onChange={e=>setBackground(e.target.value)}/></label>\n      <label className="block text-sm">Starting JPG quality: {quality}%<input className="w-full" type="range" min={60} max={95} value={quality} onChange={e=>setQuality(Number(e.target.value))}/></label>\n      <button className="btn" onClick={run}>Create 1280×720 thumbnail</button>
+      <label className="text-sm">Fit method<select className="input mt-1" value={mode} onChange={e => { setMode(e.target.value as "cover" | "contain"); setOut(null); }}><option value="cover">Fill 16:9 (crops edges)</option><option value="contain">Fit whole image (black bars)</option></select></label>
+      <label className="block text-sm">Canvas background<input className="ml-3 h-9 w-16 align-middle" type="color" value={background} onChange={e=>{setBackground(e.target.value);setOut(null);}}/></label>
+      <label className="block text-sm">Starting JPG quality: {quality}%<input className="w-full" type="range" min={60} max={95} value={quality} onChange={e=>{setQuality(Number(e.target.value));setOut(null);}}/></label>
+      <button className="btn" onClick={run}>Create 1280×720 thumbnail</button>
       {msg && <p role="alert" className="text-sm text-red-600">{msg}</p>}
       {out && <div className="space-y-3"><img src={out.url} alt="Thumbnail preview" className="w-full max-w-xl rounded border" style={{ aspectRatio: "16/9" }} /><p className="text-sm">1280×720px JPG, {fmtBytes(out.blob.size)} {out.blob.size <= LIMIT ? "(under YouTube’s 2 MB limit)" : ""}</p>
         <button className="btn" onClick={() => downloadBlob(out.blob, `${file.name.replace(/\.[^.]+$/, "")}-thumbnail-1280x720.jpg`)}>Download</button></div>}
