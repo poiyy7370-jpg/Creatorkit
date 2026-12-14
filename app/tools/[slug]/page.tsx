@@ -93,6 +93,7 @@ export default async function ToolPage({
   if (!t || !C) notFound();
 
   const baseUrl = site.url.replace(/\/+$/, "");
+  const homeUrl = baseUrl;
   const url = `${baseUrl}/tools/${t.slug}`;
   const faqs = t.faqs ?? [];
   const guide = toolGuides[t.slug];
@@ -118,7 +119,7 @@ export default async function ToolPage({
       {
         "@type": "BreadcrumbList",
         itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: baseUrl },
+          { "@type": "ListItem", position: 1, name: "Home", item: homeUrl },
           {
             "@type": "ListItem",
             position: 2,

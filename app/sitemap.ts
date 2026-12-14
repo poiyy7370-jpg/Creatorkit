@@ -1,8 +1,11 @@
-
 import type { MetadataRoute } from "next";
 import { tools, site } from "@/lib/tools";
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  const baseUrl = site.url.replace(/\/+$/, "");
+
+  // Keep the root URL slashless, matching Next.js's emitted homepage canonical.
+  // Other routes also use Next.js's default slashless path format.
   const pages = [
     "",
     "/tools",
@@ -15,12 +18,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...tools.map((tool) => `/tools/${tool.slug}`),
   ];
 
-  const baseUrl = site.url.replace(/\/+$/, "");
-
-  return pages.map((page) => ({
-    url: `${baseUrl}${page ? `/${page.replace(/^\/+/, "")}` : ""}`,
-    lastModified: new Date(),
+  return pages.map((path) => ({
+    url: `${baseUrl}${path}`,
     changeFrequency: "weekly",
-    priority: page === "" ? 1 : 0.8,
+    priority: path === "" ? 1 : 0.8,
   }));
 }

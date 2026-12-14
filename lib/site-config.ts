@@ -29,4 +29,5 @@ export const featuredSlugs = [
   "youtube-title-generator",
   "ai-photo-enhancer",
   "image-compressor",
+  "word-counter",
 ];

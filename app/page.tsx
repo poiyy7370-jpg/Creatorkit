@@ -12,6 +12,7 @@ export const metadata: Metadata = {
   description:
     "Use free online tools for YouTube, Instagram, TikTok and digital marketing. Create hashtags, thumbnails, QR codes and more with CreatorKit.",
   alternates: {
+    // Keep the homepage canonical identical to the root URL in the sitemap.
     canonical: "/",
   },
   openGraph: {
