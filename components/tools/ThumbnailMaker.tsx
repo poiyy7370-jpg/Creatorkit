@@ -301,7 +301,9 @@ export default function ThumbnailMaker() {
     );
   }
 
-  function resetDesign() { setPlatform("YouTube"); setPhoto(""); setHeadline("YOUR TITLE HERE"); setSubtitle("Make something amazing!"); setTextColor("#ffffff"); setBgColor("#243b80"); setFontSize(76); setOutline(true); setGlow(false); setShadow(true); setTextStyle("impact"); resetEffects(); }\n\n  function resetEffects() {
+  function resetDesign() { setPlatform("YouTube"); setPhoto(""); setHeadline("YOUR TITLE HERE"); setSubtitle("Make something amazing!"); setTextColor("#ffffff"); setBgColor("#243b80"); setFontSize(76); setOutline(true); setGlow(false); setShadow(true); setTextStyle("impact"); resetEffects(); }
+
+  function resetEffects() {
     setEffect("original");
     setBrightness(100);
     setContrast(100);
