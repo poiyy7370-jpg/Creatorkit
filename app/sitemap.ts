@@ -4,8 +4,8 @@ import { tools, site } from "@/lib/tools";
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = site.url.replace(/\/+$/, "");
 
-  // The root URL is serialized with a trailing slash; all other routes use
-  // Next.js's default slashless path format, matching their canonical tags.
+  // Keep the root URL slashless, matching Next.js's emitted homepage canonical.
+  // Other routes also use Next.js's default slashless path format.
   const pages = [
     "",
     "/tools",
