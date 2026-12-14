@@ -478,7 +478,7 @@ export const tools: Tool[] = [
       }
     ],
     added: "2026-11-13",
-  },,
+  },
 
   {
     slug: "image-pdf-to-text",
