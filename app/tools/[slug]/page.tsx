@@ -19,6 +19,8 @@ import ThumbnailResizer from "@/components/tools/ThumbnailResizer";
 import ThumbnailMaker from "@/components/tools/ThumbnailMaker";
 import VideoToShorts from "@/components/video/VideoToShorts";
 import AIPhotoEnhancer from "@/components/tools/AIPhotoEnhancer";
+import ImagePdfToText from "@/components/tools/ImagePdfToText";
+import ImagePdfConverter from "@/components/tools/ImagePdfConverter";
 
 const map: Record<string, () => JSX.Element> = {
   "word-counter": WordCounter,
@@ -34,6 +36,8 @@ const map: Record<string, () => JSX.Element> = {
   "thumbnail-maker": ThumbnailMaker,
   "long-video-to-shorts": VideoToShorts,
   "ai-photo-enhancer": AIPhotoEnhancer,
+  "image-pdf-to-text": ImagePdfToText,
+  "image-pdf-converter": ImagePdfConverter,
 };
 
 export const dynamicParams = false;
