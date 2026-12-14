@@ -4,10 +4,9 @@ import { tools, site } from "@/lib/tools";
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = site.url.replace(/\/+$/, "");
 
-  // Keep the root URL slashless, matching Next.js's emitted homepage canonical.
-  // Other routes also use Next.js's default slashless path format.
+  // Match the homepage URL to the trailing-slash canonical selected by Google.
   const pages = [
-    "",
+    "/",
     "/tools",
     "/sitemap",
     "/about",
@@ -21,6 +20,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return pages.map((path) => ({
     url: `${baseUrl}${path}`,
     changeFrequency: "weekly",
-    priority: path === "" ? 1 : 0.8,
+    priority: path === "/" ? 1 : 0.8,
   }));
 }
