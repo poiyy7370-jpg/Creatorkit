@@ -52,6 +52,7 @@ const companyLinks = [
   ["Privacy Policy", "/privacy-policy"],
   ["Terms & Conditions", "/terms"],
   ["Disclaimer", "/disclaimer"],
+  ["HTML Sitemap", "/sitemap"],
 ] as const;
 
 export default function RootLayout({
