@@ -1,7 +1,7 @@
 export type Tool = {
   slug: string;
   name: string;
-  category: "YouTube" | "Instagram" | "Image" | "Text" | "AI";
+  category: "YouTube" | "Instagram" | "Image" | "Text" | "Video";
   description: string;
   seoTitle: string;
   metaDescription: string;
