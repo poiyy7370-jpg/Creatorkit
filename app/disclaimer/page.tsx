@@ -6,7 +6,7 @@ import { site } from "@/lib/tools";
 export const metadata: Metadata = {
   title: "Website Disclaimer | CreatorKit",
   description:
-    "Read CreatorKit's website disclaimer covering tool results, AI and image tools, third-party services, advertising and limitations of liability.",
+    "Read CreatorKit's website disclaimer covering tool results, image and video tools, third-party services, advertising and limitations of liability.",
   alternates: {
     canonical: "/disclaimer",
   },
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
 
 export default function DisclaimerPage() {
   return (
-    <main className="min-h-screen bg-slate-950 px-5 py-16 text-slate-200">
+    <div className="min-h-screen bg-slate-950 px-5 py-16 text-slate-200">
       <div className="mx-auto max-w-4xl">
         <div className="mb-12 text-center">
           <p className="mb-3 text-sm font-bold uppercase tracking-widest text-amber-400">
@@ -61,13 +61,13 @@ export default function DisclaimerPage() {
         </section>
 
         <section className="mb-8 rounded-2xl border border-amber-400/20 bg-slate-900 p-7">
-          <h2 className="mb-3 text-2xl font-bold text-white">3. AI and Image Tools</h2>
+          <h2 className="mb-3 text-2xl font-bold text-white">3. Image and Video Tools</h2>
           <p className="leading-8 text-slate-300">
-            Some tools provide automated image effects, adjustments or
-            generated text. Results may vary depending on the original
-            content and selected settings. An enhancement effect does not
-            necessarily represent genuine AI upscaling or professional
-            image restoration.
+            The Photo Enhancer provides browser-based image adjustments, while the
+            Video to Shorts Converter analyzes video frames to suggest clip
+            segments. Results may vary depending on the original content and
+            selected settings. These tools do not guarantee professional
+            image restoration or a particular video outcome.
           </p>
         </section>
 
@@ -120,6 +120,6 @@ export default function DisclaimerPage() {
           </Link>
         </div>
       </div>
-    </main>
+    </div>
   );
 }
