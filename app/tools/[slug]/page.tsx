@@ -5,6 +5,7 @@ import { tools, site } from "@/lib/tools";
 import AdSlot from "@/components/AdSlot";
 import ToolCard from "@/components/ToolCard";
 import JsonLd from "@/components/JsonLd";
+import { toolGuides } from "@/lib/tool-guides";
 import WordCounter from "@/components/tools/WordCounter";
 import CharacterCounter from "@/components/tools/CharacterCounter";
 import HashtagGenerator from "@/components/tools/HashtagGenerator";
@@ -92,6 +93,7 @@ export default function ToolPage({
   const baseUrl = site.url.replace(/\/+$/, "");
   const url = `${baseUrl}/tools/${t.slug}`;
   const faqs = t.faqs ?? [];
+  const guide = toolGuides[t.slug];
 
   const related = [
     ...tools.filter((x) => x.slug !== t.slug && x.category === t.category),
@@ -192,6 +194,34 @@ export default function ToolPage({
             <li key={index}>{step}</li>
           ))}
         </ol>
+
+        {guide && (
+          <>
+            <h2 className="pt-4 text-2xl font-bold text-white">Practical Guide</h2>
+            <p className="leading-7 text-slate-400">{guide.overview}</p>
+
+            <h3 className="pt-2 text-lg font-semibold text-white">When This Tool Is Useful</h3>
+            <ul className="list-disc space-y-2 pl-6 leading-7 text-slate-400">
+              {guide.bestFor.map((item) => <li key={item}>{item}</li>)}
+            </ul>
+
+            <h3 className="pt-2 text-lg font-semibold text-white">A Helpful Workflow</h3>
+            <ol className="list-decimal space-y-2 pl-6 leading-7 text-slate-400">
+              {guide.workflow.map((item) => <li key={item}>{item}</li>)}
+            </ol>
+
+            <h3 className="pt-2 text-lg font-semibold text-white">Tips for Better Results</h3>
+            <ul className="list-disc space-y-2 pl-6 leading-7 text-slate-400">
+              {guide.qualityTips.map((item) => <li key={item}>{item}</li>)}
+            </ul>
+
+            <h3 className="pt-2 text-lg font-semibold text-white">Example</h3>
+            <p className="leading-7 text-slate-400">{guide.example}</p>
+
+            <h3 className="pt-2 text-lg font-semibold text-white">Important Limitations</h3>
+            <p className="leading-7 text-slate-400">{guide.limitations}</p>
+          </>
+        )}
 
         {faqs.length > 0 && (
           <>

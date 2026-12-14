@@ -5,6 +5,8 @@ import Link from "next/link";
 import { site, tools } from "@/lib/tools";
 import { social, socialLabels, featuredSlugs } from "@/lib/site-config";
 import MobileMenu from "@/components/MobileMenu";
+import CookiePreferences from "@/components/CookiePreferences";
+import Analytics from "@/components/Analytics";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -237,6 +239,8 @@ export default function RootLayout({
             </div>
           </div>
         </footer>
+        <CookiePreferences />
+        <Analytics />
       </body>
     </html>
   );

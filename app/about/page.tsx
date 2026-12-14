@@ -88,6 +88,24 @@ export default function AboutPage() {
 
         <section className="mb-10 rounded-2xl border border-amber-400/20 bg-slate-900 p-7">
           <h2 className="mb-4 text-2xl font-bold text-white">
+            Our Tools and Editorial Approach
+          </h2>
+          <p className="mb-4 leading-8 text-slate-300">
+            CreatorKit currently brings together text utilities, social media idea
+            generators, image tools, thumbnail tools and a browser-based video workflow.
+            Each tool page includes instructions, practical use cases, quality tips and
+            limitations so visitors can decide whether a result is suitable for their task.
+          </p>
+          <p className="leading-8 text-slate-300">
+            Automated suggestions and visual effects should be reviewed before use.
+            We do not promise social media growth, guaranteed results or professional
+            outcomes from generated content. We aim to describe features accurately and
+            improve pages when a tool or workflow changes.
+          </p>
+        </section>
+
+        <section className="mb-10 rounded-2xl border border-amber-400/20 bg-slate-900 p-7">
+          <h2 className="mb-4 text-2xl font-bold text-white">
             Our Mission
           </h2>
           <p className="leading-8 text-slate-300">
