@@ -83,6 +83,13 @@ if (resourcesSource.includes('heading: "Practical checks before you publish"')) 
   console.log("PASS creator guides use topic-specific closing sections");
 }
 
+if (!sitemapSource.includes('    "/",') || sitemapSource.includes('    "",')) {
+  console.error("FAIL XML sitemap homepage URL must match the trailing-slash canonical");
+  process.exitCode = 1;
+} else {
+  console.log("PASS XML sitemap homepage URL matches the trailing-slash canonical");
+}
+
 if (!sitemapSource.includes("tools.map")) {
   console.error("FAIL XML sitemap is not dynamically including tool routes");
   process.exitCode = 1;
