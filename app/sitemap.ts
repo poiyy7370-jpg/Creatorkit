@@ -1,10 +1,9 @@
 import type { MetadataRoute } from "next";
 import { tools, site } from "@/lib/tools";
+import { resources } from "@/lib/resources";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = site.url.replace(/\/+$/, "");
-
-  // Match the homepage URL to the trailing-slash canonical selected by Google.
   const pages = [
     "",
     "/tools",
@@ -14,12 +13,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/privacy-policy",
     "/terms",
     "/disclaimer",
+    "/resources",
+    "/editorial-policy",
     ...tools.map((tool) => `/tools/${tool.slug}`),
+    ...resources.map((article) => `/resources/${article.slug}`),
   ];
 
   return pages.map((path) => ({
     url: `${baseUrl}${path}`,
+    lastModified: new Date(),
     changeFrequency: "weekly",
-    priority: path === "" ? 1 : 0.8,
+    priority: path === "" ? 1 : path === "/resources" ? 0.9 : 0.7,
   }));
 }
