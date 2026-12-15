@@ -46,7 +46,7 @@ export const resources: ResourceArticle[] = [
         "Can a reader understand the main point without guessing?",
         "Are hashtags, links and disclosures relevant?",
         "Have you checked the caption after adding the final media?"
-      ]}
+      ]},
       { heading: "Practical checks before you publish", paragraphs: [
         "Turn the advice in this guide into a repeatable checklist. Start by checking the source material and confirming that names, dates, specifications and claims are accurate. Read the draft from the perspective of someone who is new to the subject. Replace unexplained terms, remove repeated points and make each instruction clear enough to follow without guessing.",
         "Next, review the result in the place where people will use it. Check the mobile layout, links, captions, image clarity and any platform-specific requirements. Keep original files and source notes so that future updates are easier. If a detail depends on a changing third-party service, link to its official documentation and avoid presenting today's interface as permanent."
@@ -93,7 +93,7 @@ export const resources: ResourceArticle[] = [
         "Text is brief, readable and correctly spelled.",
         "Images and brand assets are authorized for use.",
         "The exported file follows current platform requirements."
-      ]}
+      ]},
       { heading: "Practical checks before you publish", paragraphs: [
         "Turn the advice in this guide into a repeatable checklist. Start by checking the source material and confirming that names, dates, specifications and claims are accurate. Read the draft from the perspective of someone who is new to the subject. Replace unexplained terms, remove repeated points and make each instruction clear enough to follow without guessing.",
         "Next, review the result in the place where people will use it. Check the mobile layout, links, captions, image clarity and any platform-specific requirements. Keep original files and source notes so that future updates are easier. If a detail depends on a changing third-party service, link to its official documentation and avoid presenting today's interface as permanent."
@@ -136,7 +136,7 @@ export const resources: ResourceArticle[] = [
         "The vertical crop keeps the important subject visible.",
         "Captions, audio and transitions have been reviewed.",
         "Music, footage and other assets are cleared for use."
-      ]}
+      ]},
       { heading: "Practical checks before you publish", paragraphs: [
         "Turn the advice in this guide into a repeatable checklist. Start by checking the source material and confirming that names, dates, specifications and claims are accurate. Read the draft from the perspective of someone who is new to the subject. Replace unexplained terms, remove repeated points and make each instruction clear enough to follow without guessing.",
         "Next, review the result in the place where people will use it. Check the mobile layout, links, captions, image clarity and any platform-specific requirements. Keep original files and source notes so that future updates are easier. If a detail depends on a changing third-party service, link to its official documentation and avoid presenting today's interface as permanent."
@@ -179,7 +179,7 @@ export const resources: ResourceArticle[] = [
         "Choose a format that suits the image content.",
         "Compare visual quality at normal viewing size.",
         "Check the final file and page on mobile."
-      ]}
+      ]},
       { heading: "Practical checks before you publish", paragraphs: [
         "Turn the advice in this guide into a repeatable checklist. Start by checking the source material and confirming that names, dates, specifications and claims are accurate. Read the draft from the perspective of someone who is new to the subject. Replace unexplained terms, remove repeated points and make each instruction clear enough to follow without guessing.",
         "Next, review the result in the place where people will use it. Check the mobile layout, links, captions, image clarity and any platform-specific requirements. Keep original files and source notes so that future updates are easier. If a detail depends on a changing third-party service, link to its official documentation and avoid presenting today's interface as permanent."
