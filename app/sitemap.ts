@@ -5,7 +5,7 @@ import { resources } from "@/lib/resources";
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = site.url.replace(/\/+$/, "");
   const pages = [
-    "/",
+    "",
     "/tools",
     "/sitemap",
     "/about",
@@ -23,6 +23,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${baseUrl}${path}`,
     lastModified: new Date(),
     changeFrequency: "weekly",
-    priority: path === "/" ? 1 : path === "/resources" ? 0.9 : 0.7,
+    priority: path === "" ? 1 : path === "/resources" ? 0.9 : 0.7,
   }));
 }
