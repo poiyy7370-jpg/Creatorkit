@@ -16,6 +16,7 @@ const robotsSource = read("app/robots.ts");
 const resourcesSource = read("lib/resources.ts");
 const resourceRouteSource = read("app/resources/[slug]/page.tsx");
 const homepageSource = read("app/page.tsx");
+const layoutSource = read("app/layout.tsx");
 
 const slugs = [...toolsSource.matchAll(/slug:\s*"([^"]+)"/g)].map((match) => match[1]);
 const uniqueSlugs = new Set(slugs);
@@ -66,6 +67,34 @@ for (const path of [
   "app/editorial-policy/page.tsx",
 ]) {
   read(path);
+}
+
+// Guard the three Search Console problem pages against canonical, sitemap,
+// and site-wide robots regressions before a deployment is built.
+for (const [path, canonical] of [
+  ["app/contact/page.tsx", "/contact"],
+  ["app/disclaimer/page.tsx", "/disclaimer"],
+  ["app/terms/page.tsx", "/terms"],
+]) {
+  const pageSource = read(path);
+  if (!pageSource.includes(`canonical: "${canonical}"`)) {
+    console.error(`FAIL ${path} must declare its own ${canonical} canonical`);
+    process.exitCode = 1;
+  } else {
+    console.log(`PASS ${canonical} declares a page-specific canonical`);
+  }
+  if (!sitemapSource.includes(`"${canonical}"`)) {
+    console.error(`FAIL XML sitemap is missing ${canonical}`);
+    process.exitCode = 1;
+  } else {
+    console.log(`PASS XML sitemap includes ${canonical}`);
+  }
+}
+if (!layoutSource.includes("robots: { index: true, follow: true }")) {
+  console.error("FAIL site-wide metadata must allow indexing and link following");
+  process.exitCode = 1;
+} else {
+  console.log("PASS site-wide metadata allows indexing and link following");
 }
 for (const path of ["app/sitemap.ts", "app/robots.ts"]) read(path);
 
