@@ -235,7 +235,7 @@ export default function RootLayout({
               <p>
                 © {new Date().getFullYear()} CreatorKit. All rights reserved.
               </p>
-              <p className="tracking-wider text-purple-400">
+              <p className="tracking-wider text-purple-300">
                 TECHNOLOGY & DIGITAL SOLUTIONS
               </p>
             </div>
