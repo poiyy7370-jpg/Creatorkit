@@ -47,6 +47,10 @@ export const resources: ResourceArticle[] = [
         "Are hashtags, links and disclosures relevant?",
         "Have you checked the caption after adding the final media?"
       ]}
+      { heading: "Practical checks before you publish", paragraphs: [
+        "Turn the advice in this guide into a repeatable checklist. Start by checking the source material and confirming that names, dates, specifications and claims are accurate. Read the draft from the perspective of someone who is new to the subject. Replace unexplained terms, remove repeated points and make each instruction clear enough to follow without guessing.",
+        "Next, review the result in the place where people will use it. Check the mobile layout, links, captions, image clarity and any platform-specific requirements. Keep original files and source notes so that future updates are easier. If a detail depends on a changing third-party service, link to its official documentation and avoid presenting today's interface as permanent."
+      ]}
     ],
     references: [
       { label: "YouTube Help: Add tags to your videos", url: "https://support.google.com/youtube/answer/146402" },
@@ -90,6 +94,10 @@ export const resources: ResourceArticle[] = [
         "Images and brand assets are authorized for use.",
         "The exported file follows current platform requirements."
       ]}
+      { heading: "Practical checks before you publish", paragraphs: [
+        "Turn the advice in this guide into a repeatable checklist. Start by checking the source material and confirming that names, dates, specifications and claims are accurate. Read the draft from the perspective of someone who is new to the subject. Replace unexplained terms, remove repeated points and make each instruction clear enough to follow without guessing.",
+        "Next, review the result in the place where people will use it. Check the mobile layout, links, captions, image clarity and any platform-specific requirements. Keep original files and source notes so that future updates are easier. If a detail depends on a changing third-party service, link to its official documentation and avoid presenting today's interface as permanent."
+      ]}
     ],
     references: [
       { label: "YouTube Help: Add video thumbnails", url: "https://support.google.com/youtube/answer/72431" },
@@ -128,6 +136,10 @@ export const resources: ResourceArticle[] = [
         "The vertical crop keeps the important subject visible.",
         "Captions, audio and transitions have been reviewed.",
         "Music, footage and other assets are cleared for use."
+      ]}
+      { heading: "Practical checks before you publish", paragraphs: [
+        "Turn the advice in this guide into a repeatable checklist. Start by checking the source material and confirming that names, dates, specifications and claims are accurate. Read the draft from the perspective of someone who is new to the subject. Replace unexplained terms, remove repeated points and make each instruction clear enough to follow without guessing.",
+        "Next, review the result in the place where people will use it. Check the mobile layout, links, captions, image clarity and any platform-specific requirements. Keep original files and source notes so that future updates are easier. If a detail depends on a changing third-party service, link to its official documentation and avoid presenting today's interface as permanent."
       ]}
     ],
     references: [
@@ -168,10 +180,63 @@ export const resources: ResourceArticle[] = [
         "Compare visual quality at normal viewing size.",
         "Check the final file and page on mobile."
       ]}
+      { heading: "Practical checks before you publish", paragraphs: [
+        "Turn the advice in this guide into a repeatable checklist. Start by checking the source material and confirming that names, dates, specifications and claims are accurate. Read the draft from the perspective of someone who is new to the subject. Replace unexplained terms, remove repeated points and make each instruction clear enough to follow without guessing.",
+        "Next, review the result in the place where people will use it. Check the mobile layout, links, captions, image clarity and any platform-specific requirements. Keep original files and source notes so that future updates are easier. If a detail depends on a changing third-party service, link to its official documentation and avoid presenting today's interface as permanent."
+      ]}
     ],
     references: [
       { label: "web.dev: Optimize images", url: "https://web.dev/learn/performance/image-performance" },
       { label: "W3C: Images tutorial", url: "https://www.w3.org/WAI/tutorials/images/" }
     ]
-  }
+  },
+  {
+    slug: "build-a-practical-content-calendar",
+    title: "How to Build a Practical Content Calendar",
+    description: "Plan useful articles, videos and social posts with a sustainable workflow for research, review and publishing.",
+    published: "2026-12-16",
+    updated: "2026-12-16",
+    sections: [
+      { heading: "Start with a clear purpose", paragraphs: [
+        "A content calendar connects ideas to dates, formats and the people responsible for the work. Start with a clear purpose: teach a skill, answer a common question, explain a product or share a useful update. A calendar should support a real audience need rather than fill every available date. Decide what readers should understand or be able to do after seeing each item.",
+        "Choose a publishing rhythm that fits the people and time available. A small team may publish one useful guide each week, while a larger team may manage several formats. Consistency means following a sustainable process, not publishing every day. Leave room for research, editing, corrections and unexpected changes instead of treating every date as fixed."
+      ]},
+      { heading: "Organize topics into useful groups", paragraphs: [
+        "Group ideas around themes that match your audience and your work. For a creator tools website, themes might include writing, image preparation, video editing, accessibility and publishing workflows. Topic groups make it easier to plan a balanced mix and notice gaps. They also help readers move from a beginner explanation to a more detailed guide.",
+        "Collect questions from support messages, comments, customer conversations and your own product experience. Check whether each idea solves a distinct problem. Avoid creating several pages that repeat the same advice with slightly different titles. A useful topic should have a clear reader, a specific question and an answer that adds something beyond the pages already available."
+      ]},
+      { heading: "Record the details each item needs", paragraphs: [
+        "A calendar entry needs more than a headline and a date. Record the intended audience, the main question, format, key takeaway, draft owner, reviewer, planned publication date and source material. Add a short note explaining what makes the piece useful. This context helps another person continue the work if the original planner is unavailable.",
+        "For articles, note supporting subtopics, examples, internal pages to link and authoritative references to check. For videos, record the main message, footage requirements, captions and rights checks. For social posts, identify the destination page and a relevant next step. Do not add factual claims unless someone can verify them before publication."
+      ]},
+      { heading: "Research and verify before drafting", paragraphs: [
+        "Use primary sources when a topic depends on platform rules, product specifications or technical instructions. Official help pages, standards bodies and product documentation are usually better references than copied summaries. Record the source title and URL so the writer and reviewer can check the original information. Note when a source was reviewed if the details are likely to change.",
+        "Separate facts from opinions and recommendations. If you describe a test, explain what was tested and what the result does and does not show. Do not invent statistics, customer stories, credentials or performance guarantees to make an article sound convincing. If reliable evidence is unavailable, narrow the claim or explain the uncertainty in plain language."
+      ]},
+      { heading: "Set a simple review and publishing workflow", paragraphs: [
+        "Give each item clear stages, such as idea, research, draft, review, approved, scheduled and published. Assign a reviewer to make the final accuracy and clarity check. Review links, spelling, dates, image permissions, accessibility text and calls to action before publication. Make sure the final page answers the question promised by its title.",
+        "After publishing, check that the page loads, its canonical URL is correct, internal links work and it appears in the XML sitemap. Add links from older pages where they genuinely help readers. A sitemap helps search engines discover URLs, but it does not guarantee crawling, indexing or ranking. Monitor search performance using verified analytics and search tools."
+      ]},
+      { heading: "Measure results and maintain the calendar", paragraphs: [
+        "Use measurements that connect to the purpose of the content. Useful signals may include relevant search impressions, engaged visits, helpful feedback, completed actions or fewer repeated support questions. A high page-view count alone does not prove that a page helped its audience. Compare similar content over a sensible period and account for seasonality or changes in distribution.",
+        "Update a page when its instructions become outdated, a reference breaks or reader feedback reveals a real gap. Keep a note of meaningful changes and update the displayed revision date only when the content has materially changed. If a page no longer serves a distinct purpose, improve it, combine it with a stronger page or remove it with an appropriate redirect."
+      ]},
+      { heading: "A practical calendar checklist", paragraphs: [
+        "Before approving a calendar item, check that it has a specific audience, a clear purpose and a useful answer. Confirm that the proposed format suits the topic and that the team has time to produce it well. Identify the sources and permissions needed, then assign a reviewer who can check the important details. A realistic plan is easier to maintain than an ambitious schedule that repeatedly slips.",
+        "A content calendar should guide decisions, not replace editorial judgment. Leave space to respond to genuine audience needs, correct mistakes and improve existing pages. Review the plan regularly and remove ideas that no longer fit. The strongest calendar is not the fullest one; it is the one that helps a team publish accurate, original and useful material consistently."
+      ], bullets: [
+        "Plan around audience questions and clear goals.",
+        "Choose a sustainable publishing rhythm.",
+        "Use primary sources and verify factual claims.",
+        "Assign an owner and reviewer to each item.",
+        "Check accessibility, links and image permissions before publishing.",
+        "Measure useful outcomes and update pages when facts change."
+      ]}
+    ],
+    references: [
+      { label: "Google Search Central: Creating helpful, reliable, people-first content", url: "https://developers.google.com/search/docs/fundamentals/creating-helpful-content" },
+      { label: "Google Search Central: SEO Starter Guide", url: "https://developers.google.com/search/docs/fundamentals/seo-starter-guide" },
+      { label: "W3C: Web Accessibility Initiative", url: "https://www.w3.org/WAI/" }
+    ]
+  },
 ];
