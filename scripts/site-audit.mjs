@@ -111,6 +111,32 @@ for (const variable of [
     process.exitCode = 1;
   }
 }
+
+const articleRecords = [...resourcesSource.matchAll(/slug:\\s*"([^"]+)"[\\s\\S]*?sections:\\s*\\[([\\s\\S]*?)\\n    \\],\\s*references:/g)];
+if (articleRecords.length < 5) {
+  console.error(`FAIL expected at least 5 detailed creator resources; found ${articleRecords.length}`);
+  process.exitCode = 1;
+}
+for (const [, slug, body] of articleRecords) {
+  const words = (body.match(/\\b[\\w'-]+\\b/g) || []).length;
+  if (words < 600) {
+    console.error(`FAIL resource article is below 600 words: ${slug} (${words})`);
+    process.exitCode = 1;
+  } else {
+    console.log(`PASS resource article depth: ${slug} (${words} words)`);
+  }
+}
+if (articleRecords.length >= 5 && articleRecords.every(([, , body]) => (body.match(/\\b[\\w'-]+\\b/g) || []).length >= 600)) {
+  console.log(`PASS all ${articleRecords.length} creator resources meet the 600-word content check`);
+}
+const resourcePageSource = read("app/resources/[slug]/page.tsx");
+if (!resourcePageSource.includes('target="_blank"') || !resourcePageSource.includes('rel="noopener noreferrer"')) {
+  console.error("FAIL external reference links must open safely in a new tab");
+  process.exitCode = 1;
+} else {
+  console.log("PASS external reference links use target and rel security attributes");
+}
+
 if (process.exitCode) {
   console.error("Site audit failed. Fix the reported issue(s) before merging.");
 } else {
