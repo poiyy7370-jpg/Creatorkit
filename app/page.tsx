@@ -5,6 +5,7 @@ import ToolCard from "@/components/ToolCard";
 import ToolExplorer from "@/components/ToolExplorer";
 import JsonLd from "@/components/JsonLd";
 import { tools, site } from "@/lib/tools";
+import { resources } from "@/lib/resources";
 import { featuredSlugs } from "@/lib/site-config";
 
 export const metadata: Metadata = {
@@ -210,6 +211,26 @@ export default function Home() {
             </li>
           ))}
         </ol>
+      </section>
+
+      <section aria-labelledby="creator-resources">
+        <div className="mb-7 flex flex-wrap items-end justify-between gap-3">
+          <div>
+            <h2 id="creator-resources" className="text-3xl font-extrabold text-white">Helpful Creator Guides</h2>
+            <p className="mt-2 text-slate-400">Practical reading for planning content and improving creative workflows.</p>
+          </div>
+          <Link href="/resources" className="text-sm font-semibold text-amber-400 hover:text-amber-300">View all resources →</Link>
+        </div>
+        <div className="grid gap-4 md:grid-cols-2">
+          {resources.slice(0, 4).map((article) => (
+            <article key={article.slug} className="rounded-2xl border border-amber-400/20 bg-slate-900 p-6">
+              <h3 className="text-lg font-bold text-white">
+                <Link href={`/resources/${article.slug}`} className="hover:text-amber-300">{article.title}</Link>
+              </h3>
+              <p className="mt-2 text-sm leading-6 text-slate-400">{article.description}</p>
+            </article>
+          ))}
+        </div>
       </section>
 
       <section className="rounded-3xl border border-amber-400/20 bg-slate-900 p-7 sm:p-10">
