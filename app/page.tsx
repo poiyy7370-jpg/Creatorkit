@@ -13,14 +13,14 @@ export const metadata: Metadata = {
     "Use free online tools for YouTube, Instagram, TikTok and digital marketing. Create hashtags, thumbnails, QR codes and more with CreatorKit.",
   alternates: {
     // Use the trailing-slash root selected by Google as the homepage canonical.
-    canonical: site.url.endsWith("/") ? site.url : `${site.url}/`,
+    canonical: site.url.replace(/\/+$/, ""),
   },
   openGraph: {
     siteName: site.name,
     title: "Free Online Tools for Content Creators | CreatorKit",
     description:
       "Explore free browser-based tools for content creators and digital marketers.",
-    url: site.url.endsWith("/") ? site.url : `${site.url}/`,
+    url: site.url.replace(/\/+$/, ""),
     type: "website",
   },
 };
@@ -42,7 +42,7 @@ const steps = [
 
 export default function Home() {
   const baseUrl = site.url.replace(/\/+$/, "");
-  const canonicalHomeUrl = `${baseUrl}/`;
+  const canonicalHomeUrl = baseUrl;
 
   const featured = featuredSlugs
     .map((slug) => tools.find((t) => t.slug === slug))
