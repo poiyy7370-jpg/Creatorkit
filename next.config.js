@@ -37,7 +37,7 @@ const nextConfig = {
               "connect-src 'self' https: wss:",
               "worker-src 'self' blob: https://cdn.jsdelivr.net https://cdnjs.cloudflare.com",
               "media-src 'self' blob: https:",
-              "frame-src 'self' https://googleads.g.doubleclick.net https://tpc.googlesyndication.com",
+              "frame-src 'self' https://www.googletagmanager.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com",
               "upgrade-insecure-requests",
             ].join("; "),
           },
