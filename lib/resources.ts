@@ -250,6 +250,30 @@ export const resources: ResourceArticle[] = [
       { heading: "Organize links and resources", paragraphs: ["Add only links that help viewers follow up, such as sources discussed in the video, a related tutorial or the official website for a product mentioned. Use descriptive labels so people know where each link leads.", "Check every destination before publishing. Disclose affiliate links, sponsorships or other material relationships clearly and follow the platform's current policies. Never use misleading link text or hide the destination's purpose."] },
       { heading: "Use chapters when they help", paragraphs: ["For longer videos, chapters can help viewers navigate to relevant sections. Use accurate timestamps and concise labels that describe the section. Confirm the current YouTube chapter requirements in its Help Center because platform rules can change.", "Do not add chapters that misrepresent the content or split a short video into unnecessary fragments. Review timestamps after the final edit, especially if the video changes."] },
       { heading: "Review before publishing", paragraphs: ["Check spelling, names, dates, product details and claims against the finished video. Make sure the description matches the actual content and includes any necessary credits or disclosures.", "Preview the description on mobile and desktop. Remove outdated links and update it if the video, resources or relevant facts change."] },
+      { heading: "Define the reader's task", paragraphs: [
+        "Start by identifying the exact task a reader is trying to complete with how to write a clear youtube video description. Separate essential information from optional detail, then arrange the explanation in the order a person will need it. The description should set a realistic expectation and the main guidance should deliver on that promise.",
+        "Consider the reader's starting point rather than assuming specialist knowledge. Explain unfamiliar terms when they first appear, give enough context for each recommendation, and distinguish general principles from platform-specific settings that may change. This makes the guidance useful to beginners without making it inaccurate for experienced readers."
+      ]},
+      { heading: "Create a repeatable workflow", paragraphs: [
+        "Turn the advice into a sequence that can be followed more than once. A useful workflow names the input, the decision to make, the action to take and the result to review. For how to write a clear youtube video description, record important choices so future updates remain consistent rather than relying on memory.",
+        "Use a small test before applying a process to a large project. Compare the result with the original goal, note what caused confusion and adjust one part at a time. A repeatable method saves effort, makes mistakes easier to spot and helps collaborators understand how the work was produced."
+      ]},
+      { heading: "Check quality and accuracy", paragraphs: [
+        "Review every factual statement against a reliable source or the actual output. Check dates, names, measurements, technical limits and examples, and avoid claims that promise guaranteed results. If a recommendation depends on a particular service or device, state that limitation so readers can decide whether it applies to them.",
+        "A useful quality check asks whether the result solves the stated problem, whether any important step is missing and whether a reader could misinterpret the wording. Replace vague advice with a concrete explanation, but do not add details that are not supported by evidence or testing."
+      ]},
+      { heading: "Make the guidance accessible", paragraphs: [
+        "Use descriptive headings, short paragraphs and plain language so readers can locate the information they need. Explain the purpose of any example and do not rely on colour, position or an image alone to communicate an important point. When media is involved, provide a text alternative or a written explanation of essential information.",
+        "Accessibility also includes predictable navigation and readable presentation on smaller screens. Check that links explain their destination, controls have understandable labels and instructions do not depend on a single input method. These practices help a wider range of people use the material and make it easier to maintain."
+      ]},
+      { heading: "Test the result before sharing", paragraphs: [
+        "Check the complete experience rather than reviewing only one isolated step. Try the workflow with a realistic example, confirm that links and settings behave as described and inspect the result on both a phone-sized screen and a larger display. Record any known limitation instead of presenting an untested assumption as a fact.",
+        "Ask a second person to follow the instructions without extra explanation when possible. Their questions can reveal missing context, unclear terminology or steps that rely on knowledge the writer takes for granted. Update the guide when the interface, standards or audience needs change."
+      ]},
+      { heading: "Measure and improve over time", paragraphs: [
+        "Choose a small number of meaningful signals that relate to the reader's original goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that every reader has the same experience.",
+        "Review feedback periodically and make focused improvements. Keep a brief note of what changed and why, remove outdated instructions and recheck any external references. A guide is more dependable when it is maintained as a living resource rather than published once and left untouched."
+      ]},
     ],
     references: [{ label: "YouTube Help: Add video chapters", url: "https://support.google.com/youtube/answer/9884579" }, { label: "YouTube Help: Video descriptions", url: "https://support.google.com/youtube/answer/12948448" }],
   },
@@ -264,6 +288,30 @@ export const resources: ResourceArticle[] = [
       { heading: "Check contrast and type size", paragraphs: ["Use sufficient contrast between text and its background. Avoid thin lettering, crowded edges and small details that disappear when the image is reduced to a phone-sized preview.", "Preview the design at the approximate size viewers will encounter. If the message is hard to read at that scale, simplify the composition or adjust the contrast and type."] },
       { heading: "Represent people and subjects accurately", paragraphs: ["Choose images that genuinely relate to the video. Avoid misleading expressions, edited scenes or visual claims that the content cannot support. Obtain permission for images you do not own and respect privacy and publicity rights.", "Keep important faces, objects and words away from areas that may be covered by interface elements or cropped in different placements. Check the final image in the actual upload workflow."] },
       { heading: "Export and review the final file", paragraphs: ["Use the platform's current recommended dimensions, aspect ratio, file type and size limits. These specifications can change, so confirm them in YouTube Help before exporting.", "Open the exported file, not just the design canvas. Check sharpness, spelling, color, crop and file size, then compare it with the video title to ensure both communicate the same subject."] },
+      { heading: "Define the reader's task", paragraphs: [
+        "Start by identifying the exact task a reader is trying to complete with make youtube thumbnails readable and accessible. Separate essential information from optional detail, then arrange the explanation in the order a person will need it. The description should set a realistic expectation and the main guidance should deliver on that promise.",
+        "Consider the reader's starting point rather than assuming specialist knowledge. Explain unfamiliar terms when they first appear, give enough context for each recommendation, and distinguish general principles from platform-specific settings that may change. This makes the guidance useful to beginners without making it inaccurate for experienced readers."
+      ]},
+      { heading: "Create a repeatable workflow", paragraphs: [
+        "Turn the advice into a sequence that can be followed more than once. A useful workflow names the input, the decision to make, the action to take and the result to review. For make youtube thumbnails readable and accessible, record important choices so future updates remain consistent rather than relying on memory.",
+        "Use a small test before applying a process to a large project. Compare the result with the original goal, note what caused confusion and adjust one part at a time. A repeatable method saves effort, makes mistakes easier to spot and helps collaborators understand how the work was produced."
+      ]},
+      { heading: "Check quality and accuracy", paragraphs: [
+        "Review every factual statement against a reliable source or the actual output. Check dates, names, measurements, technical limits and examples, and avoid claims that promise guaranteed results. If a recommendation depends on a particular service or device, state that limitation so readers can decide whether it applies to them.",
+        "A useful quality check asks whether the result solves the stated problem, whether any important step is missing and whether a reader could misinterpret the wording. Replace vague advice with a concrete explanation, but do not add details that are not supported by evidence or testing."
+      ]},
+      { heading: "Make the guidance accessible", paragraphs: [
+        "Use descriptive headings, short paragraphs and plain language so readers can locate the information they need. Explain the purpose of any example and do not rely on colour, position or an image alone to communicate an important point. When media is involved, provide a text alternative or a written explanation of essential information.",
+        "Accessibility also includes predictable navigation and readable presentation on smaller screens. Check that links explain their destination, controls have understandable labels and instructions do not depend on a single input method. These practices help a wider range of people use the material and make it easier to maintain."
+      ]},
+      { heading: "Test the result before sharing", paragraphs: [
+        "Check the complete experience rather than reviewing only one isolated step. Try the workflow with a realistic example, confirm that links and settings behave as described and inspect the result on both a phone-sized screen and a larger display. Record any known limitation instead of presenting an untested assumption as a fact.",
+        "Ask a second person to follow the instructions without extra explanation when possible. Their questions can reveal missing context, unclear terminology or steps that rely on knowledge the writer takes for granted. Update the guide when the interface, standards or audience needs change."
+      ]},
+      { heading: "Measure and improve over time", paragraphs: [
+        "Choose a small number of meaningful signals that relate to the reader's original goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that every reader has the same experience.",
+        "Review feedback periodically and make focused improvements. Keep a brief note of what changed and why, remove outdated instructions and recheck any external references. A guide is more dependable when it is maintained as a living resource rather than published once and left untouched."
+      ]},
     ],
     references: [{ label: "YouTube Help: Add custom thumbnails", url: "https://support.google.com/youtube/answer/72431" }, { label: "W3C: Understanding contrast", url: "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html" }],
   },
@@ -278,6 +326,30 @@ export const resources: ResourceArticle[] = [
       { heading: "Choose useful profile details", paragraphs: ["Include a concise description of the content, service or subject people can expect. Use line breaks only when they improve scanning, and avoid decorative symbols that make the text harder to read.", "If credentials or professional claims matter, state only qualifications that can be verified. Do not imply an official relationship with a brand or organization unless it exists."] },
       { heading: "Add one relevant next step", paragraphs: ["A call to action should tell visitors what useful action is available, such as viewing a resource, contacting the business or exploring a product. Make sure the linked destination matches the invitation.", "Check the link on a phone and ensure it opens the intended page. Avoid urgency or promises that are not supported by the offer."] },
       { heading: "Review the profile regularly", paragraphs: ["Check spelling, contact details, link destinations and the account category. Update the bio when the account focus or available services change.", "Preview the profile as a new visitor would see it. Remove outdated promotions and make sure the bio and recent posts describe the same account."] },
+      { heading: "Define the reader's task", paragraphs: [
+        "Start by identifying the exact task a reader is trying to complete with write a clear instagram bio for your profile. Separate essential information from optional detail, then arrange the explanation in the order a person will need it. The description should set a realistic expectation and the main guidance should deliver on that promise.",
+        "Consider the reader's starting point rather than assuming specialist knowledge. Explain unfamiliar terms when they first appear, give enough context for each recommendation, and distinguish general principles from platform-specific settings that may change. This makes the guidance useful to beginners without making it inaccurate for experienced readers."
+      ]},
+      { heading: "Create a repeatable workflow", paragraphs: [
+        "Turn the advice into a sequence that can be followed more than once. A useful workflow names the input, the decision to make, the action to take and the result to review. For write a clear instagram bio for your profile, record important choices so future updates remain consistent rather than relying on memory.",
+        "Use a small test before applying a process to a large project. Compare the result with the original goal, note what caused confusion and adjust one part at a time. A repeatable method saves effort, makes mistakes easier to spot and helps collaborators understand how the work was produced."
+      ]},
+      { heading: "Check quality and accuracy", paragraphs: [
+        "Review every factual statement against a reliable source or the actual output. Check dates, names, measurements, technical limits and examples, and avoid claims that promise guaranteed results. If a recommendation depends on a particular service or device, state that limitation so readers can decide whether it applies to them.",
+        "A useful quality check asks whether the result solves the stated problem, whether any important step is missing and whether a reader could misinterpret the wording. Replace vague advice with a concrete explanation, but do not add details that are not supported by evidence or testing."
+      ]},
+      { heading: "Make the guidance accessible", paragraphs: [
+        "Use descriptive headings, short paragraphs and plain language so readers can locate the information they need. Explain the purpose of any example and do not rely on colour, position or an image alone to communicate an important point. When media is involved, provide a text alternative or a written explanation of essential information.",
+        "Accessibility also includes predictable navigation and readable presentation on smaller screens. Check that links explain their destination, controls have understandable labels and instructions do not depend on a single input method. These practices help a wider range of people use the material and make it easier to maintain."
+      ]},
+      { heading: "Test the result before sharing", paragraphs: [
+        "Check the complete experience rather than reviewing only one isolated step. Try the workflow with a realistic example, confirm that links and settings behave as described and inspect the result on both a phone-sized screen and a larger display. Record any known limitation instead of presenting an untested assumption as a fact.",
+        "Ask a second person to follow the instructions without extra explanation when possible. Their questions can reveal missing context, unclear terminology or steps that rely on knowledge the writer takes for granted. Update the guide when the interface, standards or audience needs change."
+      ]},
+      { heading: "Measure and improve over time", paragraphs: [
+        "Choose a small number of meaningful signals that relate to the reader's original goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that every reader has the same experience.",
+        "Review feedback periodically and make focused improvements. Keep a brief note of what changed and why, remove outdated instructions and recheck any external references. A guide is more dependable when it is maintained as a living resource rather than published once and left untouched."
+      ]},
     ],
     references: [{ label: "Instagram Help Center", url: "https://help.instagram.com/" }],
   },
@@ -292,6 +364,30 @@ export const resources: ResourceArticle[] = [
       { heading: "Write meaningful alternative text", paragraphs: ["When a platform offers alt text, describe the informative content of the image in context. Focus on what matters to the post rather than beginning with phrases such as image of unless that distinction is useful.", "Decorative images may not need detailed descriptions. Avoid guessing a person's identity, feelings or other characteristics from appearance."] },
       { heading: "Caption video and audio", paragraphs: ["Add accurate captions to spoken content where the platform supports them. Review automatic captions for names, specialist terms, punctuation and timing rather than assuming the generated text is correct.", "Include meaningful non-speech audio information when it affects understanding. Ensure captions do not cover important visual details."] },
       { heading: "Check the complete post", paragraphs: ["Review the image, caption, alt text, video captions and link together. The post should make sense without depending on one inaccessible element.", "Test on a small screen and correct errors before publishing. Accessibility is an ongoing review process, not a one-time formatting step."] },
+      { heading: "Define the reader's task", paragraphs: [
+        "Start by identifying the exact task a reader is trying to complete with improve social posts with accessible captions and images. Separate essential information from optional detail, then arrange the explanation in the order a person will need it. The description should set a realistic expectation and the main guidance should deliver on that promise.",
+        "Consider the reader's starting point rather than assuming specialist knowledge. Explain unfamiliar terms when they first appear, give enough context for each recommendation, and distinguish general principles from platform-specific settings that may change. This makes the guidance useful to beginners without making it inaccurate for experienced readers."
+      ]},
+      { heading: "Create a repeatable workflow", paragraphs: [
+        "Turn the advice into a sequence that can be followed more than once. A useful workflow names the input, the decision to make, the action to take and the result to review. For improve social posts with accessible captions and images, record important choices so future updates remain consistent rather than relying on memory.",
+        "Use a small test before applying a process to a large project. Compare the result with the original goal, note what caused confusion and adjust one part at a time. A repeatable method saves effort, makes mistakes easier to spot and helps collaborators understand how the work was produced."
+      ]},
+      { heading: "Check quality and accuracy", paragraphs: [
+        "Review every factual statement against a reliable source or the actual output. Check dates, names, measurements, technical limits and examples, and avoid claims that promise guaranteed results. If a recommendation depends on a particular service or device, state that limitation so readers can decide whether it applies to them.",
+        "A useful quality check asks whether the result solves the stated problem, whether any important step is missing and whether a reader could misinterpret the wording. Replace vague advice with a concrete explanation, but do not add details that are not supported by evidence or testing."
+      ]},
+      { heading: "Make the guidance accessible", paragraphs: [
+        "Use descriptive headings, short paragraphs and plain language so readers can locate the information they need. Explain the purpose of any example and do not rely on colour, position or an image alone to communicate an important point. When media is involved, provide a text alternative or a written explanation of essential information.",
+        "Accessibility also includes predictable navigation and readable presentation on smaller screens. Check that links explain their destination, controls have understandable labels and instructions do not depend on a single input method. These practices help a wider range of people use the material and make it easier to maintain."
+      ]},
+      { heading: "Test the result before sharing", paragraphs: [
+        "Check the complete experience rather than reviewing only one isolated step. Try the workflow with a realistic example, confirm that links and settings behave as described and inspect the result on both a phone-sized screen and a larger display. Record any known limitation instead of presenting an untested assumption as a fact.",
+        "Ask a second person to follow the instructions without extra explanation when possible. Their questions can reveal missing context, unclear terminology or steps that rely on knowledge the writer takes for granted. Update the guide when the interface, standards or audience needs change."
+      ]},
+      { heading: "Measure and improve over time", paragraphs: [
+        "Choose a small number of meaningful signals that relate to the reader's original goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that every reader has the same experience.",
+        "Review feedback periodically and make focused improvements. Keep a brief note of what changed and why, remove outdated instructions and recheck any external references. A guide is more dependable when it is maintained as a living resource rather than published once and left untouched."
+      ]},
     ],
     references: [{ label: "W3C WAI: Images tutorial", url: "https://www.w3.org/WAI/tutorials/images/" }, { label: "W3C WAI: Captions and transcripts", url: "https://www.w3.org/WAI/media/av/" }],
   },
@@ -306,6 +402,30 @@ export const resources: ResourceArticle[] = [
       { heading: "Adapt the format to the audience", paragraphs: ["A long article may become a checklist, while a demonstration may become a short step-by-step clip. Each format should have a purpose and should make sense to someone who has not seen the original.", "Do not simply split a long piece into smaller fragments without context. Add a short introduction, define unfamiliar terms and link to the full explanation when appropriate."] },
       { heading: "Preserve context and attribution", paragraphs: ["Keep names, dates, statistics and source references attached to the claims they support. If you quote or use third-party media, follow the applicable permissions, licensing and attribution requirements.", "Do not present another creator's work as original. Check music, footage, photographs and graphics separately because permission for one asset does not automatically cover another."] },
       { heading: "Measure usefulness and update", paragraphs: ["Review audience questions, meaningful engagement and whether each format helps people complete the intended task. Do not assume that more posts automatically mean better results.", "Update the repurposed version if the original facts change. Maintain a source note so future editors can find the original material."] },
+      { heading: "Define the reader's task", paragraphs: [
+        "Start by identifying the exact task a reader is trying to complete with repurpose content without simply reposting it. Separate essential information from optional detail, then arrange the explanation in the order a person will need it. The description should set a realistic expectation and the main guidance should deliver on that promise.",
+        "Consider the reader's starting point rather than assuming specialist knowledge. Explain unfamiliar terms when they first appear, give enough context for each recommendation, and distinguish general principles from platform-specific settings that may change. This makes the guidance useful to beginners without making it inaccurate for experienced readers."
+      ]},
+      { heading: "Create a repeatable workflow", paragraphs: [
+        "Turn the advice into a sequence that can be followed more than once. A useful workflow names the input, the decision to make, the action to take and the result to review. For repurpose content without simply reposting it, record important choices so future updates remain consistent rather than relying on memory.",
+        "Use a small test before applying a process to a large project. Compare the result with the original goal, note what caused confusion and adjust one part at a time. A repeatable method saves effort, makes mistakes easier to spot and helps collaborators understand how the work was produced."
+      ]},
+      { heading: "Check quality and accuracy", paragraphs: [
+        "Review every factual statement against a reliable source or the actual output. Check dates, names, measurements, technical limits and examples, and avoid claims that promise guaranteed results. If a recommendation depends on a particular service or device, state that limitation so readers can decide whether it applies to them.",
+        "A useful quality check asks whether the result solves the stated problem, whether any important step is missing and whether a reader could misinterpret the wording. Replace vague advice with a concrete explanation, but do not add details that are not supported by evidence or testing."
+      ]},
+      { heading: "Make the guidance accessible", paragraphs: [
+        "Use descriptive headings, short paragraphs and plain language so readers can locate the information they need. Explain the purpose of any example and do not rely on colour, position or an image alone to communicate an important point. When media is involved, provide a text alternative or a written explanation of essential information.",
+        "Accessibility also includes predictable navigation and readable presentation on smaller screens. Check that links explain their destination, controls have understandable labels and instructions do not depend on a single input method. These practices help a wider range of people use the material and make it easier to maintain."
+      ]},
+      { heading: "Test the result before sharing", paragraphs: [
+        "Check the complete experience rather than reviewing only one isolated step. Try the workflow with a realistic example, confirm that links and settings behave as described and inspect the result on both a phone-sized screen and a larger display. Record any known limitation instead of presenting an untested assumption as a fact.",
+        "Ask a second person to follow the instructions without extra explanation when possible. Their questions can reveal missing context, unclear terminology or steps that rely on knowledge the writer takes for granted. Update the guide when the interface, standards or audience needs change."
+      ]},
+      { heading: "Measure and improve over time", paragraphs: [
+        "Choose a small number of meaningful signals that relate to the reader's original goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that every reader has the same experience.",
+        "Review feedback periodically and make focused improvements. Keep a brief note of what changed and why, remove outdated instructions and recheck any external references. A guide is more dependable when it is maintained as a living resource rather than published once and left untouched."
+      ]},
     ],
     references: [{ label: "Google Search Central: Helpful content", url: "https://developers.google.com/search/docs/fundamentals/creating-helpful-content" }, { label: "Creative Commons: About CC licenses", url: "https://creativecommons.org/share-your-work/cclicenses/" }],
   },
@@ -320,6 +440,30 @@ export const resources: ResourceArticle[] = [
       { heading: "Understand search intent", paragraphs: ["Review the kinds of results appearing for a query. Searchers may want instructions, a tool, a comparison or a definition. Decide whether your page format can satisfy that need.", "Do not assume a phrase has one fixed intent in every country or language. Review results for the audience and market you are trying to serve."] },
       { heading: "Choose a focused page topic", paragraphs: ["Give each page one primary question and a useful set of closely related subtopics. Avoid creating many near-identical pages that repeat the same answer with slightly different wording.", "Use descriptive titles and headings that explain the page. Include related terms naturally when they help readers understand the topic; do not stuff keywords into every paragraph."] },
       { heading: "Review performance over time", paragraphs: ["Use Search Console to examine queries, impressions, clicks and page-level trends. Compare similar periods and allow time for crawling and ranking changes.", "Treat keyword metrics as estimates, not guarantees. Update the page when the search intent, product details or reliable sources change."] },
+      { heading: "Define the reader's task", paragraphs: [
+        "Start by identifying the exact task a reader is trying to complete with a practical keyword research process for creator websites. Separate essential information from optional detail, then arrange the explanation in the order a person will need it. The description should set a realistic expectation and the main guidance should deliver on that promise.",
+        "Consider the reader's starting point rather than assuming specialist knowledge. Explain unfamiliar terms when they first appear, give enough context for each recommendation, and distinguish general principles from platform-specific settings that may change. This makes the guidance useful to beginners without making it inaccurate for experienced readers."
+      ]},
+      { heading: "Create a repeatable workflow", paragraphs: [
+        "Turn the advice into a sequence that can be followed more than once. A useful workflow names the input, the decision to make, the action to take and the result to review. For a practical keyword research process for creator websites, record important choices so future updates remain consistent rather than relying on memory.",
+        "Use a small test before applying a process to a large project. Compare the result with the original goal, note what caused confusion and adjust one part at a time. A repeatable method saves effort, makes mistakes easier to spot and helps collaborators understand how the work was produced."
+      ]},
+      { heading: "Check quality and accuracy", paragraphs: [
+        "Review every factual statement against a reliable source or the actual output. Check dates, names, measurements, technical limits and examples, and avoid claims that promise guaranteed results. If a recommendation depends on a particular service or device, state that limitation so readers can decide whether it applies to them.",
+        "A useful quality check asks whether the result solves the stated problem, whether any important step is missing and whether a reader could misinterpret the wording. Replace vague advice with a concrete explanation, but do not add details that are not supported by evidence or testing."
+      ]},
+      { heading: "Make the guidance accessible", paragraphs: [
+        "Use descriptive headings, short paragraphs and plain language so readers can locate the information they need. Explain the purpose of any example and do not rely on colour, position or an image alone to communicate an important point. When media is involved, provide a text alternative or a written explanation of essential information.",
+        "Accessibility also includes predictable navigation and readable presentation on smaller screens. Check that links explain their destination, controls have understandable labels and instructions do not depend on a single input method. These practices help a wider range of people use the material and make it easier to maintain."
+      ]},
+      { heading: "Test the result before sharing", paragraphs: [
+        "Check the complete experience rather than reviewing only one isolated step. Try the workflow with a realistic example, confirm that links and settings behave as described and inspect the result on both a phone-sized screen and a larger display. Record any known limitation instead of presenting an untested assumption as a fact.",
+        "Ask a second person to follow the instructions without extra explanation when possible. Their questions can reveal missing context, unclear terminology or steps that rely on knowledge the writer takes for granted. Update the guide when the interface, standards or audience needs change."
+      ]},
+      { heading: "Measure and improve over time", paragraphs: [
+        "Choose a small number of meaningful signals that relate to the reader's original goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that every reader has the same experience.",
+        "Review feedback periodically and make focused improvements. Keep a brief note of what changed and why, remove outdated instructions and recheck any external references. A guide is more dependable when it is maintained as a living resource rather than published once and left untouched."
+      ]},
     ],
     references: [{ label: "Google Search Central: SEO Starter Guide", url: "https://developers.google.com/search/docs/fundamentals/seo-starter-guide" }, { label: "Google Search Console Help", url: "https://support.google.com/webmasters/" }],
   },
@@ -334,6 +478,30 @@ export const resources: ResourceArticle[] = [
       { heading: "Write descriptive anchor text", paragraphs: ["Use words that explain what the destination offers. A link labelled image compressor is clearer than a repeated click here label when the destination is a tool for compressing images.", "Keep anchor text natural and concise. Do not force exact-match keywords into every link or use misleading text."] },
       { heading: "Create useful topic pathways", paragraphs: ["A guide can link to a relevant tool, and a tool page can link back to a guide explaining when and how to use it. Resource hubs can group related articles by topic.", "Check that important pages are reachable through ordinary links, not only through a sitemap or search box. Avoid orphan pages that have no useful internal route."] },
       { heading: "Maintain links over time", paragraphs: ["Test links after changing slugs, moving pages or removing content. Use appropriate redirects when a URL changes and update internal links to the final destination.", "Review the site as a visitor. Make sure link labels, focus states and contrast are understandable on both desktop and mobile."] },
+      { heading: "Define the reader's task", paragraphs: [
+        "Start by identifying the exact task a reader is trying to complete with build helpful internal links across your website. Separate essential information from optional detail, then arrange the explanation in the order a person will need it. The description should set a realistic expectation and the main guidance should deliver on that promise.",
+        "Consider the reader's starting point rather than assuming specialist knowledge. Explain unfamiliar terms when they first appear, give enough context for each recommendation, and distinguish general principles from platform-specific settings that may change. This makes the guidance useful to beginners without making it inaccurate for experienced readers."
+      ]},
+      { heading: "Create a repeatable workflow", paragraphs: [
+        "Turn the advice into a sequence that can be followed more than once. A useful workflow names the input, the decision to make, the action to take and the result to review. For build helpful internal links across your website, record important choices so future updates remain consistent rather than relying on memory.",
+        "Use a small test before applying a process to a large project. Compare the result with the original goal, note what caused confusion and adjust one part at a time. A repeatable method saves effort, makes mistakes easier to spot and helps collaborators understand how the work was produced."
+      ]},
+      { heading: "Check quality and accuracy", paragraphs: [
+        "Review every factual statement against a reliable source or the actual output. Check dates, names, measurements, technical limits and examples, and avoid claims that promise guaranteed results. If a recommendation depends on a particular service or device, state that limitation so readers can decide whether it applies to them.",
+        "A useful quality check asks whether the result solves the stated problem, whether any important step is missing and whether a reader could misinterpret the wording. Replace vague advice with a concrete explanation, but do not add details that are not supported by evidence or testing."
+      ]},
+      { heading: "Make the guidance accessible", paragraphs: [
+        "Use descriptive headings, short paragraphs and plain language so readers can locate the information they need. Explain the purpose of any example and do not rely on colour, position or an image alone to communicate an important point. When media is involved, provide a text alternative or a written explanation of essential information.",
+        "Accessibility also includes predictable navigation and readable presentation on smaller screens. Check that links explain their destination, controls have understandable labels and instructions do not depend on a single input method. These practices help a wider range of people use the material and make it easier to maintain."
+      ]},
+      { heading: "Test the result before sharing", paragraphs: [
+        "Check the complete experience rather than reviewing only one isolated step. Try the workflow with a realistic example, confirm that links and settings behave as described and inspect the result on both a phone-sized screen and a larger display. Record any known limitation instead of presenting an untested assumption as a fact.",
+        "Ask a second person to follow the instructions without extra explanation when possible. Their questions can reveal missing context, unclear terminology or steps that rely on knowledge the writer takes for granted. Update the guide when the interface, standards or audience needs change."
+      ]},
+      { heading: "Measure and improve over time", paragraphs: [
+        "Choose a small number of meaningful signals that relate to the reader's original goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that every reader has the same experience.",
+        "Review feedback periodically and make focused improvements. Keep a brief note of what changed and why, remove outdated instructions and recheck any external references. A guide is more dependable when it is maintained as a living resource rather than published once and left untouched."
+      ]},
     ],
     references: [{ label: "Google Search Central: Link best practices", url: "https://developers.google.com/search/docs/crawling-indexing/links-crawlable" }, { label: "Google Search Central: SEO Starter Guide", url: "https://developers.google.com/search/docs/fundamentals/seo-starter-guide" }],
   },
@@ -348,6 +516,30 @@ export const resources: ResourceArticle[] = [
       { heading: "Describe the important details", paragraphs: ["Use concise, specific language. For a diagram, explain its purpose and the relationship that matters. For a product screenshot, describe the feature being demonstrated rather than every interface detail.", "Do not infer sensitive personal traits, identity or emotions from a photograph. Describe visible content only when it is relevant to the page's purpose."] },
       { heading: "Handle decorative and complex images", paragraphs: ["Decorative images that add no information can often use empty alt text so assistive technology can skip them. Complex charts may need a nearby text explanation or data table in addition to short alt text.", "If text appears inside an image, provide the same essential text in the page itself where practical. Do not make a graphic the only place where instructions or important details appear."] },
       { heading: "Review in context", paragraphs: ["Read the page with images disabled or use a screen reader to consider whether the text alternatives preserve the meaning. Check that the alt text does not duplicate nearby content unnecessarily.", "Update descriptions when an image changes. Treat alt text as part of the content review, not a last-minute SEO field."] },
+      { heading: "Define the reader's task", paragraphs: [
+        "Start by identifying the exact task a reader is trying to complete with write useful alt text for website images. Separate essential information from optional detail, then arrange the explanation in the order a person will need it. The description should set a realistic expectation and the main guidance should deliver on that promise.",
+        "Consider the reader's starting point rather than assuming specialist knowledge. Explain unfamiliar terms when they first appear, give enough context for each recommendation, and distinguish general principles from platform-specific settings that may change. This makes the guidance useful to beginners without making it inaccurate for experienced readers."
+      ]},
+      { heading: "Create a repeatable workflow", paragraphs: [
+        "Turn the advice into a sequence that can be followed more than once. A useful workflow names the input, the decision to make, the action to take and the result to review. For write useful alt text for website images, record important choices so future updates remain consistent rather than relying on memory.",
+        "Use a small test before applying a process to a large project. Compare the result with the original goal, note what caused confusion and adjust one part at a time. A repeatable method saves effort, makes mistakes easier to spot and helps collaborators understand how the work was produced."
+      ]},
+      { heading: "Check quality and accuracy", paragraphs: [
+        "Review every factual statement against a reliable source or the actual output. Check dates, names, measurements, technical limits and examples, and avoid claims that promise guaranteed results. If a recommendation depends on a particular service or device, state that limitation so readers can decide whether it applies to them.",
+        "A useful quality check asks whether the result solves the stated problem, whether any important step is missing and whether a reader could misinterpret the wording. Replace vague advice with a concrete explanation, but do not add details that are not supported by evidence or testing."
+      ]},
+      { heading: "Make the guidance accessible", paragraphs: [
+        "Use descriptive headings, short paragraphs and plain language so readers can locate the information they need. Explain the purpose of any example and do not rely on colour, position or an image alone to communicate an important point. When media is involved, provide a text alternative or a written explanation of essential information.",
+        "Accessibility also includes predictable navigation and readable presentation on smaller screens. Check that links explain their destination, controls have understandable labels and instructions do not depend on a single input method. These practices help a wider range of people use the material and make it easier to maintain."
+      ]},
+      { heading: "Test the result before sharing", paragraphs: [
+        "Check the complete experience rather than reviewing only one isolated step. Try the workflow with a realistic example, confirm that links and settings behave as described and inspect the result on both a phone-sized screen and a larger display. Record any known limitation instead of presenting an untested assumption as a fact.",
+        "Ask a second person to follow the instructions without extra explanation when possible. Their questions can reveal missing context, unclear terminology or steps that rely on knowledge the writer takes for granted. Update the guide when the interface, standards or audience needs change."
+      ]},
+      { heading: "Measure and improve over time", paragraphs: [
+        "Choose a small number of meaningful signals that relate to the reader's original goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that every reader has the same experience.",
+        "Review feedback periodically and make focused improvements. Keep a brief note of what changed and why, remove outdated instructions and recheck any external references. A guide is more dependable when it is maintained as a living resource rather than published once and left untouched."
+      ]},
     ],
     references: [{ label: "W3C WAI: Images tutorial", url: "https://www.w3.org/WAI/tutorials/images/" }, { label: "WebAIM: Alternative Text", url: "https://webaim.org/techniques/alttext/" }],
   },
@@ -362,6 +554,30 @@ export const resources: ResourceArticle[] = [
       { heading: "Consider transparency and sharp edges", paragraphs: ["Logos and interface graphics may need transparency or crisp edges. Choose a format that preserves those features and check that the exported background behaves as expected.", "Photographs often tolerate lossy compression better than diagrams containing small text. Compare output carefully when selecting quality settings."] },
       { heading: "Think about responsive delivery", paragraphs: ["A page should not send a huge image to a small display when a smaller source would be sufficient. Use responsive image techniques where available and provide dimensions to reduce layout movement.", "Keep an original copy of important assets. Generate optimized derivatives for different contexts rather than repeatedly compressing an already compressed file."] },
       { heading: "Test the final image", paragraphs: ["Open the exported file and inspect it at its real display size. Check transparency, text edges, color gradients, sharpness and file size.", "Check compatibility in the actual browsers and publishing platforms you support. Update format guidance when platform support changes."] },
+      { heading: "Define the reader's task", paragraphs: [
+        "Start by identifying the exact task a reader is trying to complete with choose the right image format for your website. Separate essential information from optional detail, then arrange the explanation in the order a person will need it. The description should set a realistic expectation and the main guidance should deliver on that promise.",
+        "Consider the reader's starting point rather than assuming specialist knowledge. Explain unfamiliar terms when they first appear, give enough context for each recommendation, and distinguish general principles from platform-specific settings that may change. This makes the guidance useful to beginners without making it inaccurate for experienced readers."
+      ]},
+      { heading: "Create a repeatable workflow", paragraphs: [
+        "Turn the advice into a sequence that can be followed more than once. A useful workflow names the input, the decision to make, the action to take and the result to review. For choose the right image format for your website, record important choices so future updates remain consistent rather than relying on memory.",
+        "Use a small test before applying a process to a large project. Compare the result with the original goal, note what caused confusion and adjust one part at a time. A repeatable method saves effort, makes mistakes easier to spot and helps collaborators understand how the work was produced."
+      ]},
+      { heading: "Check quality and accuracy", paragraphs: [
+        "Review every factual statement against a reliable source or the actual output. Check dates, names, measurements, technical limits and examples, and avoid claims that promise guaranteed results. If a recommendation depends on a particular service or device, state that limitation so readers can decide whether it applies to them.",
+        "A useful quality check asks whether the result solves the stated problem, whether any important step is missing and whether a reader could misinterpret the wording. Replace vague advice with a concrete explanation, but do not add details that are not supported by evidence or testing."
+      ]},
+      { heading: "Make the guidance accessible", paragraphs: [
+        "Use descriptive headings, short paragraphs and plain language so readers can locate the information they need. Explain the purpose of any example and do not rely on colour, position or an image alone to communicate an important point. When media is involved, provide a text alternative or a written explanation of essential information.",
+        "Accessibility also includes predictable navigation and readable presentation on smaller screens. Check that links explain their destination, controls have understandable labels and instructions do not depend on a single input method. These practices help a wider range of people use the material and make it easier to maintain."
+      ]},
+      { heading: "Test the result before sharing", paragraphs: [
+        "Check the complete experience rather than reviewing only one isolated step. Try the workflow with a realistic example, confirm that links and settings behave as described and inspect the result on both a phone-sized screen and a larger display. Record any known limitation instead of presenting an untested assumption as a fact.",
+        "Ask a second person to follow the instructions without extra explanation when possible. Their questions can reveal missing context, unclear terminology or steps that rely on knowledge the writer takes for granted. Update the guide when the interface, standards or audience needs change."
+      ]},
+      { heading: "Measure and improve over time", paragraphs: [
+        "Choose a small number of meaningful signals that relate to the reader's original goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that every reader has the same experience.",
+        "Review feedback periodically and make focused improvements. Keep a brief note of what changed and why, remove outdated instructions and recheck any external references. A guide is more dependable when it is maintained as a living resource rather than published once and left untouched."
+      ]},
     ],
     references: [{ label: "MDN: Image file type and format guide", url: "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types" }, { label: "web.dev: Image performance", url: "https://web.dev/learn/performance/image-performance" }],
   },
@@ -376,6 +592,30 @@ export const resources: ResourceArticle[] = [
       { heading: "Synchronize and format captions", paragraphs: ["Break captions into readable phrases and synchronize them with the speech. Avoid displaying too much text at once or covering important visual information.", "Include meaningful non-speech sounds when they contribute to understanding. Use the platform's supported caption format and verify its current upload requirements."] },
       { heading: "Publish a transcript when useful", paragraphs: ["A transcript can make a tutorial easier to scan and help people find a specific explanation. Structure long transcripts with headings or timestamps when that improves navigation.", "Check that the transcript represents the actual video and does not omit important qualifications. If the video changes, update the transcript too."] },
       { heading: "Test the viewing experience", paragraphs: ["Watch the video with captions enabled and check timing, spelling, line breaks and speaker labels. Review on a small screen and in the platform where the video will appear.", "Do not rely on auto-generated captions without checking them. Keep source files so corrections can be made later."] },
+      { heading: "Define the reader's task", paragraphs: [
+        "Start by identifying the exact task a reader is trying to complete with add accurate captions and transcripts to videos. Separate essential information from optional detail, then arrange the explanation in the order a person will need it. The description should set a realistic expectation and the main guidance should deliver on that promise.",
+        "Consider the reader's starting point rather than assuming specialist knowledge. Explain unfamiliar terms when they first appear, give enough context for each recommendation, and distinguish general principles from platform-specific settings that may change. This makes the guidance useful to beginners without making it inaccurate for experienced readers."
+      ]},
+      { heading: "Create a repeatable workflow", paragraphs: [
+        "Turn the advice into a sequence that can be followed more than once. A useful workflow names the input, the decision to make, the action to take and the result to review. For add accurate captions and transcripts to videos, record important choices so future updates remain consistent rather than relying on memory.",
+        "Use a small test before applying a process to a large project. Compare the result with the original goal, note what caused confusion and adjust one part at a time. A repeatable method saves effort, makes mistakes easier to spot and helps collaborators understand how the work was produced."
+      ]},
+      { heading: "Check quality and accuracy", paragraphs: [
+        "Review every factual statement against a reliable source or the actual output. Check dates, names, measurements, technical limits and examples, and avoid claims that promise guaranteed results. If a recommendation depends on a particular service or device, state that limitation so readers can decide whether it applies to them.",
+        "A useful quality check asks whether the result solves the stated problem, whether any important step is missing and whether a reader could misinterpret the wording. Replace vague advice with a concrete explanation, but do not add details that are not supported by evidence or testing."
+      ]},
+      { heading: "Make the guidance accessible", paragraphs: [
+        "Use descriptive headings, short paragraphs and plain language so readers can locate the information they need. Explain the purpose of any example and do not rely on colour, position or an image alone to communicate an important point. When media is involved, provide a text alternative or a written explanation of essential information.",
+        "Accessibility also includes predictable navigation and readable presentation on smaller screens. Check that links explain their destination, controls have understandable labels and instructions do not depend on a single input method. These practices help a wider range of people use the material and make it easier to maintain."
+      ]},
+      { heading: "Test the result before sharing", paragraphs: [
+        "Check the complete experience rather than reviewing only one isolated step. Try the workflow with a realistic example, confirm that links and settings behave as described and inspect the result on both a phone-sized screen and a larger display. Record any known limitation instead of presenting an untested assumption as a fact.",
+        "Ask a second person to follow the instructions without extra explanation when possible. Their questions can reveal missing context, unclear terminology or steps that rely on knowledge the writer takes for granted. Update the guide when the interface, standards or audience needs change."
+      ]},
+      { heading: "Measure and improve over time", paragraphs: [
+        "Choose a small number of meaningful signals that relate to the reader's original goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that every reader has the same experience.",
+        "Review feedback periodically and make focused improvements. Keep a brief note of what changed and why, remove outdated instructions and recheck any external references. A guide is more dependable when it is maintained as a living resource rather than published once and left untouched."
+      ]},
     ],
     references: [{ label: "W3C WAI: Captions and transcripts", url: "https://www.w3.org/WAI/media/av/" }, { label: "YouTube Help: Add subtitles and captions", url: "https://support.google.com/youtube/answer/2734796" }],
   },
@@ -390,6 +630,30 @@ export const resources: ResourceArticle[] = [
       { heading: "Batch similar tasks", paragraphs: ["Group research, outlining, drafting, design and review into focused sessions when that makes the work easier. Prepare a brief for each post with its audience, purpose, key point and destination.", "Do not publish identical copy everywhere by default. Adapt length, format, links and context to the platform and audience."] },
       { heading: "Use a simple approval checklist", paragraphs: ["Before scheduling, verify facts, spelling, image permissions, alt text, captions, links and disclosures. Make sure the post's promise matches the linked page or media.", "Assign a clear reviewer for posts involving product claims, prices, health, finance or other information that needs extra care."] },
       { heading: "Learn from results", paragraphs: ["Review useful signals such as saves, comments, relevant visits and questions people ask. Compare similar posts and consider the audience and distribution context.", "Do not treat one post's performance as a universal rule. Use results to improve future topics and formats, not to make unsupported promises."] },
+      { heading: "Define the reader's task", paragraphs: [
+        "Start by identifying the exact task a reader is trying to complete with create a repeatable weekly social content workflow. Separate essential information from optional detail, then arrange the explanation in the order a person will need it. The description should set a realistic expectation and the main guidance should deliver on that promise.",
+        "Consider the reader's starting point rather than assuming specialist knowledge. Explain unfamiliar terms when they first appear, give enough context for each recommendation, and distinguish general principles from platform-specific settings that may change. This makes the guidance useful to beginners without making it inaccurate for experienced readers."
+      ]},
+      { heading: "Create a repeatable workflow", paragraphs: [
+        "Turn the advice into a sequence that can be followed more than once. A useful workflow names the input, the decision to make, the action to take and the result to review. For create a repeatable weekly social content workflow, record important choices so future updates remain consistent rather than relying on memory.",
+        "Use a small test before applying a process to a large project. Compare the result with the original goal, note what caused confusion and adjust one part at a time. A repeatable method saves effort, makes mistakes easier to spot and helps collaborators understand how the work was produced."
+      ]},
+      { heading: "Check quality and accuracy", paragraphs: [
+        "Review every factual statement against a reliable source or the actual output. Check dates, names, measurements, technical limits and examples, and avoid claims that promise guaranteed results. If a recommendation depends on a particular service or device, state that limitation so readers can decide whether it applies to them.",
+        "A useful quality check asks whether the result solves the stated problem, whether any important step is missing and whether a reader could misinterpret the wording. Replace vague advice with a concrete explanation, but do not add details that are not supported by evidence or testing."
+      ]},
+      { heading: "Make the guidance accessible", paragraphs: [
+        "Use descriptive headings, short paragraphs and plain language so readers can locate the information they need. Explain the purpose of any example and do not rely on colour, position or an image alone to communicate an important point. When media is involved, provide a text alternative or a written explanation of essential information.",
+        "Accessibility also includes predictable navigation and readable presentation on smaller screens. Check that links explain their destination, controls have understandable labels and instructions do not depend on a single input method. These practices help a wider range of people use the material and make it easier to maintain."
+      ]},
+      { heading: "Test the result before sharing", paragraphs: [
+        "Check the complete experience rather than reviewing only one isolated step. Try the workflow with a realistic example, confirm that links and settings behave as described and inspect the result on both a phone-sized screen and a larger display. Record any known limitation instead of presenting an untested assumption as a fact.",
+        "Ask a second person to follow the instructions without extra explanation when possible. Their questions can reveal missing context, unclear terminology or steps that rely on knowledge the writer takes for granted. Update the guide when the interface, standards or audience needs change."
+      ]},
+      { heading: "Measure and improve over time", paragraphs: [
+        "Choose a small number of meaningful signals that relate to the reader's original goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that every reader has the same experience.",
+        "Review feedback periodically and make focused improvements. Keep a brief note of what changed and why, remove outdated instructions and recheck any external references. A guide is more dependable when it is maintained as a living resource rather than published once and left untouched."
+      ]},
     ],
     references: [{ label: "Google Search Central: Helpful content", url: "https://developers.google.com/search/docs/fundamentals/creating-helpful-content" }, { label: "Instagram Help Center", url: "https://help.instagram.com/" }],
   },
@@ -404,6 +668,30 @@ export const resources: ResourceArticle[] = [
       { heading: "Put important words early", paragraphs: ["Lead with the central subject or outcome so viewers can understand the topic quickly. Keep extra context only when it helps distinguish the video.", "Avoid repeating the same phrase several times or adding unrelated trending terms. Natural language is easier to understand and more trustworthy."] },
       { heading: "Make the title match the content", paragraphs: ["Check that the video actually delivers the steps, comparison or result implied by the title. If the content has limitations, do not hide them behind a broad promise.", "For a series, distinguish each episode by its actual focus. Do not use the same title for several different videos."] },
       { heading: "Review after publishing", paragraphs: ["Use viewer feedback and available analytics to learn whether the title sets the right expectation. A high click rate is not useful if viewers quickly discover that the video is unrelated to the promise.", "Update a title when it is unclear or inaccurate, and ensure the thumbnail communicates the same topic."] },
+      { heading: "Define the reader's task", paragraphs: [
+        "Start by identifying the exact task a reader is trying to complete with write accurate and clear youtube video titles. Separate essential information from optional detail, then arrange the explanation in the order a person will need it. The description should set a realistic expectation and the main guidance should deliver on that promise.",
+        "Consider the reader's starting point rather than assuming specialist knowledge. Explain unfamiliar terms when they first appear, give enough context for each recommendation, and distinguish general principles from platform-specific settings that may change. This makes the guidance useful to beginners without making it inaccurate for experienced readers."
+      ]},
+      { heading: "Create a repeatable workflow", paragraphs: [
+        "Turn the advice into a sequence that can be followed more than once. A useful workflow names the input, the decision to make, the action to take and the result to review. For write accurate and clear youtube video titles, record important choices so future updates remain consistent rather than relying on memory.",
+        "Use a small test before applying a process to a large project. Compare the result with the original goal, note what caused confusion and adjust one part at a time. A repeatable method saves effort, makes mistakes easier to spot and helps collaborators understand how the work was produced."
+      ]},
+      { heading: "Check quality and accuracy", paragraphs: [
+        "Review every factual statement against a reliable source or the actual output. Check dates, names, measurements, technical limits and examples, and avoid claims that promise guaranteed results. If a recommendation depends on a particular service or device, state that limitation so readers can decide whether it applies to them.",
+        "A useful quality check asks whether the result solves the stated problem, whether any important step is missing and whether a reader could misinterpret the wording. Replace vague advice with a concrete explanation, but do not add details that are not supported by evidence or testing."
+      ]},
+      { heading: "Make the guidance accessible", paragraphs: [
+        "Use descriptive headings, short paragraphs and plain language so readers can locate the information they need. Explain the purpose of any example and do not rely on colour, position or an image alone to communicate an important point. When media is involved, provide a text alternative or a written explanation of essential information.",
+        "Accessibility also includes predictable navigation and readable presentation on smaller screens. Check that links explain their destination, controls have understandable labels and instructions do not depend on a single input method. These practices help a wider range of people use the material and make it easier to maintain."
+      ]},
+      { heading: "Test the result before sharing", paragraphs: [
+        "Check the complete experience rather than reviewing only one isolated step. Try the workflow with a realistic example, confirm that links and settings behave as described and inspect the result on both a phone-sized screen and a larger display. Record any known limitation instead of presenting an untested assumption as a fact.",
+        "Ask a second person to follow the instructions without extra explanation when possible. Their questions can reveal missing context, unclear terminology or steps that rely on knowledge the writer takes for granted. Update the guide when the interface, standards or audience needs change."
+      ]},
+      { heading: "Measure and improve over time", paragraphs: [
+        "Choose a small number of meaningful signals that relate to the reader's original goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that every reader has the same experience.",
+        "Review feedback periodically and make focused improvements. Keep a brief note of what changed and why, remove outdated instructions and recheck any external references. A guide is more dependable when it is maintained as a living resource rather than published once and left untouched."
+      ]},
     ],
     references: [{ label: "YouTube Help: Video titles and thumbnails", url: "https://support.google.com/youtube/answer/12340300" }, { label: "Google Search Central: SEO Starter Guide", url: "https://developers.google.com/search/docs/fundamentals/seo-starter-guide" }],
   },
@@ -418,6 +706,30 @@ export const resources: ResourceArticle[] = [
       { heading: "Explain analytics and consent", paragraphs: ["Describe what optional analytics does and how visitors can change their preference. Where consent is required, configure a compliant consent mechanism before enabling relevant tags.", "Do not describe an analytics preference as advertising consent. Advertising technologies may require separate controls and regional compliance steps."] },
       { heading: "Be clear about file handling", paragraphs: ["For each tool, explain whether files remain in the browser, are uploaded to a service or are stored. Do not claim local-only processing unless the code actually works that way.", "Avoid asking users to submit passwords, payment details or sensitive documents through general support channels. Provide a clear route for privacy questions."] },
       { heading: "Keep notices accurate", paragraphs: ["Identify the publisher and provide a contact route for privacy questions. Explain third-party links and relevant limitations in plain language.", "Review the notice whenever scripts, vendors, data flows or legal requirements change. A policy page is not a substitute for implementing the described controls."] },
+      { heading: "Define the reader's task", paragraphs: [
+        "Start by identifying the exact task a reader is trying to complete with website privacy basics for creator tool websites. Separate essential information from optional detail, then arrange the explanation in the order a person will need it. The description should set a realistic expectation and the main guidance should deliver on that promise.",
+        "Consider the reader's starting point rather than assuming specialist knowledge. Explain unfamiliar terms when they first appear, give enough context for each recommendation, and distinguish general principles from platform-specific settings that may change. This makes the guidance useful to beginners without making it inaccurate for experienced readers."
+      ]},
+      { heading: "Create a repeatable workflow", paragraphs: [
+        "Turn the advice into a sequence that can be followed more than once. A useful workflow names the input, the decision to make, the action to take and the result to review. For website privacy basics for creator tool websites, record important choices so future updates remain consistent rather than relying on memory.",
+        "Use a small test before applying a process to a large project. Compare the result with the original goal, note what caused confusion and adjust one part at a time. A repeatable method saves effort, makes mistakes easier to spot and helps collaborators understand how the work was produced."
+      ]},
+      { heading: "Check quality and accuracy", paragraphs: [
+        "Review every factual statement against a reliable source or the actual output. Check dates, names, measurements, technical limits and examples, and avoid claims that promise guaranteed results. If a recommendation depends on a particular service or device, state that limitation so readers can decide whether it applies to them.",
+        "A useful quality check asks whether the result solves the stated problem, whether any important step is missing and whether a reader could misinterpret the wording. Replace vague advice with a concrete explanation, but do not add details that are not supported by evidence or testing."
+      ]},
+      { heading: "Make the guidance accessible", paragraphs: [
+        "Use descriptive headings, short paragraphs and plain language so readers can locate the information they need. Explain the purpose of any example and do not rely on colour, position or an image alone to communicate an important point. When media is involved, provide a text alternative or a written explanation of essential information.",
+        "Accessibility also includes predictable navigation and readable presentation on smaller screens. Check that links explain their destination, controls have understandable labels and instructions do not depend on a single input method. These practices help a wider range of people use the material and make it easier to maintain."
+      ]},
+      { heading: "Test the result before sharing", paragraphs: [
+        "Check the complete experience rather than reviewing only one isolated step. Try the workflow with a realistic example, confirm that links and settings behave as described and inspect the result on both a phone-sized screen and a larger display. Record any known limitation instead of presenting an untested assumption as a fact.",
+        "Ask a second person to follow the instructions without extra explanation when possible. Their questions can reveal missing context, unclear terminology or steps that rely on knowledge the writer takes for granted. Update the guide when the interface, standards or audience needs change."
+      ]},
+      { heading: "Measure and improve over time", paragraphs: [
+        "Choose a small number of meaningful signals that relate to the reader's original goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that every reader has the same experience.",
+        "Review feedback periodically and make focused improvements. Keep a brief note of what changed and why, remove outdated instructions and recheck any external references. A guide is more dependable when it is maintained as a living resource rather than published once and left untouched."
+      ]},
     ],
     references: [{ label: "Google Analytics: Safeguarding data", url: "https://support.google.com/analytics/answer/6004245" }, { label: "Google: EU user consent policy", url: "https://www.google.com/about/company/user-consent-policy/" }],
   },
@@ -432,6 +744,30 @@ export const resources: ResourceArticle[] = [
       { heading: "Check canonical consistency", paragraphs: ["Use one preferred URL format and make internal links, redirects and sitemap entries consistent with it. Each important page should identify the intended canonical URL where appropriate.", "Avoid publishing duplicate versions with different hostnames, trailing slash patterns or query parameters unless there is a clear reason."] },
       { heading: "Submit a useful sitemap", paragraphs: ["Include canonical, indexable URLs that return successful responses. Remove redirects, errors, noindex pages and duplicate URLs from the sitemap.", "A sitemap helps discovery but does not guarantee crawling or indexing. Keep important pages connected through useful internal links as well."] },
       { heading: "Improve the page before requesting indexing", paragraphs: ["Make sure the page offers distinct value, has a descriptive title and answers the question implied by its heading. Avoid thin pages created only to target slightly different keywords.", "After correcting technical or content problems, request indexing for important URLs in Search Console. Google decides when and whether to crawl and index them."] },
+      { heading: "Define the reader's task", paragraphs: [
+        "Start by identifying the exact task a reader is trying to complete with a practical google search console indexing checklist. Separate essential information from optional detail, then arrange the explanation in the order a person will need it. The description should set a realistic expectation and the main guidance should deliver on that promise.",
+        "Consider the reader's starting point rather than assuming specialist knowledge. Explain unfamiliar terms when they first appear, give enough context for each recommendation, and distinguish general principles from platform-specific settings that may change. This makes the guidance useful to beginners without making it inaccurate for experienced readers."
+      ]},
+      { heading: "Create a repeatable workflow", paragraphs: [
+        "Turn the advice into a sequence that can be followed more than once. A useful workflow names the input, the decision to make, the action to take and the result to review. For a practical google search console indexing checklist, record important choices so future updates remain consistent rather than relying on memory.",
+        "Use a small test before applying a process to a large project. Compare the result with the original goal, note what caused confusion and adjust one part at a time. A repeatable method saves effort, makes mistakes easier to spot and helps collaborators understand how the work was produced."
+      ]},
+      { heading: "Check quality and accuracy", paragraphs: [
+        "Review every factual statement against a reliable source or the actual output. Check dates, names, measurements, technical limits and examples, and avoid claims that promise guaranteed results. If a recommendation depends on a particular service or device, state that limitation so readers can decide whether it applies to them.",
+        "A useful quality check asks whether the result solves the stated problem, whether any important step is missing and whether a reader could misinterpret the wording. Replace vague advice with a concrete explanation, but do not add details that are not supported by evidence or testing."
+      ]},
+      { heading: "Make the guidance accessible", paragraphs: [
+        "Use descriptive headings, short paragraphs and plain language so readers can locate the information they need. Explain the purpose of any example and do not rely on colour, position or an image alone to communicate an important point. When media is involved, provide a text alternative or a written explanation of essential information.",
+        "Accessibility also includes predictable navigation and readable presentation on smaller screens. Check that links explain their destination, controls have understandable labels and instructions do not depend on a single input method. These practices help a wider range of people use the material and make it easier to maintain."
+      ]},
+      { heading: "Test the result before sharing", paragraphs: [
+        "Check the complete experience rather than reviewing only one isolated step. Try the workflow with a realistic example, confirm that links and settings behave as described and inspect the result on both a phone-sized screen and a larger display. Record any known limitation instead of presenting an untested assumption as a fact.",
+        "Ask a second person to follow the instructions without extra explanation when possible. Their questions can reveal missing context, unclear terminology or steps that rely on knowledge the writer takes for granted. Update the guide when the interface, standards or audience needs change."
+      ]},
+      { heading: "Measure and improve over time", paragraphs: [
+        "Choose a small number of meaningful signals that relate to the reader's original goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that every reader has the same experience.",
+        "Review feedback periodically and make focused improvements. Keep a brief note of what changed and why, remove outdated instructions and recheck any external references. A guide is more dependable when it is maintained as a living resource rather than published once and left untouched."
+      ]},
     ],
     references: [{ label: "Google Search Central: Ask Google to recrawl URLs", url: "https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl" }, { label: "Google Search Central: Sitemaps", url: "https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview" }, { label: "Google Search Console Help", url: "https://support.google.com/webmasters/" }],
   },
@@ -446,6 +782,30 @@ export const resources: ResourceArticle[] = [
       { heading: "Give accurate usage steps", paragraphs: ["Write instructions that match the current interface. Include important settings, file formats, limitations and how to save or export the result.", "Test the instructions on a phone and desktop. Remove steps that refer to controls that no longer exist."] },
       { heading: "Explain limitations honestly", paragraphs: ["Describe what the tool cannot do, whether it uses live data, and any browser or file-size limitations that matter. Do not imply guaranteed accuracy or professional results without evidence.", "If a tool processes files locally, verify that behaviour in the implementation. Explain third-party processing where applicable."] },
       { heading: "Answer real user questions", paragraphs: ["Add FAQs only when they answer distinct questions visitors are likely to have. Keep answers factual and avoid repeating the same paragraph under several headings.", "Link to relevant guides, policies and related tools when those links help the user complete the task."] },
+      { heading: "Define the reader's task", paragraphs: [
+        "Start by identifying the exact task a reader is trying to complete with write helpful landing pages for free online tools. Separate essential information from optional detail, then arrange the explanation in the order a person will need it. The description should set a realistic expectation and the main guidance should deliver on that promise.",
+        "Consider the reader's starting point rather than assuming specialist knowledge. Explain unfamiliar terms when they first appear, give enough context for each recommendation, and distinguish general principles from platform-specific settings that may change. This makes the guidance useful to beginners without making it inaccurate for experienced readers."
+      ]},
+      { heading: "Create a repeatable workflow", paragraphs: [
+        "Turn the advice into a sequence that can be followed more than once. A useful workflow names the input, the decision to make, the action to take and the result to review. For write helpful landing pages for free online tools, record important choices so future updates remain consistent rather than relying on memory.",
+        "Use a small test before applying a process to a large project. Compare the result with the original goal, note what caused confusion and adjust one part at a time. A repeatable method saves effort, makes mistakes easier to spot and helps collaborators understand how the work was produced."
+      ]},
+      { heading: "Check quality and accuracy", paragraphs: [
+        "Review every factual statement against a reliable source or the actual output. Check dates, names, measurements, technical limits and examples, and avoid claims that promise guaranteed results. If a recommendation depends on a particular service or device, state that limitation so readers can decide whether it applies to them.",
+        "A useful quality check asks whether the result solves the stated problem, whether any important step is missing and whether a reader could misinterpret the wording. Replace vague advice with a concrete explanation, but do not add details that are not supported by evidence or testing."
+      ]},
+      { heading: "Make the guidance accessible", paragraphs: [
+        "Use descriptive headings, short paragraphs and plain language so readers can locate the information they need. Explain the purpose of any example and do not rely on colour, position or an image alone to communicate an important point. When media is involved, provide a text alternative or a written explanation of essential information.",
+        "Accessibility also includes predictable navigation and readable presentation on smaller screens. Check that links explain their destination, controls have understandable labels and instructions do not depend on a single input method. These practices help a wider range of people use the material and make it easier to maintain."
+      ]},
+      { heading: "Test the result before sharing", paragraphs: [
+        "Check the complete experience rather than reviewing only one isolated step. Try the workflow with a realistic example, confirm that links and settings behave as described and inspect the result on both a phone-sized screen and a larger display. Record any known limitation instead of presenting an untested assumption as a fact.",
+        "Ask a second person to follow the instructions without extra explanation when possible. Their questions can reveal missing context, unclear terminology or steps that rely on knowledge the writer takes for granted. Update the guide when the interface, standards or audience needs change."
+      ]},
+      { heading: "Measure and improve over time", paragraphs: [
+        "Choose a small number of meaningful signals that relate to the reader's original goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that every reader has the same experience.",
+        "Review feedback periodically and make focused improvements. Keep a brief note of what changed and why, remove outdated instructions and recheck any external references. A guide is more dependable when it is maintained as a living resource rather than published once and left untouched."
+      ]},
     ],
     references: [{ label: "Google Search Central: Creating helpful content", url: "https://developers.google.com/search/docs/fundamentals/creating-helpful-content" }, { label: "Google Search Central: SEO Starter Guide", url: "https://developers.google.com/search/docs/fundamentals/seo-starter-guide" }],
   },
@@ -460,6 +820,30 @@ export const resources: ResourceArticle[] = [
       { heading: "Keep the code easy to scan", paragraphs: ["Use strong contrast between the modules and background. Preserve the quiet zone around the code and avoid placing decorative elements over important modules.", "Do not shrink the code so much that the camera cannot resolve it. The right size depends on print quality, viewing distance and the scanning device."] },
       { heading: "Test on real devices and surfaces", paragraphs: ["Scan the exported file from another screen and from a printed sample when the code will be printed. Try more than one device and check that the destination opens correctly.", "Test after resizing, recoloring or adding a logo. A code that looked fine in the editor may fail after export or printing."] },
       { heading: "Provide an accessible alternative", paragraphs: ["Include a short, readable URL or clear instruction near the code when practical. This gives people another way to reach the destination if they cannot scan it.", "Do not use a QR code as the only way to access essential information. Make sure the linked page itself is usable on mobile."] },
+      { heading: "Define the reader's task", paragraphs: [
+        "Start by identifying the exact task a reader is trying to complete with design and test qr codes before sharing them. Separate essential information from optional detail, then arrange the explanation in the order a person will need it. The description should set a realistic expectation and the main guidance should deliver on that promise.",
+        "Consider the reader's starting point rather than assuming specialist knowledge. Explain unfamiliar terms when they first appear, give enough context for each recommendation, and distinguish general principles from platform-specific settings that may change. This makes the guidance useful to beginners without making it inaccurate for experienced readers."
+      ]},
+      { heading: "Create a repeatable workflow", paragraphs: [
+        "Turn the advice into a sequence that can be followed more than once. A useful workflow names the input, the decision to make, the action to take and the result to review. For design and test qr codes before sharing them, record important choices so future updates remain consistent rather than relying on memory.",
+        "Use a small test before applying a process to a large project. Compare the result with the original goal, note what caused confusion and adjust one part at a time. A repeatable method saves effort, makes mistakes easier to spot and helps collaborators understand how the work was produced."
+      ]},
+      { heading: "Check quality and accuracy", paragraphs: [
+        "Review every factual statement against a reliable source or the actual output. Check dates, names, measurements, technical limits and examples, and avoid claims that promise guaranteed results. If a recommendation depends on a particular service or device, state that limitation so readers can decide whether it applies to them.",
+        "A useful quality check asks whether the result solves the stated problem, whether any important step is missing and whether a reader could misinterpret the wording. Replace vague advice with a concrete explanation, but do not add details that are not supported by evidence or testing."
+      ]},
+      { heading: "Make the guidance accessible", paragraphs: [
+        "Use descriptive headings, short paragraphs and plain language so readers can locate the information they need. Explain the purpose of any example and do not rely on colour, position or an image alone to communicate an important point. When media is involved, provide a text alternative or a written explanation of essential information.",
+        "Accessibility also includes predictable navigation and readable presentation on smaller screens. Check that links explain their destination, controls have understandable labels and instructions do not depend on a single input method. These practices help a wider range of people use the material and make it easier to maintain."
+      ]},
+      { heading: "Test the result before sharing", paragraphs: [
+        "Check the complete experience rather than reviewing only one isolated step. Try the workflow with a realistic example, confirm that links and settings behave as described and inspect the result on both a phone-sized screen and a larger display. Record any known limitation instead of presenting an untested assumption as a fact.",
+        "Ask a second person to follow the instructions without extra explanation when possible. Their questions can reveal missing context, unclear terminology or steps that rely on knowledge the writer takes for granted. Update the guide when the interface, standards or audience needs change."
+      ]},
+      { heading: "Measure and improve over time", paragraphs: [
+        "Choose a small number of meaningful signals that relate to the reader's original goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that every reader has the same experience.",
+        "Review feedback periodically and make focused improvements. Keep a brief note of what changed and why, remove outdated instructions and recheck any external references. A guide is more dependable when it is maintained as a living resource rather than published once and left untouched."
+      ]},
     ],
     references: [{ label: "DENSO WAVE: QR Code basics", url: "https://www.qrcode.com/en/about/" }, { label: "W3C WAI: Accessibility principles", url: "https://www.w3.org/WAI/fundamentals/accessibility-principles/" }],
   }
