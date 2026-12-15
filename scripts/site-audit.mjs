@@ -15,6 +15,7 @@ const sitemapSource = read("app/sitemap.ts");
 const robotsSource = read("app/robots.ts");
 const resourcesSource = read("lib/resources.ts");
 const resourceRouteSource = read("app/resources/[slug]/page.tsx");
+const homepageSource = read("app/page.tsx");
 
 const slugs = [...toolsSource.matchAll(/slug:\s*"([^"]+)"/g)].map((match) => match[1]);
 const uniqueSlugs = new Set(slugs);
@@ -67,6 +68,20 @@ for (const path of [
   read(path);
 }
 for (const path of ["app/sitemap.ts", "app/robots.ts"]) read(path);
+
+if (!homepageSource.includes('canonical: `${site.url.replace(/\\/+$/, "")}/`')) {
+  console.error("FAIL homepage canonical must use the selected trailing-slash root URL");
+  process.exitCode = 1;
+} else {
+  console.log("PASS homepage canonical matches the selected trailing-slash root URL");
+}
+
+if (resourcesSource.includes('heading: "Practical checks before you publish"')) {
+  console.error("FAIL generic repeated resource filler section remains");
+  process.exitCode = 1;
+} else {
+  console.log("PASS creator guides use topic-specific closing sections");
+}
 
 if (!sitemapSource.includes("tools.map")) {
   console.error("FAIL XML sitemap is not dynamically including tool routes");
