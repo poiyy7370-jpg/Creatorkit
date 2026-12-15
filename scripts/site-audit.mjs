@@ -69,11 +69,11 @@ for (const path of [
 }
 for (const path of ["app/sitemap.ts", "app/robots.ts"]) read(path);
 
-if (!/canonical:\s*`[^`]*\/`/.test(homepageSource)) {
-  console.error("FAIL homepage canonical must use the selected trailing-slash root URL");
+if (!homepageSource.includes("canonical: site.url.replace")) {
+  console.error("FAIL homepage must declare an explicit normalized root canonical");
   process.exitCode = 1;
 } else {
-  console.log("PASS homepage canonical matches the selected trailing-slash root URL");
+  console.log("PASS homepage declares an explicit normalized root canonical");
 }
 
 if (resourcesSource.includes('heading: "Practical checks before you publish"')) {
@@ -83,11 +83,11 @@ if (resourcesSource.includes('heading: "Practical checks before you publish"')) 
   console.log("PASS creator guides use topic-specific closing sections");
 }
 
-if (!sitemapSource.includes('    "/",') || sitemapSource.includes('    "",')) {
-  console.error("FAIL XML sitemap homepage URL must match the trailing-slash canonical");
+if (!sitemapSource.includes('    "",') || sitemapSource.includes('    "/",')) {
+  console.error("FAIL XML sitemap homepage URL must match Next.js root canonical output");
   process.exitCode = 1;
 } else {
-  console.log("PASS XML sitemap homepage URL matches the trailing-slash canonical");
+  console.log("PASS XML sitemap homepage URL matches Next.js root canonical output");
 }
 
 if (!sitemapSource.includes("tools.map")) {
