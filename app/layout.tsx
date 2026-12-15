@@ -78,7 +78,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <header className="sticky top-0 z-50 border-b border-amber-400/20 bg-[#07070d]/95 shadow-lg shadow-purple-950/20 backdrop-blur-xl">
           <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3">
             <Link href="/" className="group flex items-center gap-3">
-              <Image src="/mz-logo.png" alt="MZ Digital Marketing Logo" width={100} height={100} className="h-12 w-12 object-contain transition-transform group-hover:scale-105" priority />
+              <Image src="/mz-logo.png" alt="MZ Digital Marketing Logo" width={100} height={100} sizes="48px" className="h-12 w-12 object-contain transition-transform group-hover:scale-105" priority />
               <div className="flex flex-col">
                 <span className="bg-gradient-to-r from-amber-300 to-yellow-500 bg-clip-text text-lg font-extrabold leading-tight text-transparent">CreatorKit</span>
                 <span className="text-[9px] font-bold tracking-[1.5px] text-slate-400">BY MZ DIGITAL MARKETING</span>
@@ -96,7 +96,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <div className="grid gap-10 md:grid-cols-3">
               <div>
                 <div className="flex items-center gap-3">
-                  <Image src="/mz-logo.png" alt="MZ Digital Marketing Logo" width={100} height={100} className="h-12 w-12 object-contain" />
+                  <Image src="/mz-logo.png" alt="MZ Digital Marketing Logo" width={100} height={100} sizes="48px" className="h-12 w-12 object-contain" />
                   <div>
                     <h2 className="text-lg font-extrabold text-amber-400">CreatorKit</h2>
                     <p className="text-xs text-slate-400">A product by MZ Digital Marketing</p>
@@ -128,7 +128,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 </ul>
               </div>
             </div>
-            <div className="mt-10 flex flex-col items-center justify-between gap-2 border-t border-white/10 pt-6 text-xs text-slate-500 sm:flex-row">
+            <div className="mt-10 flex flex-col items-center justify-between gap-2 border-t border-white/10 pt-6 text-xs text-slate-400 sm:flex-row">
               <p>© {new Date().getFullYear()} CreatorKit. All rights reserved.</p>
               <p className="tracking-wider text-purple-300">TECHNOLOGY & DIGITAL SOLUTIONS</p>
             </div>
