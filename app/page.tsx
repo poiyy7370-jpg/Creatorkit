@@ -42,6 +42,7 @@ const steps = [
 
 export default function Home() {
   const baseUrl = site.url.replace(/\/+$/, "");
+  const canonicalHomeUrl = `${baseUrl}/`;
 
   const featured = featuredSlugs
     .map((slug) => tools.find((t) => t.slug === slug))
@@ -53,7 +54,7 @@ export default function Home() {
       {
         "@type": "WebSite",
         name: site.name,
-        url: baseUrl,
+        url: canonicalHomeUrl,
         description:
           "Free browser-based tools for content creators and digital marketers.",
         publisher: { "@type": "Organization", name: "MZ Digital Marketing" },
@@ -61,7 +62,7 @@ export default function Home() {
       {
         "@type": "Organization",
         name: "MZ Digital Marketing",
-        url: baseUrl,
+        url: canonicalHomeUrl,
         logo: `${baseUrl}/mz-logo.png`,
       },
     ],
