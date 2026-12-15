@@ -6,7 +6,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   // Match the homepage URL to the trailing-slash canonical selected by Google.
   const pages = [
-    "/",
+    "",
     "/tools",
     "/sitemap",
     "/about",
@@ -20,6 +20,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return pages.map((path) => ({
     url: `${baseUrl}${path}`,
     changeFrequency: "weekly",
-    priority: path === "/" ? 1 : 0.8,
+    priority: path === "" ? 1 : 0.8,
   }));
 }
