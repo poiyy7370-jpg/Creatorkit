@@ -355,7 +355,7 @@ export const resources: ResourceArticle[] = [
   },
   {
     slug: "instagram-caption-accessibility-alt-text",
-    title: "Improve Social Posts with Accessible Captions and Images",
+    title: "Accessible Social Captions and Images",
     description: "Practical ways to make social content easier to understand with descriptive text, captions and clear visual structure.",
     published: "2026-12-16",
     updated: "2026-12-16",
@@ -431,7 +431,7 @@ export const resources: ResourceArticle[] = [
   },
   {
     slug: "keyword-research-for-small-creator-sites",
-    title: "A Practical Keyword Research Process for Creator Websites",
+    title: "Keyword Research for Creator Sites",
     description: "Find relevant search topics by understanding audience questions, intent, competition and the content you can genuinely provide.",
     published: "2026-12-16",
     updated: "2026-12-16",
@@ -469,7 +469,7 @@ export const resources: ResourceArticle[] = [
   },
   {
     slug: "internal-linking-for-resource-websites",
-    title: "Build Helpful Internal Links Across Your Website",
+    title: "Helpful Internal Linking",
     description: "Connect related tools and guides with descriptive links that help visitors and search engines discover useful pages.",
     published: "2026-12-16",
     updated: "2026-12-16",
@@ -621,7 +621,7 @@ export const resources: ResourceArticle[] = [
   },
   {
     slug: "social-content-calendar-workflow",
-    title: "Create a Repeatable Weekly Social Content Workflow",
+    title: "Weekly Social Content Workflow",
     description: "Turn a content plan into manageable research, drafting, review, scheduling and measurement steps.",
     published: "2026-12-16",
     updated: "2026-12-16",
@@ -697,7 +697,7 @@ export const resources: ResourceArticle[] = [
   },
   {
     slug: "creator-website-privacy-basics",
-    title: "Website Privacy Basics for Creator Tool Websites",
+    title: "Creator Website Privacy Basics",
     description: "Explain analytics, cookies, uploads and third-party services clearly so visitors can make informed choices.",
     published: "2026-12-16",
     updated: "2026-12-16",
@@ -735,7 +735,7 @@ export const resources: ResourceArticle[] = [
   },
   {
     slug: "search-console-indexing-checklist",
-    title: "A Practical Google Search Console Indexing Checklist",
+    title: "Search Console Indexing Checklist",
     description: "Check crawl access, canonical URLs, sitemaps and page quality when important pages are not indexed.",
     published: "2026-12-16",
     updated: "2026-12-16",
@@ -773,7 +773,7 @@ export const resources: ResourceArticle[] = [
   },
   {
     slug: "improve-tool-page-helpful-content",
-    title: "Write Helpful Landing Pages for Free Online Tools",
+    title: "Helpful Tool Landing Pages",
     description: "Explain what a browser-based tool does, how to use it, its limits and how user data is handled.",
     published: "2026-12-16",
     updated: "2026-12-16",
