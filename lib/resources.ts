@@ -47,10 +47,10 @@ export const resources: ResourceArticle[] = [
         "Are hashtags, links and disclosures relevant?",
         "Have you checked the caption after adding the final media?"
       ]},
-      { heading: "Practical checks before you publish", paragraphs: [
-        "Turn the advice in this guide into a repeatable checklist. Start by checking the source material and confirming that names, dates, specifications and claims are accurate. Read the draft from the perspective of someone who is new to the subject. Replace unexplained terms, remove repeated points and make each instruction clear enough to follow without guessing.",
-        "Next, review the result in the place where people will use it. Check the mobile layout, links, captions, image clarity and any platform-specific requirements. Keep original files and source notes so that future updates are easier. If a detail depends on a changing third-party service, link to its official documentation and avoid presenting today's interface as permanent."
-      ]}
+            { heading: "Adapt captions to the platform and audience", paragraphs: [
+        "The same message may need a different presentation on each platform. A video description can provide context, credits and links, while a short social caption may need only the central point and a clear prompt. Check the current publishing interface for link behaviour, formatting and display limits instead of assuming every platform works the same way.",
+        "Consider the way people encounter the post. A person who sees it in a recommendation feed may not know the background, while an existing follower may already understand the topic. Include enough context for a new reader without repeating everything in the media. If the post is part of a series, identify the episode or topic so people can understand it when shared on its own."
+      ]}}
     ],
     references: [
       { label: "YouTube Help: Add tags to your videos", url: "https://support.google.com/youtube/answer/146402" },
@@ -94,10 +94,10 @@ export const resources: ResourceArticle[] = [
         "Images and brand assets are authorized for use.",
         "The exported file follows current platform requirements."
       ]},
-      { heading: "Practical checks before you publish", paragraphs: [
-        "Turn the advice in this guide into a repeatable checklist. Start by checking the source material and confirming that names, dates, specifications and claims are accurate. Read the draft from the perspective of someone who is new to the subject. Replace unexplained terms, remove repeated points and make each instruction clear enough to follow without guessing.",
-        "Next, review the result in the place where people will use it. Check the mobile layout, links, captions, image clarity and any platform-specific requirements. Keep original files and source notes so that future updates are easier. If a detail depends on a changing third-party service, link to its official documentation and avoid presenting today's interface as permanent."
-      ]}
+            { heading: "Create a repeatable thumbnail review", paragraphs: [
+        "Before exporting, make a small preview and ask someone unfamiliar with the video what they think it is about. If their interpretation does not match the actual subject, simplify the visual or change the supporting words. This is a clarity check, not a prediction of click-through rate. Keep a note of the design choices so you can understand what changed between versions.",
+        "Prepare a source folder containing the original photograph, licensed graphic assets, font information and editable project file. This makes corrections easier and helps the team confirm that every element can be used. When a video topic changes after the thumbnail is made, review the image again rather than assuming the old design still represents the final edit."
+      ]}}
     ],
     references: [
       { label: "YouTube Help: Add video thumbnails", url: "https://support.google.com/youtube/answer/72431" },
@@ -137,10 +137,10 @@ export const resources: ResourceArticle[] = [
         "Captions, audio and transitions have been reviewed.",
         "Music, footage and other assets are cleared for use."
       ]},
-      { heading: "Practical checks before you publish", paragraphs: [
-        "Turn the advice in this guide into a repeatable checklist. Start by checking the source material and confirming that names, dates, specifications and claims are accurate. Read the draft from the perspective of someone who is new to the subject. Replace unexplained terms, remove repeated points and make each instruction clear enough to follow without guessing.",
-        "Next, review the result in the place where people will use it. Check the mobile layout, links, captions, image clarity and any platform-specific requirements. Keep original files and source notes so that future updates are easier. If a detail depends on a changing third-party service, link to its official documentation and avoid presenting today's interface as permanent."
-      ]}
+            { heading: "Keep source files, permissions and context", paragraphs: [
+        "Confirm that you have permission to edit and publish the original footage, including any music, stock clips, logos or appearances that require approval. Permission to use a recording in one place does not automatically cover every platform or commercial use. Keep the relevant licence or consent notes with the project so that the publishing team can check them later.",
+        "Preserve the original recording and save the edit as a separate project. Record the source time range, any changes to captions and the export settings. If a short clip is taken from a longer discussion, include enough context to avoid changing the speaker's meaning. A clear title or caption can explain where the excerpt came from and point viewers to the full version when it is available."
+      ]}}
     ],
     references: [
       { label: "YouTube Help: Shorts upload tips", url: "https://support.google.com/youtube/answer/10059070" },
@@ -180,10 +180,10 @@ export const resources: ResourceArticle[] = [
         "Compare visual quality at normal viewing size.",
         "Check the final file and page on mobile."
       ]},
-      { heading: "Practical checks before you publish", paragraphs: [
-        "Turn the advice in this guide into a repeatable checklist. Start by checking the source material and confirming that names, dates, specifications and claims are accurate. Read the draft from the perspective of someone who is new to the subject. Replace unexplained terms, remove repeated points and make each instruction clear enough to follow without guessing.",
-        "Next, review the result in the place where people will use it. Check the mobile layout, links, captions, image clarity and any platform-specific requirements. Keep original files and source notes so that future updates are easier. If a detail depends on a changing third-party service, link to its official documentation and avoid presenting today's interface as permanent."
-      ]}
+            { heading: "Deliver the right image to each screen", paragraphs: [
+        "A compressed file is only useful when the page serves an appropriate size. Avoid sending a very large image to a small card or thumbnail. Where the website supports responsive images, provide multiple widths so the browser can select a suitable source for the available screen and layout. Keep intrinsic width and height information so the page can reserve space while the image loads.",
+        "Use descriptive filenames and write alternative text for images that communicate information. If an image is purely decorative, an empty alternative text value may be more appropriate than repeating nearby text. After publishing, inspect the page on a phone and a desktop connection. Check both visual quality and loading behaviour, because the best compression setting depends on the image and its actual use."
+      ]}}
     ],
     references: [
       { label: "web.dev: Optimize images", url: "https://web.dev/learn/performance/image-performance" },
