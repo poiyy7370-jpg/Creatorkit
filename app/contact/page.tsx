@@ -80,6 +80,40 @@ export default function ContactPage() {
           </p>
         </section>
 
+        <section className="mb-8 rounded-2xl border border-white/10 bg-slate-900/70 p-8">
+          <h2 className="mb-4 text-2xl font-bold text-white">
+            What to Include in a Support Request
+          </h2>
+          <p className="mb-4 leading-7 text-slate-300">
+            To help us understand a technical problem, tell us which CreatorKit
+            tool or page you were using, what you expected to happen and what
+            happened instead. Include the browser and device type, the steps
+            that led to the issue and any error message shown on screen.
+          </p>
+          <p className="leading-7 text-slate-300">
+            If the problem relates to a file, describe its format and approximate
+            size rather than attaching private material. Please do not send
+            passwords, verification codes, payment details or other sensitive
+            information in an email.
+          </p>
+        </section>
+
+        <section className="mb-8 rounded-2xl border border-white/10 bg-slate-900/70 p-8">
+          <h2 className="mb-4 text-2xl font-bold text-white">
+            How We Can Help
+          </h2>
+          <ul className="list-disc space-y-2 pl-6 leading-7 text-slate-300">
+            <li>Questions about using CreatorKit tools and their available features.</li>
+            <li>Reports about errors, broken links or unexpected tool results.</li>
+            <li>Suggestions for improving existing tools or adding useful features.</li>
+            <li>Editorial corrections, accessibility feedback and business inquiries.</li>
+          </ul>
+          <p className="mt-4 leading-7 text-slate-300">
+            Messages are reviewed by the MZ Digital Marketing team. We aim to
+            provide a helpful response, although response times may vary.
+          </p>
+        </section>
+
         <div className="text-center">
           <Link href="/tools" className="btn">
             Explore Our Tools

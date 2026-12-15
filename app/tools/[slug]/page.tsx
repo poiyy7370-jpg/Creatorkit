@@ -270,6 +270,11 @@ export default async function ToolPage({
           </div>
         </section>
       )}
+
+      <aside className="mt-10 border-t border-white/10 pt-5 text-sm leading-6 text-slate-500">
+        <p>Tool information and guidance are published by the CreatorKit team at MZ Digital Marketing.</p>
+        <p className="mt-1">Review our <Link href="/editorial-policy" className="text-amber-400 underline">editorial policy</Link> or <Link href="/contact" className="text-amber-400 underline">contact us</Link> to report an issue or suggest an update.</p>
+      </aside>
     </article>
   );
 }
