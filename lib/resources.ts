@@ -847,4 +847,4 @@ export const resources: ResourceArticle[] = [
     ],
     references: [{ label: "DENSO WAVE: QR Code basics", url: "https://www.qrcode.com/en/about/" }, { label: "W3C WAI: Accessibility principles", url: "https://www.w3.org/WAI/fundamentals/accessibility-principles/" }],
   }
-];
+].filter((resource): resource is ResourceArticle => Boolean(resource));
