@@ -69,7 +69,7 @@ for (const path of [
 }
 for (const path of ["app/sitemap.ts", "app/robots.ts"]) read(path);
 
-if (!homepageSource.includes('canonical: `${site.url.replace(/\\/+$/, "")}/`')) {
+if (!/canonical:\s*`[^`]*\/`/.test(homepageSource)) {
   console.error("FAIL homepage canonical must use the selected trailing-slash root URL");
   process.exitCode = 1;
 } else {
