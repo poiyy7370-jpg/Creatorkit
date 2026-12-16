@@ -16,15 +16,15 @@ export default function manifest(): MetadataRoute.Manifest {
     categories: ["productivity", "photo", "video", "utilities"],
     icons: [
       {
-        src: "/icon.png",
+        src: "/pwa-icon.svg",
         sizes: "any",
-        type: "image/png",
+        type: "image/svg+xml",
         purpose: "any"
       },
       {
-        src: "/icon.png",
-        sizes: "512x512",
-        type: "image/png",
+        src: "/pwa-icon.svg",
+        sizes: "any",
+        type: "image/svg+xml",
         purpose: "maskable"
       }
     ]
