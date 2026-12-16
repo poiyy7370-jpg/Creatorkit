@@ -14,8 +14,8 @@ export default function OfflinePage() {
       <p className="mt-4 leading-7 text-slate-300">
         It looks like your internet connection is unavailable. Reconnect and try again to use CreatorKit tools.
       </p>
-      <button type="button" onClick={() => window.location.reload()} className="btn mt-7">Try again</button>
-      <Link href="/" className="mt-4 text-sm font-semibold text-amber-300 hover:text-amber-200">Back to CreatorKit</Link>
+      <Link href="/" className="btn mt-7">Try again</Link>
+      <p className="mt-4 text-xs text-slate-500">Reconnect to the internet, then try again.</p>
     </section>
   );
 }
