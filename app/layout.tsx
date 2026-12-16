@@ -7,6 +7,7 @@ import { social, socialLabels, featuredSlugs } from "@/lib/site-config";
 import MobileMenu from "@/components/MobileMenu";
 import CookiePreferences from "@/components/CookiePreferences";
 import Analytics from "@/components/Analytics";
+import PWAProvider from "@/components/PWAProvider";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -136,6 +137,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </footer>
         <CookiePreferences />
         <Analytics />
+        <PWAProvider />
       </body>
     </html>
   );
