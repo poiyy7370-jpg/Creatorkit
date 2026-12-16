@@ -14,6 +14,7 @@ export const metadata: Metadata = {
   title: { default: `${site.name} – ${site.tagline}`, template: `%s` },
   description: "Free browser-based tools for YouTubers, Instagram users, TikTok creators and bloggers. No sign-up required.",
   applicationName: site.name,
+  icons: { apple: [{ url: "/icon.png", sizes: "180x180", type: "image/png" }] },
   authors: [{ name: "MZ Digital Marketing" }],
   creator: "MZ Digital Marketing",
   robots: { index: true, follow: true },
