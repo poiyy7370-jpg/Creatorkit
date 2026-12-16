@@ -23,11 +23,13 @@ export default function PWAProvider() {
     setDismissed(window.localStorage.getItem("creatorkit-install-dismissed") === "1");
 
     if ("serviceWorker" in navigator) {
-      window.addEventListener("load", () => {
+      const registerServiceWorker = () => {
         navigator.serviceWorker.register("/sw.js", { scope: "/" }).catch((error) => {
           console.error("CreatorKit service worker registration failed:", error);
         });
-      }, { once: true });
+      };
+      if (document.readyState === "complete") registerServiceWorker();
+      else window.addEventListener("load", registerServiceWorker, { once: true });
     }
 
     const handleBeforeInstall = (event: Event) => {
