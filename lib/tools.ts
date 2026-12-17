@@ -636,20 +636,20 @@ export const tools: Tool[] = [
     ],
     faqs: [
       {
-        question: "Is this tool free to use?",
-        answer: "Yes. CreatorKit provides this tool without requiring an account. Your device and browser capabilities may affect processing time and supported file sizes."
+        question: "What can I create?",
+        answer: "Create a square post graphic with a headline, supporting text, colors and an optional photo, then export it as a PNG."
       },
       {
-        question: "Are my files uploaded to CreatorKit?",
-        answer: "Image and video processing for this tool takes place in your browser. Required processing libraries may be downloaded from a public CDN when the tool is first used."
+        question: "What size is the post?",
+        answer: "The tool is designed for a 1080 × 1080 pixel square PNG. Check the preview before publishing."
       },
       {
-        question: "Can I use the result commercially?",
-        answer: "You are responsible for checking that you own or have permission to use the source files, fonts, photos, audio and other material in your final work."
+        question: "Can I publish directly to Instagram?",
+        answer: "No. CreatorKit creates a downloadable image; upload the finished PNG to your social platform yourself."
       },
       {
-        question: "Why should I review the output?",
-        answer: "Browser processing and automated suggestions can have limitations. Preview the result, check accuracy and make any needed edits before publishing."
+        question: "Can I use any photo or logo?",
+        answer: "Use images, logos and other assets that you own or have permission to use."
       }
     ],
     added: "2026-12-17"
@@ -667,20 +667,20 @@ export const tools: Tool[] = [
     ],
     faqs: [
       {
-        question: "Is this tool free to use?",
-        answer: "Yes. CreatorKit provides this tool without requiring an account. Your device and browser capabilities may affect processing time and supported file sizes."
+        question: "How does background removal work?",
+        answer: "It uses a simple color-key method that makes pixels similar to the sampled background transparent."
       },
       {
-        question: "Are my files uploaded to CreatorKit?",
-        answer: "Image and video processing for this tool takes place in your browser. Required processing libraries may be downloaded from a public CDN when the tool is first used."
+        question: "Is it AI-powered?",
+        answer: "No. It is not AI subject segmentation and works best with plain, evenly colored backgrounds."
       },
       {
-        question: "Can I use the result commercially?",
-        answer: "You are responsible for checking that you own or have permission to use the source files, fonts, photos, audio and other material in your final work."
+        question: "How can I improve the result?",
+        answer: "Use a uniform background, sample a clean background area and adjust tolerance gradually while checking the edges."
       },
       {
-        question: "Why should I review the output?",
-        answer: "Browser processing and automated suggestions can have limitations. Preview the result, check accuracy and make any needed edits before publishing."
+        question: "Which format keeps transparency?",
+        answer: "Download as PNG to preserve transparent pixels."
       }
     ],
     added: "2026-12-17"
@@ -698,20 +698,20 @@ export const tools: Tool[] = [
     ],
     faqs: [
       {
-        question: "Is this tool free to use?",
-        answer: "Yes. CreatorKit provides this tool without requiring an account. Your device and browser capabilities may affect processing time and supported file sizes."
+        question: "How are photos arranged?",
+        answer: "The tool arranges selected images in a grid using the available column, spacing and background controls."
       },
       {
-        question: "Are my files uploaded to CreatorKit?",
-        answer: "Image and video processing for this tool takes place in your browser. Required processing libraries may be downloaded from a public CDN when the tool is first used."
+        question: "Why are parts of my photos cropped?",
+        answer: "The current layout uses square cells and center-crops each photo, so edges of portrait or landscape images may be cut off."
       },
       {
-        question: "Can I use the result commercially?",
-        answer: "You are responsible for checking that you own or have permission to use the source files, fonts, photos, audio and other material in your final work."
+        question: "Can I position each crop manually?",
+        answer: "Individual crop positioning is not available in the current version. Choose photos with the main subject near the center."
       },
       {
-        question: "Why should I review the output?",
-        answer: "Browser processing and automated suggestions can have limitations. Preview the result, check accuracy and make any needed edits before publishing."
+        question: "What does the tool export?",
+        answer: "It exports the collage as one image file. Preview the layout before downloading."
       }
     ],
     added: "2026-12-17"
@@ -729,20 +729,20 @@ export const tools: Tool[] = [
     ],
     faqs: [
       {
-        question: "Is this tool free to use?",
-        answer: "Yes. CreatorKit provides this tool without requiring an account. Your device and browser capabilities may affect processing time and supported file sizes."
+        question: "What is a carousel?",
+        answer: "A carousel is a sequence of related slides that viewers browse in order, often used for tutorials, tips and product features."
       },
       {
-        question: "Are my files uploaded to CreatorKit?",
-        answer: "Image and video processing for this tool takes place in your browser. Required processing libraries may be downloaded from a public CDN when the tool is first used."
+        question: "How many photos can I add?",
+        answer: "You can upload up to ten photos for a slide sequence."
       },
       {
-        question: "Can I use the result commercially?",
-        answer: "You are responsible for checking that you own or have permission to use the source files, fonts, photos, audio and other material in your final work."
+        question: "Can I add text to each slide?",
+        answer: "Yes. Add optional slide text and review each caption in the same order as its image."
       },
       {
-        question: "Why should I review the output?",
-        answer: "Browser processing and automated suggestions can have limitations. Preview the result, check accuracy and make any needed edits before publishing."
+        question: "Are slides downloaded together?",
+        answer: "No. Each square slide is downloaded as an individual PNG. Keep the files in order when uploading them."
       }
     ],
     added: "2026-12-17"
@@ -760,20 +760,20 @@ export const tools: Tool[] = [
     ],
     faqs: [
       {
-        question: "Is this tool free to use?",
-        answer: "Yes. CreatorKit provides this tool without requiring an account. Your device and browser capabilities may affect processing time and supported file sizes."
+        question: "What kind of watermark can I add?",
+        answer: "The current tool adds text such as a creator name, brand name or copyright notice."
       },
       {
-        question: "Are my files uploaded to CreatorKit?",
-        answer: "Image and video processing for this tool takes place in your browser. Required processing libraries may be downloaded from a public CDN when the tool is first used."
+        question: "Can I adjust its appearance?",
+        answer: "Yes. Use the available size, position and opacity controls, then inspect the preview."
       },
       {
-        question: "Can I use the result commercially?",
-        answer: "You are responsible for checking that you own or have permission to use the source files, fonts, photos, audio and other material in your final work."
+        question: "Can I add a logo image?",
+        answer: "The current version supports text watermarks, not a separate uploaded logo image."
       },
       {
-        question: "Why should I review the output?",
-        answer: "Browser processing and automated suggestions can have limitations. Preview the result, check accuracy and make any needed edits before publishing."
+        question: "Does a watermark stop copying?",
+        answer: "No. It can identify a creator but cannot prevent screenshots, copying or unauthorized reuse."
       }
     ],
     added: "2026-12-17"
@@ -791,20 +791,20 @@ export const tools: Tool[] = [
     ],
     faqs: [
       {
-        question: "Is this tool free to use?",
-        answer: "Yes. CreatorKit provides this tool without requiring an account. Your device and browser capabilities may affect processing time and supported file sizes."
+        question: "What editing features are available?",
+        answer: "It trims one continuous section of a video using start and end times, then exports the selected clip as MP4."
       },
       {
-        question: "Are my files uploaded to CreatorKit?",
-        answer: "Image and video processing for this tool takes place in your browser. Required processing libraries may be downloaded from a public CDN when the tool is first used."
+        question: "Can I edit multiple tracks?",
+        answer: "No. It is a simple trimming tool, not a multi-track timeline editor with transitions or layered audio."
       },
       {
-        question: "Can I use the result commercially?",
-        answer: "You are responsible for checking that you own or have permission to use the source files, fonts, photos, audio and other material in your final work."
+        question: "How do I set the trim section?",
+        answer: "Enter start and end times in seconds. Make sure the end time is later than the start time."
       },
       {
-        question: "Why should I review the output?",
-        answer: "Browser processing and automated suggestions can have limitations. Preview the result, check accuracy and make any needed edits before publishing."
+        question: "Why is processing slow?",
+        answer: "Browser video processing can use significant CPU and memory, especially with large files or slower devices."
       }
     ],
     added: "2026-12-17"
@@ -822,20 +822,20 @@ export const tools: Tool[] = [
     ],
     faqs: [
       {
-        question: "Is this tool free to use?",
-        answer: "Yes. CreatorKit provides this tool without requiring an account. Your device and browser capabilities may affect processing time and supported file sizes."
+        question: "Does it automatically transcribe speech?",
+        answer: "No. You provide the transcript. The tool creates timed subtitle drafts from text and does not recognize speech from audio."
       },
       {
-        question: "Are my files uploaded to CreatorKit?",
-        answer: "Image and video processing for this tool takes place in your browser. Required processing libraries may be downloaded from a public CDN when the tool is first used."
+        question: "Which format can I download?",
+        answer: "The tool generates an SRT subtitle file, which is supported by many video editors and players."
       },
       {
-        question: "Can I use the result commercially?",
-        answer: "You are responsible for checking that you own or have permission to use the source files, fonts, photos, audio and other material in your final work."
+        question: "How are timestamps calculated?",
+        answer: "Text is divided into caption segments and distributed across the duration you enter. These are estimated timings, not speech-aligned timestamps."
       },
       {
-        question: "Why should I review the output?",
-        answer: "Browser processing and automated suggestions can have limitations. Preview the result, check accuracy and make any needed edits before publishing."
+        question: "Do I need to correct the subtitles?",
+        answer: "Yes. Compare every caption with the video and adjust wording, line breaks and timestamps before publishing."
       }
     ],
     added: "2026-12-17"
@@ -853,20 +853,20 @@ export const tools: Tool[] = [
     ],
     faqs: [
       {
-        question: "Is this tool free to use?",
-        answer: "Yes. CreatorKit provides this tool without requiring an account. Your device and browser capabilities may affect processing time and supported file sizes."
+        question: "What does the tool do?",
+        answer: "It captures still images from a video at a chosen timestamp or using the interval controls available in the tool."
       },
       {
-        question: "Are my files uploaded to CreatorKit?",
-        answer: "Image and video processing for this tool takes place in your browser. Required processing libraries may be downloaded from a public CDN when the tool is first used."
+        question: "What format are frames saved in?",
+        answer: "Extracted still images are exported as JPG files."
       },
       {
-        question: "Can I use the result commercially?",
-        answer: "You are responsible for checking that you own or have permission to use the source files, fonts, photos, audio and other material in your final work."
+        question: "How do I capture a particular moment?",
+        answer: "Choose a supported video and enter a timestamp within its duration, then run extraction and inspect the result."
       },
       {
-        question: "Why should I review the output?",
-        answer: "Browser processing and automated suggestions can have limitations. Preview the result, check accuracy and make any needed edits before publishing."
+        question: "Why can a frame look blurry?",
+        answer: "The source may be low resolution or the selected moment may contain motion blur. Extraction cannot restore missing detail."
       }
     ],
     added: "2026-12-17"
@@ -884,20 +884,20 @@ export const tools: Tool[] = [
     ],
     faqs: [
       {
-        question: "Is this tool free to use?",
-        answer: "Yes. CreatorKit provides this tool without requiring an account. Your device and browser capabilities may affect processing time and supported file sizes."
+        question: "What does video compression change?",
+        answer: "It re-encodes video to trade file size against visual quality. The result depends on the selected setting and source footage."
       },
       {
-        question: "Are my files uploaded to CreatorKit?",
-        answer: "Image and video processing for this tool takes place in your browser. Required processing libraries may be downloaded from a public CDN when the tool is first used."
+        question: "Will the compressed file always be smaller?",
+        answer: "No. Compare the output with the original because file size depends on encoding, resolution, frame rate and content."
       },
       {
-        question: "Can I use the result commercially?",
-        answer: "You are responsible for checking that you own or have permission to use the source files, fonts, photos, audio and other material in your final work."
+        question: "Which format is exported?",
+        answer: "The current tool exports compressed video as MP4."
       },
       {
-        question: "Why should I review the output?",
-        answer: "Browser processing and automated suggestions can have limitations. Preview the result, check accuracy and make any needed edits before publishing."
+        question: "How can I protect quality?",
+        answer: "Start with a balanced setting and inspect fast movement, dark scenes and small text before using the export."
       }
     ],
     added: "2026-12-17"
@@ -915,20 +915,20 @@ export const tools: Tool[] = [
     ],
     faqs: [
       {
-        question: "Is this tool free to use?",
-        answer: "Yes. CreatorKit provides this tool without requiring an account. Your device and browser capabilities may affect processing time and supported file sizes."
+        question: "What does it create?",
+        answer: "It separates the audio stream from a supported video and exports the sound as a WAV file."
       },
       {
-        question: "Are my files uploaded to CreatorKit?",
-        answer: "Image and video processing for this tool takes place in your browser. Required processing libraries may be downloaded from a public CDN when the tool is first used."
+        question: "Can it extract audio from a silent video?",
+        answer: "No. The source video must contain an audio stream."
       },
       {
-        question: "Can I use the result commercially?",
-        answer: "You are responsible for checking that you own or have permission to use the source files, fonts, photos, audio and other material in your final work."
+        question: "Why is the WAV file large?",
+        answer: "WAV is generally uncompressed audio, so it can be much larger than compressed formats such as MP3."
       },
       {
-        question: "Why should I review the output?",
-        answer: "Browser processing and automated suggestions can have limitations. Preview the result, check accuracy and make any needed edits before publishing."
+        question: "Can I reuse the extracted audio?",
+        answer: "Yes, in compatible editing applications, provided you have the necessary rights to use the audio."
       }
     ],
     added: "2026-12-17"
@@ -946,20 +946,20 @@ export const tools: Tool[] = [
     ],
     faqs: [
       {
-        question: "Is this tool free to use?",
-        answer: "Yes. CreatorKit provides this tool without requiring an account. Your device and browser capabilities may affect processing time and supported file sizes."
+        question: "Which output formats are available?",
+        answer: "The current converter offers MP4 video and animated GIF output for supported source files."
       },
       {
-        question: "Are my files uploaded to CreatorKit?",
-        answer: "Image and video processing for this tool takes place in your browser. Required processing libraries may be downloaded from a public CDN when the tool is first used."
+        question: "When should I choose MP4?",
+        answer: "Choose MP4 for ordinary video playback and sharing, including clips that need sound."
       },
       {
-        question: "Can I use the result commercially?",
-        answer: "You are responsible for checking that you own or have permission to use the source files, fonts, photos, audio and other material in your final work."
+        question: "When should I choose GIF?",
+        answer: "Choose GIF for a short, silent looping animation. Long or detailed GIFs can become large."
       },
       {
-        question: "Why should I review the output?",
-        answer: "Browser processing and automated suggestions can have limitations. Preview the result, check accuracy and make any needed edits before publishing."
+        question: "Will conversion always reduce file size?",
+        answer: "No. Output size depends on the source, format, codecs and settings. Compare the converted file with the original."
       }
     ],
     added: "2026-12-17"
@@ -977,20 +977,20 @@ export const tools: Tool[] = [
     ],
     faqs: [
       {
-        question: "Is this tool free to use?",
-        answer: "Yes. CreatorKit provides this tool without requiring an account. Your device and browser capabilities may affect processing time and supported file sizes."
+        question: "Does it use a live AI model?",
+        answer: "No. The current tool creates editable drafts using local writing patterns and does not connect to a live AI service or trend feed."
       },
       {
-        question: "Are my files uploaded to CreatorKit?",
-        answer: "Image and video processing for this tool takes place in your browser. Required processing libraries may be downloaded from a public CDN when the tool is first used."
+        question: "What should I enter?",
+        answer: "Describe the actual post topic, choose the platform and tone, and add audience context when useful."
       },
       {
-        question: "Can I use the result commercially?",
-        answer: "You are responsible for checking that you own or have permission to use the source files, fonts, photos, audio and other material in your final work."
+        question: "Can I use captions on different platforms?",
+        answer: "You can adapt a draft, but check each platform's length, formatting and publishing requirements."
       },
       {
-        question: "Why should I review the output?",
-        answer: "Browser processing and automated suggestions can have limitations. Preview the result, check accuracy and make any needed edits before publishing."
+        question: "Will captions guarantee engagement?",
+        answer: "No. Suggestions cannot guarantee likes, comments, views, reach or sales."
       }
     ],
     added: "2026-12-17"
@@ -1008,20 +1008,20 @@ export const tools: Tool[] = [
     ],
     faqs: [
       {
-        question: "Is this tool free to use?",
-        answer: "Yes. CreatorKit provides this tool without requiring an account. Your device and browser capabilities may affect processing time and supported file sizes."
+        question: "What does it generate?",
+        answer: "It creates a basic outline with a hook, introduction, main points and closing from the topic and details you enter."
       },
       {
-        question: "Are my files uploaded to CreatorKit?",
-        answer: "Image and video processing for this tool takes place in your browser. Required processing libraries may be downloaded from a public CDN when the tool is first used."
+        question: "Can I choose a video duration?",
+        answer: "Yes. Enter the intended duration and use the outline as a planning guide; actual speaking time varies."
       },
       {
-        question: "Can I use the result commercially?",
-        answer: "You are responsible for checking that you own or have permission to use the source files, fonts, photos, audio and other material in your final work."
+        question: "Does it fact-check the script?",
+        answer: "No. It is a template-based outline, not researched or fact-checked content. Verify facts before recording."
       },
       {
-        question: "Why should I review the output?",
-        answer: "Browser processing and automated suggestions can have limitations. Preview the result, check accuracy and make any needed edits before publishing."
+        question: "Will it guarantee audience retention?",
+        answer: "No. Useful examples, clear explanations and delivery all affect audience retention."
       }
     ],
     added: "2026-12-17"
@@ -1039,20 +1039,20 @@ export const tools: Tool[] = [
     ],
     faqs: [
       {
-        question: "Is this tool free to use?",
-        answer: "Yes. CreatorKit provides this tool without requiring an account. Your device and browser capabilities may affect processing time and supported file sizes."
+        question: "How does it create ideas?",
+        answer: "Enter a niche or topic and use the available options to generate prompts such as guides, comparisons and checklists."
       },
       {
-        question: "Are my files uploaded to CreatorKit?",
-        answer: "Image and video processing for this tool takes place in your browser. Required processing libraries may be downloaded from a public CDN when the tool is first used."
+        question: "Are ideas based on live trends?",
+        answer: "No. Suggestions come from fixed browser templates, not live search trends or audience analytics."
       },
       {
-        question: "Can I use the result commercially?",
-        answer: "You are responsible for checking that you own or have permission to use the source files, fonts, photos, audio and other material in your final work."
+        question: "How can I get better ideas?",
+        answer: "Enter a specific niche and audience, then choose ideas that answer real questions or solve relevant problems."
       },
       {
-        question: "Why should I review the output?",
-        answer: "Browser processing and automated suggestions can have limitations. Preview the result, check accuracy and make any needed edits before publishing."
+        question: "Should I publish every suggestion?",
+        answer: "No. Review each idea for relevance, accuracy and originality before developing it."
       }
     ],
     added: "2026-12-17"
@@ -1070,20 +1070,20 @@ export const tools: Tool[] = [
     ],
     faqs: [
       {
-        question: "Is this tool free to use?",
-        answer: "Yes. CreatorKit provides this tool without requiring an account. Your device and browser capabilities may affect processing time and supported file sizes."
+        question: "What does it suggest?",
+        answer: "It creates related keyword and phrase ideas from the video topic and optional words you enter."
       },
       {
-        question: "Are my files uploaded to CreatorKit?",
-        answer: "Image and video processing for this tool takes place in your browser. Required processing libraries may be downloaded from a public CDN when the tool is first used."
+        question: "Does it show search volume?",
+        answer: "No. It does not access YouTube search volume, competition, live trends or ranking data."
       },
       {
-        question: "Can I use the result commercially?",
-        answer: "You are responsible for checking that you own or have permission to use the source files, fonts, photos, audio and other material in your final work."
+        question: "Should I use every suggested tag?",
+        answer: "No. Keep only tags that accurately describe the video and its subject."
       },
       {
-        question: "Why should I review the output?",
-        answer: "Browser processing and automated suggestions can have limitations. Preview the result, check accuracy and make any needed edits before publishing."
+        question: "Do tags guarantee higher rankings?",
+        answer: "No. Tags cannot guarantee views or rankings. Clear titles, useful descriptions and relevant videos also matter."
       }
     ],
     added: "2026-12-17"
@@ -1101,20 +1101,20 @@ export const tools: Tool[] = [
     ],
     faqs: [
       {
-        question: "Is this tool free to use?",
-        answer: "Yes. CreatorKit provides this tool without requiring an account. Your device and browser capabilities may affect processing time and supported file sizes."
+        question: "How do I generate a palette?",
+        answer: "Choose a seed color or upload an image, then generate coordinated colors or sample colors from the image."
       },
       {
-        question: "Are my files uploaded to CreatorKit?",
-        answer: "Image and video processing for this tool takes place in your browser. Required processing libraries may be downloaded from a public CDN when the tool is first used."
+        question: "Can I copy HEX codes?",
+        answer: "Yes. Copy individual HEX values for use in design software, websites and social graphics."
       },
       {
-        question: "Can I use the result commercially?",
-        answer: "You are responsible for checking that you own or have permission to use the source files, fonts, photos, audio and other material in your final work."
+        question: "Are sampled colors exact brand colors?",
+        answer: "They are approximate samples from image pixels. Compare them with official brand specifications before using them as brand colors."
       },
       {
-        question: "Why should I review the output?",
-        answer: "Browser processing and automated suggestions can have limitations. Preview the result, check accuracy and make any needed edits before publishing."
+        question: "Does the palette guarantee accessible contrast?",
+        answer: "No. Test text and background combinations with a contrast checker before using them in a design."
       }
     ],
     added: "2026-12-17"
@@ -1132,20 +1132,20 @@ export const tools: Tool[] = [
     ],
     faqs: [
       {
-        question: "Is this tool free to use?",
-        answer: "Yes. CreatorKit provides this tool without requiring an account. Your device and browser capabilities may affect processing time and supported file sizes."
+        question: "What does the tool help me choose?",
+        answer: "It previews heading and body font combinations so you can compare typography for websites, posters and social graphics."
       },
       {
-        question: "Are my files uploaded to CreatorKit?",
-        answer: "Image and video processing for this tool takes place in your browser. Required processing libraries may be downloaded from a public CDN when the tool is first used."
+        question: "Can I download fonts?",
+        answer: "No. It previews system font stacks and does not host downloadable font files."
       },
       {
-        question: "Can I use the result commercially?",
-        answer: "You are responsible for checking that you own or have permission to use the source files, fonts, photos, audio and other material in your final work."
+        question: "Why do fonts vary across devices?",
+        answer: "The preview uses fonts available on each visitor's device, so availability and rendering can differ by operating system."
       },
       {
-        question: "Why should I review the output?",
-        answer: "Browser processing and automated suggestions can have limitations. Preview the result, check accuracy and make any needed edits before publishing."
+        question: "Does it check font licenses?",
+        answer: "No. Check the license from the font's official source before using a font in a project."
       }
     ],
     added: "2026-12-17"
