@@ -128,7 +128,7 @@ export const toolGuides: Record<string, ToolGuide> = {
     qualityTips: ["Use original images rather than screenshots of already compressed images.", "Choose PNG for crisp text and diagrams; JPG can reduce file size for photographs.", "Use a higher render scale when fine print needs to remain legible.", "Keep the original PDF because exported images are raster copies, not editable document text."],
     limitations: "Very large PDFs and high-resolution exports can use substantial browser memory. PDF pages become images and may no longer contain selectable text. Conversion libraries are loaded from a public CDN when needed.",
     example: "A user can combine several photographed pages into one PDF, or export a PDF as separate PNG pages."
-  },,
+  },
   "social-media-post-maker": {
     overview: "A square social post combines a clear visual hierarchy with a concise message. Use one main idea, a readable headline and supporting text that remains legible on a phone screen. The optional photo is blended behind the text, so select an image with enough quiet space for the message.",
     bestFor: ["Creators preparing simple announcement graphics","Promotional posts that need a headline and short supporting message"],
