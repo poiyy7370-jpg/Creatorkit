@@ -321,7 +321,7 @@ export default function ToolSuite({ slug }: Props) {
   const generateIdeas = () => {
     const topic = text.trim();
     if (!topic) throw new Error("Enter a niche or topic first.");
-    const formats = ["A beginner's guide to " + topic, "5 common mistakes people make with " + topic, "A step-by-step tutorial about " + topic, "Myths and facts about " + topic, "Tools and resources for " + topic, "A before-and-after story about " + topic, "Questions beginners ask about " + topic, "A checklist for getting started with " + topic, "Lessons learned while exploring " + topic, "A quick tip that makes " + topic easier", "Compare two approaches to " + topic, "Answer one frequently asked question about " + topic];
+    const formats = ["A beginner's guide to " + topic, "5 common mistakes people make with " + topic, "A step-by-step tutorial about " + topic, "Myths and facts about " + topic, "Tools and resources for " + topic, "A before-and-after story about " + topic, "Questions beginners ask about " + topic, "A checklist for getting started with " + topic, "Lessons learned while exploring " + topic, "A quick tip that makes " + topic + " easier", "Compare two approaches to " + topic, "Answer one frequently asked question about " + topic];
     setResultText(formats.map((item, i) => (i + 1) + ". " + item).join("\n"));
   };
 
