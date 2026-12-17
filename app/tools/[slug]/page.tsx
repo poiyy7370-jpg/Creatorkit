@@ -21,6 +21,7 @@ import VideoToShorts from "@/components/video/VideoToShorts";
 import AIPhotoEnhancer from "@/components/tools/AIPhotoEnhancer";
 import ImagePdfToText from "@/components/tools/ImagePdfToText";
 import ImagePdfConverter from "@/components/tools/ImagePdfConverter";
+import ToolSuite from "@/components/tools/ToolSuite";
 
 const map: Record<string, () => JSX.Element> = {
   "word-counter": WordCounter,
@@ -38,6 +39,23 @@ const map: Record<string, () => JSX.Element> = {
   "ai-photo-enhancer": AIPhotoEnhancer,
   "image-pdf-to-text": ImagePdfToText,
   "image-pdf-converter": ImagePdfConverter,
+  "social-media-post-maker": () => <ToolSuite slug="social-media-post-maker" />,
+  "background-remover": () => <ToolSuite slug="background-remover" />,
+  "photo-collage-maker": () => <ToolSuite slug="photo-collage-maker" />,
+  "carousel-maker": () => <ToolSuite slug="carousel-maker" />,
+  "watermark-maker": () => <ToolSuite slug="watermark-maker" />,
+  "online-video-editor": () => <ToolSuite slug="online-video-editor" />,
+  "auto-subtitle-generator": () => <ToolSuite slug="auto-subtitle-generator" />,
+  "video-frame-extractor": () => <ToolSuite slug="video-frame-extractor" />,
+  "video-compressor": () => <ToolSuite slug="video-compressor" />,
+  "audio-extractor": () => <ToolSuite slug="audio-extractor" />,
+  "video-format-converter": () => <ToolSuite slug="video-format-converter" />,
+  "ai-caption-generator": () => <ToolSuite slug="ai-caption-generator" />,
+  "video-script-generator": () => <ToolSuite slug="video-script-generator" />,
+  "content-ideas-generator": () => <ToolSuite slug="content-ideas-generator" />,
+  "youtube-tag-generator": () => <ToolSuite slug="youtube-tag-generator" />,
+  "color-palette-generator": () => <ToolSuite slug="color-palette-generator" />,
+  "font-pairing-tool": () => <ToolSuite slug="font-pairing-tool" />,
 };
 
 export const dynamicParams = false;
