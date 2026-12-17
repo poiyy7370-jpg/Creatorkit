@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import type { ReactNode } from "react";
 import { FFmpeg } from "@ffmpeg/ffmpeg";
 import { fetchFile, toBlobURL } from "@ffmpeg/util";
 
@@ -408,7 +409,7 @@ export default function ToolSuite({ slug }: Props) {
   const textarea = (label: string, value: string, onChange: (v: string) => void, placeholder = "") => <label className="block text-sm text-slate-300">{label}<textarea value={value} onChange={(e) => onChange(e.target.value)} placeholder={placeholder} rows={5} className="mt-2 w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-3 text-white outline-none focus:border-amber-400" /></label>;
   const select = (label: string, value: string, onChange: (v: string) => void, options: string[]) => <label className="block text-sm text-slate-300">{label}<select value={value} onChange={(e) => onChange(e.target.value)} className="mt-2 w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-3 text-white">{options.map((item) => <option key={item} value={item}>{item}</option>)}</select></label>;
 
-  let content: React.ReactNode;
+  let content: ReactNode;
   if (slug === "social-media-post-maker") {
     content = <div className="space-y-4">{textarea("Post headline", text, setText, "Write a short headline...")}{field("Supporting text", extra, setExtra, "Add a short message")}{uploadImage}<p className="text-xs text-slate-500">Optional photo is blended behind the text. Export size: 1080 × 1080 pixels.</p>{button("Create and download post", () => runAction(makePost))}</div>;
   } else if (slug === "background-remover") {
