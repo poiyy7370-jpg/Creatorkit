@@ -18,19 +18,24 @@ export default function PWAProvider() {
       window.matchMedia("(display-mode: standalone)").matches ||
       (window.navigator as Navigator & { standalone?: boolean }).standalone === true;
 
-    if (isStandalone) return;
-
-    setDismissed(window.localStorage.getItem("creatorkit-install-dismissed") === "1");
+    if (!isStandalone) {
+      setDismissed(window.localStorage.getItem("creatorkit-install-dismissed") === "1");
+    }
 
     if ("serviceWorker" in navigator) {
-      const registerServiceWorker = () => {
-        navigator.serviceWorker.register("/sw.js", { scope: "/" }).catch((error) => {
-          console.error("CreatorKit service worker registration failed:", error);
-        });
+      const registerServiceWorker = async () => {
+        try {
+          const registration = await navigator.serviceWorker.register("/sw.js", { scope: "/" });
+          await registration.update();
+        } catch (error) {
+          console.error("CreatorKit service worker registration/update failed:", error);
+        }
       };
-      if (document.readyState === "complete") registerServiceWorker();
-      else window.addEventListener("load", registerServiceWorker, { once: true });
+      if (document.readyState === "complete") void registerServiceWorker();
+      else window.addEventListener("load", () => void registerServiceWorker(), { once: true });
     }
+
+    if (isStandalone) return;
 
     const handleBeforeInstall = (event: Event) => {
       event.preventDefault();
