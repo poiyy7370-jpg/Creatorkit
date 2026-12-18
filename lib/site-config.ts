@@ -9,7 +9,7 @@ export const social = {
   facebook: "https://www.facebook.com/share/1FTe5Mth72/",
   instagram: "https://www.instagram.com/creatorkit001?evlk=MXBzcXFpMzlqbTR1aQ==",
   whatsapp: "https://wa.me/923361485439",
-  youtube: "",
+  youtube: "https://youtube.com/@creatorkit001?si=duqxxKKp4_3r3-7Y",
   tiktok: "",
   x: "",
 };
