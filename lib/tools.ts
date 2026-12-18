@@ -622,6 +622,534 @@ export const tools: Tool[] = [
     ],
     added: "2026-12-14",
   },
+  {
+    slug: "social-media-post-maker",
+    name: "Social Media Post Maker",
+    category: "Instagram",
+    description: "Design square social media posts with custom text, colors and an optional photo.",
+    seoTitle: "Free Social Media Post Maker Online | CreatorKit",
+    metaDescription: "Design square social media posts with custom text, colors and an optional photo. Try CreatorKit's free browser-based tool.",
+    content: "CreatorKit Social Media Post Maker is a free online tool designed to help creators complete a focused content workflow. Create a social post layout, preview it and download a PNG. Designs are created locally in your browser. The interface is designed for practical use in a modern web browser. Review the output before publishing or sharing it, and keep original copies of important files.",
+    howToUse: [
+      "Enter a headline and supporting text, choose a background and optional photo, then export your post as PNG."
+    ],
+    faqs: [
+      {
+        question: "What can I create?",
+        answer: "Create a square post graphic with a headline, supporting text, colors and an optional photo, then export it as a PNG."
+      },
+      {
+        question: "What size is the post?",
+        answer: "The tool is designed for a 1080 × 1080 pixel square PNG. Check the preview before publishing."
+      },
+      {
+        question: "Can I publish directly to Instagram?",
+        answer: "No. CreatorKit creates a downloadable image; upload the finished PNG to your social platform yourself."
+      },
+      {
+        question: "Can I use any photo or logo?",
+        answer: "Use images, logos and other assets that you own or have permission to use."
+      }
+    ],
+    added: "2026-12-17"
+  },
+  {
+    slug: "background-remover",
+    name: "Background Remover",
+    category: "Image",
+    description: "Remove a plain, solid-color image background with an adjustable color tolerance.",
+    seoTitle: "Free Background Remover Online | CreatorKit",
+    metaDescription: "Remove a plain, solid-color image background with an adjustable color tolerance. Try CreatorKit's free browser-based tool.",
+    content: "CreatorKit Background Remover is a free online tool designed to help creators complete a focused content workflow. Select an image, sample its background color and adjust tolerance to make similar pixels transparent. Complex backgrounds and hair edges may need a dedicated AI segmentation service. The interface is designed for practical use in a modern web browser. Review the output before publishing or sharing it, and keep original copies of important files.",
+    howToUse: [
+      "Upload a photo, sample the background color or choose white, adjust tolerance, preview transparency and download a PNG."
+    ],
+    faqs: [
+      {
+        question: "How does background removal work?",
+        answer: "It uses a simple color-key method that makes pixels similar to the sampled background transparent."
+      },
+      {
+        question: "Is it AI-powered?",
+        answer: "No. It is not AI subject segmentation and works best with plain, evenly colored backgrounds."
+      },
+      {
+        question: "How can I improve the result?",
+        answer: "Use a uniform background, sample a clean background area and adjust tolerance gradually while checking the edges."
+      },
+      {
+        question: "Which format keeps transparency?",
+        answer: "Download as PNG to preserve transparent pixels."
+      }
+    ],
+    added: "2026-12-17"
+  },
+  {
+    slug: "photo-collage-maker",
+    name: "Photo Collage Maker",
+    category: "Image",
+    description: "Arrange multiple photos into a simple grid collage and download the result.",
+    seoTitle: "Free Photo Collage Maker Online | CreatorKit",
+    metaDescription: "Arrange multiple photos into a simple grid collage and download the result. Try CreatorKit's free browser-based tool.",
+    content: "CreatorKit Photo Collage Maker is a free online tool designed to help creators complete a focused content workflow. Combine several images into a clean grid collage. Choose a layout, spacing and background color, then export a single image. The interface is designed for practical use in a modern web browser. Review the output before publishing or sharing it, and keep original copies of important files.",
+    howToUse: [
+      "Select at least two photos, choose the grid columns and spacing, preview the collage and download it."
+    ],
+    faqs: [
+      {
+        question: "How are photos arranged?",
+        answer: "The tool arranges selected images in a grid using the available column, spacing and background controls."
+      },
+      {
+        question: "Why are parts of my photos cropped?",
+        answer: "The current layout uses square cells and center-crops each photo, so edges of portrait or landscape images may be cut off."
+      },
+      {
+        question: "Can I position each crop manually?",
+        answer: "Individual crop positioning is not available in the current version. Choose photos with the main subject near the center."
+      },
+      {
+        question: "What does the tool export?",
+        answer: "It exports the collage as one image file. Preview the layout before downloading."
+      }
+    ],
+    added: "2026-12-17"
+  },
+  {
+    slug: "carousel-maker",
+    name: "Carousel Maker",
+    category: "Instagram",
+    description: "Prepare a sequence of square carousel slides from your photos and captions.",
+    seoTitle: "Free Carousel Maker Online | CreatorKit",
+    metaDescription: "Prepare a sequence of square carousel slides from your photos and captions. Try CreatorKit's free browser-based tool.",
+    content: "CreatorKit Carousel Maker is a free online tool designed to help creators complete a focused content workflow. Create a consistent set of square social carousel slides. Add a title and caption for each image, then download the slides individually in order. The interface is designed for practical use in a modern web browser. Review the output before publishing or sharing it, and keep original copies of important files.",
+    howToUse: [
+      "Upload up to ten photos, add optional slide text, review the sequence and download each slide."
+    ],
+    faqs: [
+      {
+        question: "What is a carousel?",
+        answer: "A carousel is a sequence of related slides that viewers browse in order, often used for tutorials, tips and product features."
+      },
+      {
+        question: "How many photos can I add?",
+        answer: "You can upload up to ten photos for a slide sequence."
+      },
+      {
+        question: "Can I add text to each slide?",
+        answer: "Yes. Add optional slide text and review each caption in the same order as its image."
+      },
+      {
+        question: "Are slides downloaded together?",
+        answer: "No. Each square slide is downloaded as an individual PNG. Keep the files in order when uploading them."
+      }
+    ],
+    added: "2026-12-17"
+  },
+  {
+    slug: "watermark-maker",
+    name: "Watermark Maker",
+    category: "Image",
+    description: "Add a text watermark to an image with adjustable size, position and opacity.",
+    seoTitle: "Free Watermark Maker Online | CreatorKit",
+    metaDescription: "Add a text watermark to an image with adjustable size, position and opacity. Try CreatorKit's free browser-based tool.",
+    content: "CreatorKit Watermark Maker is a free online tool designed to help creators complete a focused content workflow. Place a text watermark over an image to label ownership or add a brand name. Review placement and contrast before exporting. The interface is designed for practical use in a modern web browser. Review the output before publishing or sharing it, and keep original copies of important files.",
+    howToUse: [
+      "Upload an image, enter watermark text, adjust size and opacity, choose a position and download the result."
+    ],
+    faqs: [
+      {
+        question: "What kind of watermark can I add?",
+        answer: "The current tool adds text such as a creator name, brand name or copyright notice."
+      },
+      {
+        question: "Can I adjust its appearance?",
+        answer: "Yes. Use the available size, position and opacity controls, then inspect the preview."
+      },
+      {
+        question: "Can I add a logo image?",
+        answer: "The current version supports text watermarks, not a separate uploaded logo image."
+      },
+      {
+        question: "Does a watermark stop copying?",
+        answer: "No. It can identify a creator but cannot prevent screenshots, copying or unauthorized reuse."
+      }
+    ],
+    added: "2026-12-17"
+  },
+  {
+    slug: "online-video-editor",
+    name: "Online Video Editor",
+    category: "Video",
+    description: "Trim a video clip in your browser and export the selected section as MP4.",
+    seoTitle: "Free Online Video Editor Online | CreatorKit",
+    metaDescription: "Trim a video clip in your browser and export the selected section as MP4. Try CreatorKit's free browser-based tool.",
+    content: "CreatorKit Online Video Editor is a free online tool designed to help creators complete a focused content workflow. Use browser-based FFmpeg processing to trim the beginning and end of a video. This lightweight editor focuses on clip trimming rather than multi-track editing. The interface is designed for practical use in a modern web browser. Review the output before publishing or sharing it, and keep original copies of important files.",
+    howToUse: [
+      "Choose a video, set start and end times, process the clip, preview the MP4 and download it."
+    ],
+    faqs: [
+      {
+        question: "What editing features are available?",
+        answer: "It trims one continuous section of a video using start and end times, then exports the selected clip as MP4."
+      },
+      {
+        question: "Can I edit multiple tracks?",
+        answer: "No. It is a simple trimming tool, not a multi-track timeline editor with transitions or layered audio."
+      },
+      {
+        question: "How do I set the trim section?",
+        answer: "Enter start and end times in seconds. Make sure the end time is later than the start time."
+      },
+      {
+        question: "Why is processing slow?",
+        answer: "Browser video processing can use significant CPU and memory, especially with large files or slower devices."
+      }
+    ],
+    added: "2026-12-17"
+  },
+  {
+    slug: "auto-subtitle-generator",
+    name: "Auto Subtitle Generator",
+    category: "Video",
+    description: "Turn a transcript into timed subtitle captions and download an SRT file.",
+    seoTitle: "Free Auto Subtitle Generator Online | CreatorKit",
+    metaDescription: "Turn a transcript into timed subtitle captions and download an SRT file. Try CreatorKit's free browser-based tool.",
+    content: "CreatorKit Auto Subtitle Generator is a free online tool designed to help creators complete a focused content workflow. Create a timed subtitle draft from text you provide. The tool splits the transcript into caption segments and distributes them across a chosen duration. It does not automatically transcribe speech from audio or video. The interface is designed for practical use in a modern web browser. Review the output before publishing or sharing it, and keep original copies of important files.",
+    howToUse: [
+      "Paste or type your transcript, set the clip duration and words per caption, generate timed captions, edit the text and download the SRT file."
+    ],
+    faqs: [
+      {
+        question: "Does it automatically transcribe speech?",
+        answer: "No. You provide the transcript. The tool creates timed subtitle drafts from text and does not recognize speech from audio."
+      },
+      {
+        question: "Which format can I download?",
+        answer: "The tool generates an SRT subtitle file, which is supported by many video editors and players."
+      },
+      {
+        question: "How are timestamps calculated?",
+        answer: "Text is divided into caption segments and distributed across the duration you enter. These are estimated timings, not speech-aligned timestamps."
+      },
+      {
+        question: "Do I need to correct the subtitles?",
+        answer: "Yes. Compare every caption with the video and adjust wording, line breaks and timestamps before publishing."
+      }
+    ],
+    added: "2026-12-17"
+  },
+  {
+    slug: "video-frame-extractor",
+    name: "Video Frame Extractor",
+    category: "Video",
+    description: "Capture still JPG frames from a video at selected timestamps.",
+    seoTitle: "Free Video Frame Extractor Online | CreatorKit",
+    metaDescription: "Capture still JPG frames from a video at selected timestamps. Try CreatorKit's free browser-based tool.",
+    content: "CreatorKit Video Frame Extractor is a free online tool designed to help creators complete a focused content workflow. Extract still images from a video at a chosen time or at regular intervals. Frame extraction runs locally using FFmpeg WebAssembly. The interface is designed for practical use in a modern web browser. Review the output before publishing or sharing it, and keep original copies of important files.",
+    howToUse: [
+      "Upload a video, choose a timestamp or interval, extract frames, preview the images and download them."
+    ],
+    faqs: [
+      {
+        question: "What does the tool do?",
+        answer: "It captures still images from a video at a chosen timestamp or using the interval controls available in the tool."
+      },
+      {
+        question: "What format are frames saved in?",
+        answer: "Extracted still images are exported as JPG files."
+      },
+      {
+        question: "How do I capture a particular moment?",
+        answer: "Choose a supported video and enter a timestamp within its duration, then run extraction and inspect the result."
+      },
+      {
+        question: "Why can a frame look blurry?",
+        answer: "The source may be low resolution or the selected moment may contain motion blur. Extraction cannot restore missing detail."
+      }
+    ],
+    added: "2026-12-17"
+  },
+  {
+    slug: "video-compressor",
+    name: "Video Compressor",
+    category: "Video",
+    description: "Reduce video file size with browser-based encoding settings.",
+    seoTitle: "Free Video Compressor Online | CreatorKit",
+    metaDescription: "Reduce video file size with browser-based encoding settings. Try CreatorKit's free browser-based tool.",
+    content: "CreatorKit Video Compressor is a free online tool designed to help creators complete a focused content workflow. Re-encode a video with a lower bitrate-quality target to create a smaller file. Compression time and output size depend on source footage and device performance. The interface is designed for practical use in a modern web browser. Review the output before publishing or sharing it, and keep original copies of important files.",
+    howToUse: [
+      "Upload a video, choose a compression level, start processing, compare file sizes and download the MP4."
+    ],
+    faqs: [
+      {
+        question: "What does video compression change?",
+        answer: "It re-encodes video to trade file size against visual quality. The result depends on the selected setting and source footage."
+      },
+      {
+        question: "Will the compressed file always be smaller?",
+        answer: "No. Compare the output with the original because file size depends on encoding, resolution, frame rate and content."
+      },
+      {
+        question: "Which format is exported?",
+        answer: "The current tool exports compressed video as MP4."
+      },
+      {
+        question: "How can I protect quality?",
+        answer: "Start with a balanced setting and inspect fast movement, dark scenes and small text before using the export."
+      }
+    ],
+    added: "2026-12-17"
+  },
+  {
+    slug: "audio-extractor",
+    name: "Audio Extractor",
+    category: "Video",
+    description: "Extract the audio track from a video and save it as a WAV file.",
+    seoTitle: "Free Audio Extractor Online | CreatorKit",
+    metaDescription: "Extract the audio track from a video and save it as a WAV file. Try CreatorKit's free browser-based tool.",
+    content: "CreatorKit Audio Extractor is a free online tool designed to help creators complete a focused content workflow. Separate the audio stream from a supported video file and export uncompressed WAV audio. Files are processed locally in the browser. The interface is designed for practical use in a modern web browser. Review the output before publishing or sharing it, and keep original copies of important files.",
+    howToUse: [
+      "Upload a video containing audio, extract its soundtrack and download the WAV file."
+    ],
+    faqs: [
+      {
+        question: "What does it create?",
+        answer: "It separates the audio stream from a supported video and exports the sound as a WAV file."
+      },
+      {
+        question: "Can it extract audio from a silent video?",
+        answer: "No. The source video must contain an audio stream."
+      },
+      {
+        question: "Why is the WAV file large?",
+        answer: "WAV is generally uncompressed audio, so it can be much larger than compressed formats such as MP3."
+      },
+      {
+        question: "Can I reuse the extracted audio?",
+        answer: "Yes, in compatible editing applications, provided you have the necessary rights to use the audio."
+      }
+    ],
+    added: "2026-12-17"
+  },
+  {
+    slug: "video-format-converter",
+    name: "Video Format Converter",
+    category: "Video",
+    description: "Convert supported video files to MP4 or animated GIF in your browser.",
+    seoTitle: "Free Video Format Converter Online | CreatorKit",
+    metaDescription: "Convert supported video files to MP4 or animated GIF in your browser. Try CreatorKit's free browser-based tool.",
+    content: "CreatorKit Video Format Converter is a free online tool designed to help creators complete a focused content workflow. Convert a source video to MP4 or GIF using FFmpeg WebAssembly. Available codecs depend on the browser build and source file; large conversions can take time. The interface is designed for practical use in a modern web browser. Review the output before publishing or sharing it, and keep original copies of important files.",
+    howToUse: [
+      "Upload a video, choose MP4 or GIF output, start conversion, preview the result and download it."
+    ],
+    faqs: [
+      {
+        question: "Which output formats are available?",
+        answer: "The current converter offers MP4 video and animated GIF output for supported source files."
+      },
+      {
+        question: "When should I choose MP4?",
+        answer: "Choose MP4 for ordinary video playback and sharing, including clips that need sound."
+      },
+      {
+        question: "When should I choose GIF?",
+        answer: "Choose GIF for a short, silent looping animation. Long or detailed GIFs can become large."
+      },
+      {
+        question: "Will conversion always reduce file size?",
+        answer: "No. Output size depends on the source, format, codecs and settings. Compare the converted file with the original."
+      }
+    ],
+    added: "2026-12-17"
+  },
+  {
+    slug: "ai-caption-generator",
+    name: "AI Caption Generator",
+    category: "Instagram",
+    description: "Generate editable social caption ideas from a topic, audience and tone.",
+    seoTitle: "Free AI Caption Generator Online | CreatorKit",
+    metaDescription: "Generate editable social caption ideas from a topic, audience and tone. Try CreatorKit's free browser-based tool.",
+    content: "CreatorKit AI Caption Generator is a free online tool designed to help creators complete a focused content workflow. Create caption drafts from reusable writing patterns in your browser. Suggestions are generated locally and are not produced by a live AI service or trend feed. The interface is designed for practical use in a modern web browser. Review the output before publishing or sharing it, and keep original copies of important files.",
+    howToUse: [
+      "Enter your post topic, choose a platform and tone, generate caption drafts and edit one before copying."
+    ],
+    faqs: [
+      {
+        question: "Does it use a live AI model?",
+        answer: "No. The current tool creates editable drafts using local writing patterns and does not connect to a live AI service or trend feed."
+      },
+      {
+        question: "What should I enter?",
+        answer: "Describe the actual post topic, choose the platform and tone, and add audience context when useful."
+      },
+      {
+        question: "Can I use captions on different platforms?",
+        answer: "You can adapt a draft, but check each platform's length, formatting and publishing requirements."
+      },
+      {
+        question: "Will captions guarantee engagement?",
+        answer: "No. Suggestions cannot guarantee likes, comments, views, reach or sales."
+      }
+    ],
+    added: "2026-12-17"
+  },
+  {
+    slug: "video-script-generator",
+    name: "Video Script Generator",
+    category: "YouTube",
+    description: "Build a structured video script outline with a hook, key points and closing.",
+    seoTitle: "Free Video Script Generator Online | CreatorKit",
+    metaDescription: "Build a structured video script outline with a hook, key points and closing. Try CreatorKit's free browser-based tool.",
+    content: "CreatorKit Video Script Generator is a free online tool designed to help creators complete a focused content workflow. Turn a topic and target duration into a practical script outline. The generated structure is a starting draft; add your own facts, examples and voice before recording. The interface is designed for practical use in a modern web browser. Review the output before publishing or sharing it, and keep original copies of important files.",
+    howToUse: [
+      "Enter your topic, audience and duration, generate a script outline and customize each section."
+    ],
+    faqs: [
+      {
+        question: "What does it generate?",
+        answer: "It creates a basic outline with a hook, introduction, main points and closing from the topic and details you enter."
+      },
+      {
+        question: "Can I choose a video duration?",
+        answer: "Yes. Enter the intended duration and use the outline as a planning guide; actual speaking time varies."
+      },
+      {
+        question: "Does it fact-check the script?",
+        answer: "No. It is a template-based outline, not researched or fact-checked content. Verify facts before recording."
+      },
+      {
+        question: "Will it guarantee audience retention?",
+        answer: "No. Useful examples, clear explanations and delivery all affect audience retention."
+      }
+    ],
+    added: "2026-12-17"
+  },
+  {
+    slug: "content-ideas-generator",
+    name: "Content Ideas Generator",
+    category: "Instagram",
+    description: "Brainstorm content topics and post angles for a niche or audience.",
+    seoTitle: "Free Content Ideas Generator Online | CreatorKit",
+    metaDescription: "Brainstorm content topics and post angles for a niche or audience. Try CreatorKit's free browser-based tool.",
+    content: "CreatorKit Content Ideas Generator is a free online tool designed to help creators complete a focused content workflow. Generate a varied list of content prompts from a niche and audience. Ideas are template-based brainstorming suggestions, not live trend predictions. The interface is designed for practical use in a modern web browser. Review the output before publishing or sharing it, and keep original copies of important files.",
+    howToUse: [
+      "Enter your niche and audience, choose a content format and generate ideas to refine."
+    ],
+    faqs: [
+      {
+        question: "How does it create ideas?",
+        answer: "Enter a niche or topic and use the available options to generate prompts such as guides, comparisons and checklists."
+      },
+      {
+        question: "Are ideas based on live trends?",
+        answer: "No. Suggestions come from fixed browser templates, not live search trends or audience analytics."
+      },
+      {
+        question: "How can I get better ideas?",
+        answer: "Enter a specific niche and audience, then choose ideas that answer real questions or solve relevant problems."
+      },
+      {
+        question: "Should I publish every suggestion?",
+        answer: "No. Review each idea for relevance, accuracy and originality before developing it."
+      }
+    ],
+    added: "2026-12-17"
+  },
+  {
+    slug: "youtube-tag-generator",
+    name: "YouTube Tag Generator",
+    category: "YouTube",
+    description: "Create relevant YouTube tag ideas from a video topic and keywords.",
+    seoTitle: "Free YouTube Tag Generator Online | CreatorKit",
+    metaDescription: "Create relevant YouTube tag ideas from a video topic and keywords. Try CreatorKit's free browser-based tool.",
+    content: "CreatorKit YouTube Tag Generator is a free online tool designed to help creators complete a focused content workflow. Generate a list of related keyword tags from a video topic. Suggestions are brainstorming ideas and do not report search volume, competition or ranking potential. The interface is designed for practical use in a modern web browser. Review the output before publishing or sharing it, and keep original copies of important files.",
+    howToUse: [
+      "Enter a video topic and optional keywords, generate tags, review relevance and copy selected tags."
+    ],
+    faqs: [
+      {
+        question: "What does it suggest?",
+        answer: "It creates related keyword and phrase ideas from the video topic and optional words you enter."
+      },
+      {
+        question: "Does it show search volume?",
+        answer: "No. It does not access YouTube search volume, competition, live trends or ranking data."
+      },
+      {
+        question: "Should I use every suggested tag?",
+        answer: "No. Keep only tags that accurately describe the video and its subject."
+      },
+      {
+        question: "Do tags guarantee higher rankings?",
+        answer: "No. Tags cannot guarantee views or rankings. Clear titles, useful descriptions and relevant videos also matter."
+      }
+    ],
+    added: "2026-12-17"
+  },
+  {
+    slug: "color-palette-generator",
+    name: "Color Palette Generator",
+    category: "Image",
+    description: "Create a coordinated color palette from a seed color or uploaded photo.",
+    seoTitle: "Free Color Palette Generator Online | CreatorKit",
+    metaDescription: "Create a coordinated color palette from a seed color or uploaded photo. Try CreatorKit's free browser-based tool.",
+    content: "CreatorKit Color Palette Generator is a free online tool designed to help creators complete a focused content workflow. Generate a five-color palette using color relationships, or sample dominant colors from an uploaded image. Copy individual HEX values for your design work. The interface is designed for practical use in a modern web browser. Review the output before publishing or sharing it, and keep original copies of important files.",
+    howToUse: [
+      "Choose a seed color or upload an image, generate a palette, review the swatches and copy HEX codes."
+    ],
+    faqs: [
+      {
+        question: "How do I generate a palette?",
+        answer: "Choose a seed color or upload an image, then generate coordinated colors or sample colors from the image."
+      },
+      {
+        question: "Can I copy HEX codes?",
+        answer: "Yes. Copy individual HEX values for use in design software, websites and social graphics."
+      },
+      {
+        question: "Are sampled colors exact brand colors?",
+        answer: "They are approximate samples from image pixels. Compare them with official brand specifications before using them as brand colors."
+      },
+      {
+        question: "Does the palette guarantee accessible contrast?",
+        answer: "No. Test text and background combinations with a contrast checker before using them in a design."
+      }
+    ],
+    added: "2026-12-17"
+  },
+  {
+    slug: "font-pairing-tool",
+    name: "Font Pairing Tool",
+    category: "Image",
+    description: "Explore complementary heading and body font combinations for designs and websites.",
+    seoTitle: "Free Font Pairing Tool Online | CreatorKit",
+    metaDescription: "Explore complementary heading and body font combinations for designs and websites. Try CreatorKit's free browser-based tool.",
+    content: "CreatorKit Font Pairing Tool is a free online tool designed to help creators complete a focused content workflow. Browse curated system-font pairings and preview your own sample text. The tool uses fonts available in common operating systems and does not download font files. The interface is designed for practical use in a modern web browser. Review the output before publishing or sharing it, and keep original copies of important files.",
+    howToUse: [
+      "Enter sample text, browse suggested heading and body font pairs, preview them and copy the font-family names."
+    ],
+    faqs: [
+      {
+        question: "What does the tool help me choose?",
+        answer: "It previews heading and body font combinations so you can compare typography for websites, posters and social graphics."
+      },
+      {
+        question: "Can I download fonts?",
+        answer: "No. It previews system font stacks and does not host downloadable font files."
+      },
+      {
+        question: "Why do fonts vary across devices?",
+        answer: "The preview uses fonts available on each visitor's device, so availability and rendering can differ by operating system."
+      },
+      {
+        question: "Does it check font licenses?",
+        answer: "No. Check the license from the font's official source before using a font in a project."
+      }
+    ],
+    added: "2026-12-17"
+  }
+,
 ];
 
 export const categories = ["YouTube", "Instagram", "Image", "Text", "Video"] as const;
