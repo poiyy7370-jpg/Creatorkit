@@ -5,6 +5,142 @@ export type ToolGuide = {
   qualityTips: string[];
   limitations: string;
   example: string;
+  "social-media-post-maker": {
+    overview: "A square social post combines a clear visual hierarchy with a concise message. Use one main idea, a readable headline and supporting text that remains legible on a phone screen. The optional photo is blended behind the text, so select an image with enough quiet space for the message.",
+    bestFor: ["Creators preparing simple announcement graphics","Promotional posts that need a headline and short supporting message"],
+    workflow: ["Draft a headline before choosing the background image.","Keep the main message short enough to read at a glance.","Check text contrast and spelling at mobile size.","Use a supporting line only when it adds useful context."],
+    qualityTips: ["Keep the main message short enough to read at a glance.","Check text contrast and spelling at mobile size.","Use a supporting line only when it adds useful context."],
+    limitations: "The tool exports a fixed 1080 × 1080 PNG. It does not publish directly to social platforms or create multi-page designs.",
+    example: "A local business can create a square announcement with its offer, date and a short call to action."
+  },
+  "background-remover": {
+    overview: "This browser tool makes pixels similar to the image's top-left pixel transparent. It is a simple color-key technique intended for plain, evenly colored backgrounds. It is not AI subject segmentation, so complex scenes, hair, shadows and backgrounds with several colors may leave visible artifacts.",
+    bestFor: ["Product photos taken against a plain backdrop","Simple graphics with a uniform background color"],
+    workflow: ["Choose a photo with a single, consistent background.","Make sure the top-left corner contains only the background color.","Adjust tolerance gradually and inspect edges around the subject.","Export as PNG to preserve transparency."],
+    qualityTips: ["Make sure the top-left corner contains only the background color.","Adjust tolerance gradually and inspect edges around the subject.","Export as PNG to preserve transparency."],
+    limitations: "This is not an AI background remover. It may remove parts of the subject if their colors resemble the sampled background; detailed images may require a dedicated segmentation tool.",
+    example: "A product photographed against a clean white wall may be suitable for a first-pass transparent cutout."
+  },
+  "photo-collage-maker": {
+    overview: "A collage places several images into a consistent grid so a set of related photos can be shared as one graphic. The tool crops each image to a square cell, which creates a tidy layout but may cut off edges of portrait or landscape photos.",
+    bestFor: ["Photo recaps and event highlights","Product or project image collections"],
+    workflow: ["Select images that belong to the same story or theme.","Choose a column count that keeps every image large enough to see.","Review crops before sharing, especially faces, labels and text near the edges.","Use a small gap for a compact collage or a wider gap to separate images."],
+    qualityTips: ["Choose a column count that keeps every image large enough to see.","Review crops before sharing, especially faces, labels and text near the edges.","Use a small gap for a compact collage or a wider gap to separate images."],
+    limitations: "The layout uses square cells and center-crops each source image. It does not provide manual per-image crop positioning or a multi-page export.",
+    example: "A creator can combine four event photos into a two-column collage for a recap post."
+  },
+  "carousel-maker": {
+    overview: "A carousel is a sequence of related slides that viewers can browse in order. Consistent image sizing, a clear progression and concise captions help each slide contribute to one complete message. This tool exports each slide as an individual square PNG.",
+    bestFor: ["Step-by-step educational posts","Product features and project milestones"],
+    workflow: ["Choose a sequence that has a clear beginning, middle and end.","Write one short caption per image, in the same order as the selected files.","Keep text away from the edges and check that it remains readable on mobile.","Number the slides through the caption or visual design when order matters."],
+    qualityTips: ["Write one short caption per image, in the same order as the selected files.","Keep text away from the edges and check that it remains readable on mobile.","Number the slides through the caption or visual design when order matters."],
+    limitations: "The tool downloads each slide separately and does not create a ZIP archive or publish a carousel to a social platform.",
+    example: "A tutorial creator can prepare five slides that explain one process from introduction through final takeaway."
+  },
+  "watermark-maker": {
+    overview: "A watermark can identify a creator or brand on a preview image. It should be visible enough to read without obscuring the subject. Use a consistent label and check the exported image at its intended display size.",
+    bestFor: ["Adding a creator or business name to preview images","Labeling draft graphics before sharing"],
+    workflow: ["Use a short name, logo text or copyright notice.","Adjust opacity so the image remains visible beneath the mark.","Check that the watermark does not cover important product details or faces.","Keep an original copy without a watermark for future editing."],
+    qualityTips: ["Adjust opacity so the image remains visible beneath the mark.","Check that the watermark does not cover important product details or faces.","Keep an original copy without a watermark for future editing."],
+    limitations: "The current version adds text in the lower-right corner. It does not embed an ownership certificate or prevent copying, and it does not support image-logo watermarks.",
+    example: "A photographer can add a small copyright notice to a low-resolution preview before sending it to a client."
+  },
+  "online-video-editor": {
+    overview: "This lightweight editor focuses on trimming a single video into a shorter MP4 clip. It is useful for removing unwanted material at the beginning or end, but it is not a multi-track timeline editor. Preview the exported clip to confirm that the cut points preserve the intended context and audio.",
+    bestFor: ["Removing pauses from the start or end of a clip","Preparing a shorter excerpt for social media"],
+    workflow: ["Choose a source video that your browser can read.","Enter the start and end times in seconds and ensure the end is later than the start.","Keep a little context before and after speech so the edit does not feel abrupt.","Preview the complete export and listen for audio cutoffs."],
+    qualityTips: ["Enter the start and end times in seconds and ensure the end is later than the start.","Keep a little context before and after speech so the edit does not feel abrupt.","Preview the complete export and listen for audio cutoffs."],
+    limitations: "This tool trims one continuous segment. It does not provide multiple tracks, transitions, titles, color grading or automatic scene editing. Processing depends on device memory and CPU.",
+    example: "A presenter can trim the first few seconds of setup and the final pause from a recorded explanation."
+  },
+  "auto-subtitle-generator": {
+    overview: "Timed subtitle files pair short text segments with start and end times. This tool creates an SRT draft from a transcript supplied by the user and distributes the text across a chosen duration. It does not perform speech recognition, so captions must be checked against the original video.",
+    bestFor: ["Preparing a first subtitle timing draft from an existing transcript","Creating an SRT file for later correction in a video editor"],
+    workflow: ["Paste a corrected transcript rather than raw notes.","Set the exact duration of the video or clip.","Review caption breaks so each segment is readable and follows natural speech.","Compare every timestamp with the video and correct timing before publishing."],
+    qualityTips: ["Set the exact duration of the video or clip.","Review caption breaks so each segment is readable and follows natural speech.","Compare every timestamp with the video and correct timing before publishing."],
+    limitations: "The tool does not listen to audio or automatically transcribe speech. Generated timings are evenly distributed estimates and will need manual synchronization.",
+    example: "A creator who already has a transcript can generate an initial SRT file, then adjust each caption in a subtitle editor."
+  },
+  "video-frame-extractor": {
+    overview: "A frame extractor saves a still image from a video at a chosen timestamp. It can help create reference images, inspect a moment or prepare a thumbnail draft. The selected frame is a direct still from the source and may need separate cropping or design work.",
+    bestFor: ["Capturing a scene for reference","Reviewing a moment in a recorded presentation"],
+    workflow: ["Choose a video file supported by the browser processor.","Enter the timestamp in seconds, staying within the video duration.","Extract the frame and inspect focus, motion blur and composition.","Use a separate image editor if you need text, cropping or color adjustments."],
+    qualityTips: ["Enter the timestamp in seconds, staying within the video duration.","Extract the frame and inspect focus, motion blur and composition.","Use a separate image editor if you need text, cropping or color adjustments."],
+    limitations: "The tool currently extracts one frame per run. It does not identify the best frame automatically or generate a designed thumbnail.",
+    example: "A teacher can capture a still from a demonstration video to include in lesson notes."
+  },
+  "video-compressor": {
+    overview: "Video compression re-encodes footage using a quality setting that trades file size against visual detail. A smaller file can be easier to upload or share, but compression may introduce artifacts, especially in fast motion, gradients or dark scenes.",
+    bestFor: ["Reducing the size of a video for sharing","Preparing a lighter copy for a website or message"],
+    workflow: ["Keep the original video in case you need a higher-quality export.","Start with the balanced setting and compare the result.","Watch fast-moving scenes and check small text for artifacts.","Compare the actual output size with the source before deleting any copy."],
+    qualityTips: ["Start with the balanced setting and compare the result.","Watch fast-moving scenes and check small text for artifacts.","Compare the actual output size with the source before deleting any copy."],
+    limitations: "The output is re-encoded as MP4. The final file size depends on resolution, frame rate, audio and source complexity; a smaller file is not guaranteed in every case.",
+    example: "A creator can compress a long screen recording before attaching it to a project update."
+  },
+  "audio-extractor": {
+    overview: "Audio extraction separates the sound track from a video and saves it as a WAV file. WAV is a widely supported uncompressed format that can be useful for editing, transcription workflows or listening separately. It can be much larger than compressed audio formats.",
+    bestFor: ["Saving dialogue or narration from a video","Preparing audio for a separate editing workflow"],
+    workflow: ["Choose a video that contains an audio track.","Run extraction and wait for the browser processor to finish.","Listen to the WAV file from beginning to end.","Keep the original video so you can return to the synchronized source."],
+    qualityTips: ["Run extraction and wait for the browser processor to finish.","Listen to the WAV file from beginning to end.","Keep the original video so you can return to the synchronized source."],
+    limitations: "The tool exports WAV audio and does not provide noise removal, transcription, music recognition or audio enhancement. Videos without an audio stream cannot produce a soundtrack.",
+    example: "A podcaster can extract spoken audio from a recorded video interview before editing it in an audio application."
+  },
+  "video-format-converter": {
+    overview: "A format converter creates a new file encoded in a different container or media format. This tool offers MP4 and GIF output options. MP4 is suitable for general video playback, while GIF is better suited to short silent loops and can become large for long or detailed footage.",
+    bestFor: ["Preparing a video for a compatible player","Creating a short looping GIF from a clip"],
+    workflow: ["Choose a short source clip for GIF conversion.","Select MP4 for ordinary video playback or GIF for a short animation.","Preview the result and check dimensions, playback and file size.","Keep the source file because conversion may change quality or remove unsupported features."],
+    qualityTips: ["Select MP4 for ordinary video playback or GIF for a short animation.","Preview the result and check dimensions, playback and file size.","Keep the source file because conversion may change quality or remove unsupported features."],
+    limitations: "The available codecs depend on the browser FFmpeg build. GIF is silent and can become very large; conversion does not guarantee smaller output or preserve every source feature.",
+    example: "A creator can turn a short demonstration into a looping GIF for a help article."
+  },
+  "ai-caption-generator": {
+    overview: "A social caption should describe the post accurately and give the audience a useful reason to engage. This tool creates editable template-based caption drafts from a topic, platform and tone. Treat each suggestion as a starting point and add details that are true for the actual post.",
+    bestFor: ["Drafting social captions when you need a starting idea","Comparing friendly, professional or playful wording"],
+    workflow: ["Describe the actual photo, video or announcement topic.","Choose the platform and tone that match your audience.","Remove generic wording and add real details, names or context.","Check spelling, links and any claims before publishing."],
+    qualityTips: ["Choose the platform and tone that match your audience.","Remove generic wording and add real details, names or context.","Check spelling, links and any claims before publishing."],
+    limitations: "Suggestions are generated from local writing patterns, not a live AI service or trend feed. They do not guarantee engagement, reach or sales.",
+    example: "A bakery can enter a new seasonal menu topic, choose a friendly tone and edit a draft to include its actual items and opening hours."
+  },
+  "video-script-generator": {
+    overview: "A useful video script gives the viewer a clear reason to keep watching and organizes the explanation into a logical sequence. This tool creates a basic outline with a hook, introduction, main points and closing. Add verified information, examples and your own voice before recording.",
+    bestFor: ["Planning an educational or explainer video","Structuring a product overview or tutorial"],
+    workflow: ["Define the audience and the one outcome the video should deliver.","Use a hook that accurately reflects the video's content.","Arrange the main points in an order that is easy to follow.","Add examples, demonstrations and verified details before recording."],
+    qualityTips: ["Use a hook that accurately reflects the video's content.","Arrange the main points in an order that is easy to follow.","Add examples, demonstrations and verified details before recording."],
+    limitations: "The output is a template-based outline, not a live AI-generated or fact-checked script. It does not research claims, estimate exact speaking time or guarantee audience retention.",
+    example: "A creator can use the outline to plan a beginner tutorial and add a real demonstration to each main point."
+  },
+  "content-ideas-generator": {
+    overview: "A repeatable idea process helps creators plan useful posts without relying on every idea being a trend. This tool produces topic angles from a niche, such as beginner guides, mistakes, comparisons and checklists. Evaluate each suggestion against audience needs and your own expertise.",
+    bestFor: ["Planning a weekly content calendar","Finding new angles for an established topic"],
+    workflow: ["Enter a specific niche rather than a broad industry.","Choose ideas that solve a real audience question.","Mix educational, practical and personal formats across your calendar.","Check facts and avoid promising outcomes you cannot support."],
+    qualityTips: ["Choose ideas that solve a real audience question.","Mix educational, practical and personal formats across your calendar.","Check facts and avoid promising outcomes you cannot support."],
+    limitations: "Ideas are generated from fixed templates in the browser. They are not based on live search trends, audience analytics or external AI research.",
+    example: "A home-gardening creator can use a niche prompt to brainstorm beginner guides, seasonal checklists and common mistakes."
+  },
+  "youtube-tag-generator": {
+    overview: "Video tags can describe a video's topic and related terms, but they are only one part of publishing metadata. This tool suggests related words and phrases from the topic you enter. Review every suggestion and remove tags that do not accurately describe the video.",
+    bestFor: ["Brainstorming keyword variations for a YouTube upload","Finding related phrases to review during metadata preparation"],
+    workflow: ["Enter the main subject in plain language.","Review each generated phrase for relevance to the actual video.","Remove broad or unrelated tags rather than using every suggestion.","Use a clear title and description as the primary explanation of the video's content."],
+    qualityTips: ["Review each generated phrase for relevance to the actual video.","Remove broad or unrelated tags rather than using every suggestion.","Use a clear title and description as the primary explanation of the video's content."],
+    limitations: "Suggestions are generated from entered words and local patterns. The tool does not access YouTube search volume, competition, trends or ranking data, and tags cannot guarantee views.",
+    example: "A cooking creator can enter a recipe topic and review related ingredient and technique phrases before publishing."
+  },
+  "color-palette-generator": {
+    overview: "A color palette is a small group of colors that work together across a design. A seed-color palette offers coordinated variations, while image sampling can provide a quick set of colors inspired by a photo. Check contrast before using a palette for text or interface elements.",
+    bestFor: ["Choosing colors for social graphics and presentations","Creating a starting brand palette from a reference image"],
+    workflow: ["Start with a color that matches the mood or brand identity.","Generate a palette and compare the light and dark swatches.","Use strong contrast for text and important controls.","Test the palette on the actual background where it will appear."],
+    qualityTips: ["Generate a palette and compare the light and dark swatches.","Use strong contrast for text and important controls.","Test the palette on the actual background where it will appear."],
+    limitations: "Image sampling provides approximate pixel samples rather than a sophisticated perceptual analysis. Palette colors are suggestions and do not automatically meet accessibility contrast requirements.",
+    example: "A small business can sample colors from a product photo and use the HEX values as a starting point for a social template."
+  },
+  "font-pairing-tool": {
+    overview: "Font pairing combines a display typeface for headings with a readable typeface for body copy. A good pairing creates hierarchy without making the page feel inconsistent. The tool previews common system font stacks so you can compare the overall feel before applying them in a design.",
+    bestFor: ["Choosing heading and body fonts for a simple website","Comparing typography for a poster or social graphic"],
+    workflow: ["Enter a realistic heading or short phrase in the preview.","Compare how each heading font feels beside the body sample.","Prefer readable body text and use decorative fonts sparingly.","Check the final design on both desktop and mobile screens."],
+    qualityTips: ["Compare how each heading font feels beside the body sample.","Prefer readable body text and use decorative fonts sparingly.","Check the final design on both desktop and mobile screens."],
+    limitations: "The preview uses fonts available on the visitor's device. Appearance may vary by operating system, and this tool does not host or license downloadable font files.",
+    example: "A portfolio owner can compare a serif heading with a sans-serif body font before updating a website style guide."
+  }
 };
 
 export const toolGuides: Record<string, ToolGuide> = {
