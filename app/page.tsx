@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     title: "Free Online Tools for Content Creators | CreatorKit",
     description:
       "Explore free browser-based tools for content creators and digital marketers.",
-    url: `${site.url.replace(/\\/+$/, "")}/`,
+    url: `${site.url}/`,
     type: "website",
   },
 };
