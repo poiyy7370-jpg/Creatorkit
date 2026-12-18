@@ -149,7 +149,7 @@ export const resources: ResourceArticle[] = [
   },
   {
     slug: "image-compression-without-quality-surprises",
-    title: "Image Compression: Reduce File Size",
+    title: "Image Compression Without Quality Loss",
     description: "Understand image formats, dimensions and quality settings so images load efficiently while remaining useful and clear.",
     published: "2026-12-16",
     updated: "2026-12-16",
