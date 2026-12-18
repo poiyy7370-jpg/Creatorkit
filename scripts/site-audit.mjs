@@ -17,6 +17,10 @@ const resourcesSource = read("lib/resources.ts");
 const resourceRouteSource = read("app/resources/[slug]/page.tsx");
 const homepageSource = read("app/page.tsx");
 const layoutSource = read("app/layout.tsx");
+const cookiePreferencesSource = read("components/CookiePreferences.tsx");
+const toolSearchSource = read("components/ToolSearch.tsx");
+const analyticsSource = read("components/Analytics.tsx");
+const tagManagerSource = read("components/GoogleTagManager.tsx");
 
 const slugs = [...toolsSource.matchAll(/slug:\s*"([^"]+)"/g)].map((match) => match[1]);
 const uniqueSlugs = new Set(slugs);
@@ -42,6 +46,26 @@ for (const slug of slugs) {
 }
 if (slugs.length && slugs.every((slug) => mappedSlugs.has(slug))) {
   console.log("PASS every tool has a component route mapping");
+}
+
+
+if (!layoutSource.includes("<CookiePreferences />") || !cookiePreferencesSource.includes("creatorkit-analytics-consent")) {
+  console.error("FAIL privacy preference banner or saved analytics consent is missing");
+  process.exitCode = 1;
+} else {
+  console.log("PASS privacy preferences provide an analytics consent choice");
+}
+if (!homepageSource.includes("<ToolSearch />") || !toolSearchSource.includes("Search tools")) {
+  console.error("FAIL site-wide tool discovery search is missing");
+  process.exitCode = 1;
+} else {
+  console.log("PASS homepage includes the working tool search");
+}
+if (!layoutSource.includes("<Analytics />") || !layoutSource.includes("<GoogleTagManager />") || !analyticsSource.includes("NEXT_PUBLIC_GA_ID") || !tagManagerSource.includes("GTM-")) {
+  console.error("FAIL analytics integration is missing from the shared layout");
+  process.exitCode = 1;
+} else {
+  console.log("PASS GA4 and Google Tag Manager integration are included in the shared layout");
 }
 
 const requiredFields = ["seoTitle", "metaDescription", "content", "howToUse", "faqs"];
@@ -181,6 +205,12 @@ if (articleRecords.length >= 5 && articleRecords.every(([, , body]) => (body.mat
   console.log(`PASS all ${articleRecords.length} creator resources meet the 600-word content check`);
 }
 const resourcePageSource = read("app/resources/[slug]/page.tsx");
+if (!resourcePageSource.includes("getRelatedResources") || !routeSource.includes("getRelatedResources")) {
+  console.error("FAIL creator guides are not cross-linked from resource and tool pages");
+  process.exitCode = 1;
+} else {
+  console.log("PASS resource articles and tool pages link to related creator guides");
+}
 if (!resourcePageSource.includes('target="_blank"') || !resourcePageSource.includes('rel="noopener noreferrer"')) {
   console.error("FAIL external reference links must open safely in a new tab");
   process.exitCode = 1;
