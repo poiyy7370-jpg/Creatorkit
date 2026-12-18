@@ -122,7 +122,7 @@ if (!layoutSource.includes("robots: { index: true, follow: true }")) {
 }
 for (const path of ["app/sitemap.ts", "app/robots.ts"]) read(path);
 
-if (!homepageSource.includes("canonical: site.url.replace")) {
+if (!homepageSource.includes('canonical: "/"')) {
   console.error("FAIL homepage must declare an explicit normalized root canonical");
   process.exitCode = 1;
 } else {
@@ -137,10 +137,10 @@ if (resourcesSource.includes('heading: "Practical checks before you publish"')) 
 }
 
 if (!sitemapSource.includes('    "",') || sitemapSource.includes('    "/",')) {
-  console.error("FAIL XML sitemap homepage URL must match Next.js root canonical output");
+  console.error("FAIL XML sitemap homepage URL must use the slash-terminated root canonical");
   process.exitCode = 1;
 } else {
-  console.log("PASS XML sitemap homepage URL matches Next.js root canonical output");
+  console.log("PASS XML sitemap homepage URL matches the slash-terminated root canonical");
 }
 
 if (!sitemapSource.includes("tools.map")) {
