@@ -6,8 +6,9 @@
  * are shown in the footer. Leave a link empty ("") to hide it.
  */
 export const social = {
-  facebook: "",
-  instagram: "",
+  facebook: "https://www.facebook.com/share/1FTe5Mth72/",
+  instagram: "https://www.instagram.com/creatorkit001?evlk=MXBzcXFpMzlqbTR1aQ==",
+  whatsapp: "https://wa.me/923361485439",
   youtube: "",
   tiktok: "",
   x: "",
@@ -16,6 +17,7 @@ export const social = {
 export const socialLabels: Record<keyof typeof social, string> = {
   facebook: "Facebook",
   instagram: "Instagram",
+  whatsapp: "WhatsApp",
   youtube: "YouTube",
   tiktok: "TikTok",
   x: "X (Twitter)",
