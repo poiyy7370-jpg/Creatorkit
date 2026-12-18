@@ -20,7 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   return pages.map((path) => ({
-    url: `${baseUrl}${path}`,
+    url: path === "" ? `${baseUrl}/` : `${baseUrl}${path}`,
     lastModified: new Date(),
     changeFrequency: "weekly",
     priority: path === "" ? 1 : path === "/resources" ? 0.9 : 0.7,
