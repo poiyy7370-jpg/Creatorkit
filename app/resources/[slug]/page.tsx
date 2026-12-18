@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { resources } from "@/lib/resources";
 import { site } from "@/lib/tools";
+import { getRelatedResources } from "@/lib/related-resources";
 
 export const dynamicParams = false;
 
@@ -31,6 +32,7 @@ export default async function ResourceArticlePage({ params }: { params: Promise<
 
   const baseUrl = site.url.replace(/\/+$/, "");
   const url = `${baseUrl}/resources/${article.slug}`;
+  const relatedResources = getRelatedResources(article);
   const schema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -68,6 +70,20 @@ export default async function ResourceArticlePage({ params }: { params: Promise<
           </section>
         ))}
       </div>
+      {relatedResources.length > 0 && (
+        <section aria-labelledby="related-guides" className="mt-10 rounded-2xl border border-amber-400/20 bg-slate-900 p-6">
+          <h2 id="related-guides" className="text-xl font-bold text-white">Related Creator Guides</h2>
+          <ul className="mt-4 grid gap-4 sm:grid-cols-2">
+            {relatedResources.map((related) => (
+              <li key={related.slug}>
+                <Link href={`/resources/${related.slug}`} className="font-semibold text-amber-400 hover:text-amber-300 hover:underline">{related.title}</Link>
+                <p className="mt-1 text-sm leading-6 text-slate-400">{related.description}</p>
+              </li>
+            ))}
+          </ul>
+          <Link href="/resources" className="mt-5 inline-flex text-sm font-semibold text-amber-400 hover:text-amber-300">Browse all creator guides →</Link>
+        </section>
+      )}
       <section className="mt-10 rounded-2xl border border-amber-400/20 bg-slate-900 p-6">
         <h2 className="text-xl font-bold text-white">References and further reading</h2>
         <ul className="mt-4 list-disc space-y-2 pl-6 text-sm leading-6 text-slate-300">
