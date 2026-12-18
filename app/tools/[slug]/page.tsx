@@ -6,6 +6,7 @@ import AdSlot from "@/components/AdSlot";
 import ToolCard from "@/components/ToolCard";
 import JsonLd from "@/components/JsonLd";
 import { toolGuides } from "@/lib/tool-guides";
+import { getRelatedResources } from "@/lib/related-resources";
 import WordCounter from "@/components/tools/WordCounter";
 import CharacterCounter from "@/components/tools/CharacterCounter";
 import HashtagGenerator from "@/components/tools/HashtagGenerator";
@@ -119,6 +120,7 @@ export default async function ToolPage({
   const url = `${baseUrl}/tools/${t.slug}`;
   const faqs = t.faqs ?? [];
   const guide = toolGuides[t.slug];
+  const relatedResources = getRelatedResources({ slug: t.slug, title: t.name, description: t.description });
 
   const related = [
     ...tools.filter((x) => x.slug !== t.slug && x.category === t.category),
@@ -289,6 +291,21 @@ export default async function ToolPage({
         </section>
       )}
 
+      {relatedResources.length > 0 && (
+        <section aria-labelledby="related-guides" className="mt-14 rounded-2xl border border-amber-400/20 bg-slate-900/60 p-6">
+          <h2 id="related-guides" className="text-2xl font-bold text-white">Helpful Creator Guides</h2>
+          <p className="mt-2 text-sm leading-6 text-slate-400">Read practical guides related to this tool and its creative workflow.</p>
+          <ul className="mt-5 grid gap-4 sm:grid-cols-2">
+            {relatedResources.map((resource) => (
+              <li key={resource.slug}>
+                <Link href={`/resources/${resource.slug}`} className="font-semibold text-amber-400 hover:text-amber-300 hover:underline">{resource.title}</Link>
+                <p className="mt-1 text-sm leading-6 text-slate-400">{resource.description}</p>
+              </li>
+            ))}
+          </ul>
+          <Link href="/resources" className="mt-5 inline-flex text-sm font-semibold text-amber-400 hover:text-amber-300">View all creator guides →</Link>
+        </section>
+      )}
       <aside className="mt-10 border-t border-white/10 pt-5 text-sm leading-6 text-slate-500">
         <p>Tool information and guidance are published by the CreatorKit team at MZ Digital Marketing.</p>
         <p className="mt-1">Review our <Link href="/editorial-policy" className="text-amber-400 underline">editorial policy</Link> or <Link href="/contact" className="text-amber-400 underline">contact us</Link> to report an issue or suggest an update.</p>
