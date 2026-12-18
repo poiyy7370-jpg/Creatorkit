@@ -7,6 +7,7 @@ import { social, socialLabels, featuredSlugs } from "@/lib/site-config";
 import MobileMenu from "@/components/MobileMenu";
 import CookiePreferences from "@/components/CookiePreferences";
 import Analytics from "@/components/Analytics";
+import PWAProvider from "@/components/PWAProvider";
 import GoogleTagManager from "@/components/GoogleTagManager";
 
 export const metadata: Metadata = {
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
   title: { default: `${site.name} – ${site.tagline}`, template: `%s` },
   description: "Free browser-based tools for YouTubers, Instagram users, TikTok creators and bloggers. No sign-up required.",
   applicationName: site.name,
+  icons: { apple: [{ url: "/icon.png", sizes: "180x180", type: "image/png" }] },
   authors: [{ name: "MZ Digital Marketing" }],
   creator: "MZ Digital Marketing",
   robots: { index: true, follow: true },
@@ -138,6 +140,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <CookiePreferences />
         <GoogleTagManager />
         <Analytics />
+        <PWAProvider />
       </body>
     </html>
   );
