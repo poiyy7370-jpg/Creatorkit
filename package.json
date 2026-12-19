@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "npm run audit:links && node scripts/site-audit.mjs && next build",
+    "build": "npm run audit:links && node scripts/site-audit.mjs && node scripts/resource-quality-audit.mjs && next build",
     "start": "next start",
     "lint": "next lint",
     "audit:site": "node scripts/site-audit.mjs",
