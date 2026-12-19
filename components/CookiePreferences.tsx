@@ -7,12 +7,16 @@ type Choice = "accepted" | "rejected";
 
 export default function CookiePreferences() {
   const [choice, setChoice] = useState<Choice | null>(null);
-  const [open, setOpen] = useState(false);
+  const [open, setOpen] = useState(true);
 
   useEffect(() => {
     const saved = window.localStorage.getItem("creatorkit-analytics-consent");
-    if (saved === "accepted" || saved === "rejected") setChoice(saved);
-    else setOpen(true);
+    if (saved === "accepted" || saved === "rejected") {
+      setChoice(saved);
+      setOpen(false);
+    } else {
+      setOpen(true);
+    }
 
     const reopen = () => setOpen(true);
     window.addEventListener("creatorkit-open-privacy-settings", reopen);
@@ -39,13 +43,14 @@ export default function CookiePreferences() {
       )}
       {open && (
         <aside
-          aria-label="Cookie and analytics preferences"
+          aria-label="Cookie consent and analytics preferences"
           className="fixed inset-x-3 bottom-3 z-[70] mx-auto max-w-3xl rounded-2xl border border-amber-400/30 bg-slate-950 p-5 shadow-2xl"
-          role="region"
+          role="dialog"
+          aria-modal="true"
         >
-          <h2 className="text-base font-bold text-white">Your privacy choices</h2>
+          <h2 className="text-base font-bold text-white">Cookie consent and privacy choices</h2>
           <p className="mt-2 text-sm leading-6 text-slate-300">
-            Essential site storage is used for core website functions. You can choose whether
+            We use essential cookies for core website functions. You can choose whether
             to allow optional analytics. This preference controls analytics only; it is not
             advertising consent and does not replace a Google-certified consent-management
             platform where one is required. Read our{" "}
