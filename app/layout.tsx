@@ -8,7 +8,6 @@ import MobileMenu from "@/components/MobileMenu";
 import CookiePreferences from "@/components/CookiePreferences";
 import Analytics from "@/components/Analytics";
 import PWAProvider from "@/components/PWAProvider";
-import GoogleTagManager from "@/components/GoogleTagManager";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -65,6 +64,15 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className="dark" suppressHydrationWarning>
       <head>
+        {/* Consent defaults are denied before either Google tag can collect optional data. */}
+        <script dangerouslySetInnerHTML={{ __html: 'window.dataLayer=window.dataLayer||[];window.gtag=window.gtag||function(){window.dataLayer.push(arguments);};window.gtag("consent","default",{analytics_storage:"denied",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",wait_for_update:500});' }} />
+        {process.env.NEXT_PUBLIC_GA_ID && (
+          <>
+            <script async src={`https://www.googletagmanager.com/gtag/js?id=${process.env.NEXT_PUBLIC_GA_ID}`} data-creatorkit-analytics="true" />
+            <script dangerouslySetInnerHTML={{ __html: `window.gtag("js",new Date());window.gtag("config",${JSON.stringify(process.env.NEXT_PUBLIC_GA_ID)},{anonymize_ip:true});` }} />
+          </>
+        )}
+        <script dangerouslySetInnerHTML={{ __html: '(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({"gtm.start":new Date().getTime(),event:"gtm.js"});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!=="dataLayer"?"&l="+l:"";j.async=true;j.src="https://www.googletagmanager.com/gtm.js?id="+i+dl;j.dataset.creatorkitGtm="true";f.parentNode.insertBefore(j,f);})(window,document,"script","dataLayer","GTM-TPRP7TK6");' }} />
         {/* Ads stay disabled until account approval and required Google-certified CMP / regional consent settings are configured. */}
         {process.env.NEXT_PUBLIC_ADSENSE_ENABLED === "true" && (
           <script
@@ -138,7 +146,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </div>
         </footer>
         <CookiePreferences />
-        <GoogleTagManager />
         <Analytics />
         <PWAProvider />
       </body>
