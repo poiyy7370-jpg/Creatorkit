@@ -199,7 +199,8 @@ export const resources: ResourceArticle[] = [
       { heading: "Topic examples and a clear review", paragraphs: [
         "For example, a small profile image may look fine as a compact JPEG or WebP, while a logo with a clear background may need a format that keeps transparency. A chart with thin lines and small labels needs a careful image check after shrinking. Compare the source and new file side by side at the size used on the page. Look for fuzzy text, rough edges, colour bands and details that have disappeared.",
         "Keep a short note of the settings that worked for each image type. Record the source size, output size, format and final file size. This gives you a useful starting point for similar images later, but always check the result because photographs, screenshots and illustrations behave differently. Do not delete the source after making a smaller copy. You may need it for a larger screen, a print file or a new design."
-      ]}      { heading: "A short final check", paragraphs: ["Try one file first. Save the old file. Make a copy at the size you need. Open both files on the page. Check text, edges and color. If the new file looks poor, try a new type or a higher setting. Keep the best copy and note what worked. Use the same check on a phone and a large screen."]},
+      ]},
+      { heading: "A short final check", paragraphs: ["Try one file first. Save the old file. Make a copy at the size you need. Open both files on the page. Check text, edges and color. If the new file looks poor, try a new type or a higher setting. Keep the best copy and note what worked. Use the same check on a phone and a large screen."]},
 
     ],
     references: [
@@ -248,7 +249,8 @@ export const resources: ResourceArticle[] = [
         "Assign an owner and reader to each item.",
         "Check ease of use, links and image rights before posting.",
         "Measure clear outcomes and update pages when facts change."
-      ]}      { heading: "A short final check", paragraphs: ["Use a short list. Give each task one owner. Set a date for the draft and one for review. Mark each post as planned, in review or live. Move old posts to an archive. Check the plan each week. Add new ideas when readers ask new questions. Remove ideas that no longer fit. Keep the plan easy to use."]},
+      ]},
+      { heading: "A short final check", paragraphs: ["Use a short list. Give each task one owner. Set a date for the draft and one for review. Mark each post as planned, in review or live. Move old posts to an archive. Check the plan each week. Add new ideas when readers ask new questions. Remove ideas that no longer fit. Keep the plan easy to use."]},
 
     ],
     references: [
