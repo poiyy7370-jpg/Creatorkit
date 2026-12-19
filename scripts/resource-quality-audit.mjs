@@ -1,15 +1,15 @@
 import { readFileSync } from "node:fs";
 
 const source = readFileSync("lib/resources.ts", "utf8");
-const articles = [...source.matchAll(/slug:\s*"([^"]+)"[\\s\\S]*?sections:\s*\\[([\\s\\S]*?)\\n    \\],\\s*references:/g)];
+const articles = [...source.matchAll(/slug:\s*"([^"]+)"[\s\S]*?sections:\s*\[([\s\S]*?)\n    \],\s*references:/g)];
 const failures = [];
 if (articles.length < 20) failures.push(`Expected at least 20 creator guides; found ${articles.length}.`);
 
 function words(text) {
-  return (text.match(/[\\p{L}\\p{N}]+(?:['’-][\\p{L}\\p{N}]+)*/gu) || []).length;
+  return (text.match(/[\p{L}\p{N}]+(?:['’-][\p{L}\p{N}]+)*/gu) || []).length;
 }
 function readStrings(block) {
-  return [...block.matchAll(/"((?:\\\\.|[^"\\\\])*)"/g)].map((match) => {
+  return [...block.matchAll(/"((?:\\.|[^"\\])*)"/g)].map((match) => {
     try { return JSON.parse('"'+match[1]+'"'); } catch { return match[1]; }
   });
 }
@@ -31,8 +31,8 @@ function flesch(text) {
 }
 for (const [, slug, body] of articles) {
   const proseBlocks = [
-    ...[...body.matchAll(/paragraphs:\\s*\\[([\\s\\S]*?)\\]/g)].map((m) => m[1]),
-    ...[...body.matchAll(/bullets:\\s*\\[([\\s\\S]*?)\\]/g)].map((m) => m[1]),
+    ...[...body.matchAll(/paragraphs:\s*\[([\s\S]*?)\]/g)].map((m) => m[1]),
+    ...[...body.matchAll(/bullets:\s*\[([\s\S]*?)\]/g)].map((m) => m[1]),
   ];
   const prose = proseBlocks.flatMap(readStrings).join(" ");
   const count = words(prose);
