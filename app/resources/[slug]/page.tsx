@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { resources } from "@/lib/resources";
 import { site } from "@/lib/tools";
-import { getRelatedResources } from "@/lib/related-resources";
+import { getRelatedResources, getRelatedTools } from "@/lib/related-resources";
 
 export const dynamicParams = false;
 
@@ -33,6 +33,7 @@ export default async function ResourceArticlePage({ params }: { params: Promise<
   const baseUrl = site.url.replace(/\/+$/, "");
   const url = `${baseUrl}/resources/${article.slug}`;
   const relatedResources = getRelatedResources(article);
+  const relatedTools = getRelatedTools(article);
   const schema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -70,6 +71,22 @@ export default async function ResourceArticlePage({ params }: { params: Promise<
           </section>
         ))}
       </div>
+      {relatedTools.length > 0 && (
+        <section aria-labelledby="related-tools" className="mt-10 rounded-2xl border border-amber-400/20 bg-slate-900 p-6">
+          <h2 id="related-tools" className="text-xl font-bold text-white">Useful CreatorKit Tools</h2>
+          <p className="mt-2 text-sm leading-6 text-slate-400">Apply the ideas in this guide with these related free tools.</p>
+          <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+            {relatedTools.map((tool) => (
+              <li key={tool.slug}>
+                <Link href={`/tools/${tool.slug}`} className="font-semibold text-amber-400 hover:text-amber-300 hover:underline">{tool.name}</Link>
+                <p className="mt-1 text-sm leading-6 text-slate-400">{tool.description}</p>
+              </li>
+            ))}
+          </ul>
+          <Link href="/tools" className="mt-5 inline-flex text-sm font-semibold text-amber-400 hover:text-amber-300">Browse all tools →</Link>
+        </section>
+      )}
+
       {relatedResources.length > 0 && (
         <section aria-labelledby="related-guides" className="mt-10 rounded-2xl border border-amber-400/20 bg-slate-900 p-6">
           <h2 id="related-guides" className="text-xl font-bold text-white">Related Creator Guides</h2>
