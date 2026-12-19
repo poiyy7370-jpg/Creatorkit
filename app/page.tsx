@@ -293,6 +293,12 @@ export default function Home() {
             >
               Contact CreatorKit →
             </Link>
+            <Link
+              href="/editorial-policy"
+              className="font-semibold text-amber-400 hover:text-amber-300"
+            >
+              Read Our Editorial Policy →
+            </Link>
           </div>
         </div>
       </section>
