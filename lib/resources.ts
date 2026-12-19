@@ -20,10 +20,10 @@ export const resources: ResourceArticle[] = [
     sections: [
       { heading: "Start with the purpose of the post", paragraphs: [
         "Before drafting a caption, decide what the post should help someone know or do. A product update, a guide, a personal story and an event announcement need different facts. Write down the one main point first. If the caption tries to share several unrelated messages, readers may struggle to find what matters.",
-        "Think about the readers' existing knowledge. A beginner may need a short note of a term that a skilled reader already understands. Use the language your intended readers use, but avoid unexplained jargon and exaggerated promises."
+        "Think about the readers' existing knowledge. A beginner may need a short explanation of a term that a skilled reader already understands. Use the language your intended readers use, but avoid unexplained jargon and exaggerated promises."
       ]},
       { heading: "Use a simple caption structure", paragraphs: [
-        "A trusted starting structure is context, value and next step. The opening gives readers a reason to know the post. The middle supplies the useful detail, case or instruction. The final line offers a clear next step, such as trying a technique, reading a guide or asking a clear question.",
+        "A trusted starting structure is context, value and next step. The opening gives readers a reason to keep reading. The middle supplies a useful detail, example or instruction. The final line offers a clear next step, such as trying a technique, reading a guide or asking a clear question.",
         "This is a flexible framework, not a formula that each post must follow. A short announcement may need only a clear fact and a date. A guide may need numbered steps. A personal update may work better as a concise story with a genuine lesson."
       ], bullets: [
         "Opening: find the topic or problem without misleading clickbait.",
@@ -39,7 +39,7 @@ export const resources: ResourceArticle[] = [
         "Add useful alternative text to informative images when the platform provides that option. If the image contains key facts, include the key facts in the caption too. Use clear link text and send readers to the page that supports the caption."
       ]},
       { heading: "A final editing checklist", paragraphs: [
-        "A useful caption is not necessarily a long caption. It is one that gives the reader enough true context to know the post. Remove filler, check spelling, confirm that the call to action is clear and make sure the caption matches the media it accompanies. Review the final post on a phone screen before posting."
+        "A useful caption is not necessarily a long caption. It is one that gives the reader enough context to understand the post. Remove filler, check spelling, confirm that the call to action is clear and make sure the caption matches the media it accompanies. Review the final post on a phone screen before posting."
       ], bullets: [
         "Does the first sentence make the topic clear?",
         "Does each claim match the actual content?",
@@ -48,8 +48,8 @@ export const resources: ResourceArticle[] = [
         "Have you checked the caption after adding the final media?"
       ]},
             { heading: "Adapt captions to the platform and readers", paragraphs: [
-        "The same message may need another layout on each platform. A video text can provide context, credits and links, while a short social caption may need only the central point and a clear prompt. Check the current posting screen for link behaviour, formatting and display limits instead of guessing each platform works the same way.",
-        "Think about the way people encounter the post. A person who sees it in a tip feed may not know the background, while an existing follower may already know the topic. Include enough context for a new reader without repeating everything in the media. If the post is part of a series, find the episode or topic so people can know it when shared on its own."
+        "The same message may need a different layout on each platform. A video text can provide context, credits and links, while a short social caption may need only the central point and a clear prompt. Check the current posting screen for link behaviour, formatting and display limits instead of guessing each platform works the same way.",
+        "Think about the way people encounter the post. A person who sees it in a feed may not know the background, while an existing follower may already know the topic. Include enough context for a new reader without repeating everything in the media. If the post is part of a series, find the episode or topic so people can know it when shared on its own."
       ]},
       { heading: "Topic examples and a clear review", paragraphs: [
         "For example, a caption for a new editing feature can name the task, explain who may find it clear and show where to try it. A caption for a lesson can share one tip and tell readers what they will learn next. These details help people decide whether the post is useful. They also make the caption useful when someone finds it without seeing the earlier posts in your series.",
@@ -170,7 +170,7 @@ export const resources: ResourceArticle[] = [
         "Large image files take longer to transfer and can make pages feel slower, especially on phone connections. Shrinking reduces the amount of data an image needs. The goal is not always to create the smallest possible file; it is to find a good balance between file size, image quality and the purpose of the image.",
         "Start by deciding where the image will be used. A small preview, a product image and a full-width photograph have different needs. Uploading a very large image and displaying it at a tiny size often wastes bandwidth."
       ]},
-      { heading: "Choose an right format", paragraphs: [
+      { heading: "Choose the right format", paragraphs: [
         "JPEG is commonly used for photographs and can achieve small file sizes with lossy shrinking. PNG is useful when sharp edges, transparency or lossless storage are key, although photographic PNG files can be large. WebP and AVIF can offer efficient shrinking in supported environments, but check compatibility with the tools and platforms that will receive the file.",
         "No single format is best for each image. Compare the output in the actual context where it will appear. A logo with transparent areas has different needs from a detailed photograph."
       ]},
@@ -193,7 +193,7 @@ export const resources: ResourceArticle[] = [
         "Check the final file and page on phone."
       ]},
             { heading: "Deliver the right image to each screen", paragraphs: [
-        "A compressed file is only useful when the page serves an right size. Avoid sending a very large image to a small card or preview. Where the website supports responsive images, provide multiple widths so the browser can select a suitable source for the current screen and layout. Keep intrinsic width and height facts so the page can reserve space while the image loads.",
+        "A compressed file is only useful when the page serves the right size. Avoid sending a very large image to a small card or preview. Where the website supports responsive images, provide multiple widths so the browser can select a suitable source for the current screen and layout. Keep intrinsic width and height facts so the page can reserve space while the image loads.",
         "Use clear filenames and write alternative text for images that share facts. If an image is purely decorative, an empty alternative text value may be more suitable than repeating nearby text. After posting, inspect the page on a phone and a desktop connection. Check both image quality and loading behaviour, because the best shrinking setting depends on the image and its actual use."
       ]},
       { heading: "Topic examples and a clear review", paragraphs: [
@@ -225,7 +225,7 @@ export const resources: ResourceArticle[] = [
       ]},
       { heading: "Record the details each item needs", paragraphs: [
         "A plan entry needs more than a headline and a date. Record the intended readers, the main question, format, key takeaway, draft owner, reader, planned post date and source content. Add a short note explaining what makes the piece useful. This context helps another person continue the work if the original writer is unavailable.",
-        "For articles, note helping subtopics, examples, site pages to link and authoritative references to check. For videos, record the main message, footage needs, captions and rights checks. For social posts, find the right page and a clear next step. Do not add factual claims unless someone can check them before post."
+        "For articles, note related subtopics, examples, site pages to link and authoritative references to check. For videos, record the main message, footage needs, captions and rights checks. For social posts, find the right page and a clear next step. Do not add factual claims unless someone can check them before post."
       ]},
       { heading: "Research and check before drafting", paragraphs: [
         "Use primary sources when a topic depends on platform rules, product specifications or tech steps. Official help pages, standards bodies and product documentation are usually better references than copied summaries. Record the source title and URL so the writer and reader can check the facts from the source. Note when a source was reviewed if the details are likely to change.",
@@ -237,7 +237,7 @@ export const resources: ResourceArticle[] = [
       ]},
       { heading: "Measure results and keep the plan", paragraphs: [
         "Use sizes that connect to the purpose of the content. Good signals may include useful search impressions, engaged visits, helpful feedback, completed actions or fewer repeated support questions. A high page-view count alone does not prove that a page helped its readers. Compare similar content over a sensible period and account for seasonality or changes in distribution.",
-        "Update a page when its steps become outdated, a reference breaks or reader feedback reveals a real gap. Keep a note of useful changes and update the displayed revision date only when the content has materially changed. If a page no longer serves a distinct purpose, improve it, combine it with a stronger page or remove it with an right redirect."
+        "Update a page when its steps become outdated, a reference breaks or reader feedback reveals a real gap. Keep a note of useful changes and update the displayed revision date only when the content has materially changed. If a page no longer serves a distinct purpose, improve it, combine it with a stronger page or remove it with the right redirect."
       ]},
       { heading: "A useful plan checklist", paragraphs: [
         "Before approving a plan item, check that it has a clear audience, a clear purpose and a useful answer. Confirm that the proposed format suits the topic and that the team has time to produce it well. Find the sources and rights needed, then assign a reader who can check the key details. A real plan is easier to keep than an ambitious schedule that repeatedly slips.",
@@ -329,7 +329,7 @@ export const resources: ResourceArticle[] = [
       ]},
       { heading: "Describe the account clearly", paragraphs: ["Start by finding the person, organization or topic behind the account. A visitor should quickly know what the profile is about and whether its content is useful to them.", "Use clear language instead of broad claims such as best or number one. If the account serves a given readers, say so in plain words."] },
       { heading: "Choose useful profile details", paragraphs: ["Include a concise text of the content, service or subject people can expect. Use line breaks only when they improve scanning, and avoid decorative symbols that make the text harder to read.", "If credentials or skilled claims matter, state only qualifications that can be verified. Do not imply an official relationship with a brand or organization unless it exists."] },
-      { heading: "Add one clear next step", paragraphs: ["A call to action should tell visitors what useful action is ready, such as viewing a resource, contacting the business or exploring a product. Make sure the linked page matches the invitation.", "Check the link on a phone and make sure it opens the meant page. Avoid urgency or promises that are not supported by the offer."] },
+      { heading: "Add one clear next step", paragraphs: ["A call to action should tell visitors what action they can take, such as viewing a resource, contacting the business or exploring a product. Make sure the linked page matches the invitation.", "Check the link on a phone and make sure it opens the meant page. Avoid urgency or promises that are not supported by the offer."] },
       { heading: "Review the profile regularly", paragraphs: ["Check spelling, contact details, link destinations and the account category. Update the bio when the account focus or current services change.", "Preview the profile as a new visitor would see it. Remove outdated promotions and make sure the bio and recent posts describe the same account."] },
       { heading: "Check accuracy and clarity", paragraphs: [
         "Review each factual claim against a trusted source or the actual output. Check dates, names, sizes, tech limits and examples, and avoid claims that promise sure results. If a tip depends on a given service or device, state that limit so readers can decide whether it applies to them.",
@@ -531,7 +531,7 @@ export const resources: ResourceArticle[] = [
         "Choose a small number of useful signals that relate to the reader's main goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that each reader has the same experience.",
         
       ]},      { heading: "Apply the advice to a real task", paragraphs: [
-        "Choose a file type based on what the image contains. A photo has many shades and soft detail, so a photo format is often a useful fit. A logo may need a clear background or sharp edges at many sizes. A screen shot may have small words that need to stay crisp. Save an original copy before making a smaller web copy. Then compare the result at the size it will appear on the page. Look for fuzzy text, rough edges, colour bands or a background that has turned solid. Check that the browser can show the file type you chose. For a site with many images, test one from each group. Do not judge by file size alone. A tiny file is not a win if it makes the image hard to read or hides a key detail.",
+        "Choose a file type based on what the image contains. A photo has many shades and soft detail, so a photo format is often a good fit. A logo may need a clear background or sharp edges at many sizes. A screen shot may have small words that need to stay crisp. Save an original copy before making a smaller web copy. Then compare the result at the size it will appear on the page. Look for fuzzy text, rough edges, colour bands or a background that has turned solid. Check that the browser can show the file type you chose. For a site with many images, test one from each group. Do not judge by file size alone. A tiny file is not a win if it makes the image hard to read or hides a key detail.",
         "Keep a record of the format and size that worked for each type of image. This helps when the same logo or photo is used again. Recheck the result after a browser, site theme or image tool changes. A past setting may not suit a new use."
       ]},
       { heading: "Final checks for this topic", paragraphs: [
