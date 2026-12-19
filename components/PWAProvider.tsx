@@ -23,6 +23,19 @@ export default function PWAProvider() {
     }
 
     if ("serviceWorker" in navigator) {
+      const reloadKey = "creatorkit-pwa-controller-reload";
+      // Clear the one-time guard after the previous controller-change reload.
+      if (window.sessionStorage.getItem(reloadKey) === "1") {
+        window.sessionStorage.removeItem(reloadKey);
+      }
+
+      const handleControllerChange = () => {
+        if (window.sessionStorage.getItem(reloadKey) === "1") return;
+        window.sessionStorage.setItem(reloadKey, "1");
+        window.location.reload();
+      };
+      navigator.serviceWorker.addEventListener("controllerchange", handleControllerChange);
+
       const registerServiceWorker = async () => {
         try {
           const registration = await navigator.serviceWorker.register("/sw.js", { scope: "/" });
