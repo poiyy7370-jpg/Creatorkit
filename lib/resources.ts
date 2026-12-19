@@ -597,6 +597,7 @@ export const resources: ResourceArticle[] = [
       { heading: "Final checks for this topic", paragraphs: [
         "A plan should also show what is waiting for review. A draft may be ready for a fact check but not ready to post. Use clear status labels and tell the team who owns the next step. At the end of each week, move finished posts to an archive. This keeps the current plan short and makes it easier to see what still needs work."
       ]},
+      { heading: "After posting", paragraphs: ["After the post goes live, check that the links work and the media looks right on a phone. Save the final copy and note any change made after review. This gives the team a clear record for future posts."]},
 
     ],
     references: [{ label: "Google Search Central: Helpful content", url: "https://developers.google.com/search/docs/fundamentals/creating-helpful-content" }, { label: "Instagram Help Center", url: "https://help.instagram.com/" }],
