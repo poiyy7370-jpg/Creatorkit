@@ -338,6 +338,9 @@ export const resources: ResourceArticle[] = [
         "A new visitor should learn the main point of the account in a few seconds. Start with the topic or service in plain words. Add one detail that makes the account stand out, such as the kind of tips, lessons or work it shares. Then give one next step. You might ask people to view a guide, send a question or visit a shop. Do not add several calls to action. They compete for space. Check the profile name and bio as one unit. The name can help people find the account. The bio tells them what they will get by following it. Open the profile on a phone and check where the lines break. Make sure the key point is not hidden. Tap the profile link while signed out if you can. It should open the right page and match the promise in the bio. Update the bio when the offer, topic or link changes.",
         "For a service account, name the service and the people it helps. For a creator account, name the topic and the kind of posts people can expect. Keep the promise honest. If the account changes focus, update the bio and link at the same time so visitors do not land on an old offer."
       ]},
+      { heading: "Final checks for this topic", paragraphs: [
+        "Check the bio after any major change to the account. A new service, a new audience or a new link may change what a visitor needs to know. Remove old offers and dates that no longer apply. If you use a short link, test it before you share the profile. Ask a new visitor what they think the account offers. If their answer is far from your goal, make the first line more clear."
+      ]},
 
     ],
     references: [{ label: "Instagram Help Center", url: "https://help.instagram.com/" }],
@@ -366,6 +369,9 @@ export const resources: ResourceArticle[] = [
       ]},      { heading: "Apply the advice to a real task", paragraphs: [
         "A caption and alt text do two jobs. The caption can tell a story, share a tip or ask a question. Alt text tells a person who cannot see the image what matters in it. For a product photo, name the item and the feature being shown. For a chart, state the main result in nearby text too. A short alt line cannot carry every value in a chart. Do not add a long list of tags to alt text. Do not guess a person's name or role if the image does not show it. If an image is only for looks, an empty alt value may be right when the app supports it. Read the caption without looking at the image. If a key fact is missing, add it to the caption. Then check that the alt text adds a useful visual detail. It should not repeat the whole caption.",
         "For a travel photo, name the place only when you know it. For a product photo, describe the feature that matters to the post. For a chart, add the key figures in text nearby. These small choices help a reader get the same key facts without seeing the image."
+      ]},
+      { heading: "Final checks for this topic", paragraphs: [
+        "Before you post, check the image and caption as one piece of content. Make sure the words do not promise a feature that the photo does not show. If the post gives steps, put them in the caption too. Do not hide a price, date or key warning in the image alone. Keep the tone natural and use tags only when they help people find the topic."
       ]},
 
     ],
@@ -396,6 +402,9 @@ export const resources: ResourceArticle[] = [
         "Start with the idea in the source, not the old post layout. A long talk may hold a strong quote, a short tip and an answer to a common question. Each can become a new post. Give each one its own opening and enough context to make sense alone. Check every quote against the recording. Keep the speaker's meaning. Do not cut out a warning or a key step. A short clip may need a note that points to the full talk. A written post may need a link to the source and a brief summary. Check image, music and guest rights before sharing a new version. Keep a note of the source date, speaker and link. This makes it easier to fix a post if the source changes or a guest asks for an edit. Do not post the same words on every channel without checking the fit.",
         "Keep a source note for each new version. Record where the quote came from, who approved it and which edits were made. This helps the team answer questions later. It also makes it easier to remove a post if a source is corrected or a guest withdraws permission."
       ]},
+      { heading: "Final checks for this topic", paragraphs: [
+        "Keep track of where each version is used. A clip may be shared on more than one channel, but the caption and crop may need a change. Note the post date and link so you can find it later. If a fact in the source changes, check each version that used it. This is easier when the source and the new posts are kept in one simple record."
+      ]},
 
     ],
     references: [{ label: "Google Search Central: Helpful content", url: "https://developers.google.com/search/docs/fundamentals/creating-helpful-content" }, { label: "Creative Commons: About CC licenses", url: "https://creativecommons.org/share-your-work/cclicenses/" }],
@@ -424,6 +433,9 @@ export const resources: ResourceArticle[] = [
       ]},      { heading: "Apply the advice to a real task", paragraphs: [
         "Start with questions people ask before they use your tool or read your guide. Write those questions in plain words. Search each one and look at the pages that rank. Are they guides, free tools, product pages or short answers? That can show what a searcher wants. Pick one main question for each page. A page about image size does not need to cover all of photo editing. Add related questions only when they help the same reader finish the task. Use the words people know in the title and headings. Do not repeat a phrase in every line. Read the page aloud. If it sounds forced, rewrite it. Check your keyword list when your tools change or readers start asking new questions. A small site can do well by covering a clear topic in depth. It does not need many pages that all say the same thing.",
         "A simple table can track the query, the reader's goal, the page that should answer it and the next update date. Review the table when you add a new tool. If a page has no clear reader need, do not create it just to target another phrase."
+      ]},
+      { heading: "Final checks for this topic", paragraphs: [
+        "Do not choose a topic only because a tool shows a high search number. Check whether the query fits the site and whether you can give a useful answer. Look at the pages that already rank and note what they cover well. Then decide what your page can add, such as a clearer process, a working tool or a better example. Skip topics that do not fit your readers."
       ]},
 
     ],
@@ -454,6 +466,9 @@ export const resources: ResourceArticle[] = [
         "Place a link where it helps the reader take the next step. A guide about image size can point to an image resizer after it explains how to choose a size. A post about social captions can point to a caption tool when the reader is ready to write one. Use link words that tell people what will open. Avoid vague labels such as 'click here'. Open each link and check that the page loads. Make sure it answers the need named in the link. When a page moves, update links that still use the old address. Add a link from an older guide to a new one when the new page adds a useful step. Do not add a long list of links just to raise the count. A few clear links can help visitors move around the site and help search engines see how the pages fit together.",
         "Check links after each site update. A link may still look correct in the editor but lead to a missing page after a slug changes. Test the page on a phone too. Make sure the linked guide or tool is easy to find and works without extra steps."
       ]},
+      { heading: "Final checks for this topic", paragraphs: [
+        "Use a short link list during a page review. Check that the link text matches the target page, the target returns a working page and the link is still useful in that part of the guide. Remove links that lead to a page with no clear next step. If a link is important, make sure it is not hidden in a long block of text."
+      ]},
 
     ],
     references: [{ label: "Google Search Central: Link best practices", url: "https://developers.google.com/search/docs/crawling-indexing/links-crawlable" }, { label: "Google Search Central: SEO Starter Guide", url: "https://developers.google.com/search/docs/fundamentals/seo-starter-guide" }],
@@ -482,6 +497,9 @@ export const resources: ResourceArticle[] = [
       ]},      { heading: "Apply the advice to a real task", paragraphs: [
         "Ask what a person would miss if they could not see the image. For a photo, name the main subject and what is happening. For a product image, name the item and the feature that matters on the page. For a chart, state the main finding in nearby text. A chart may also need a data table, since a short alt line cannot carry every value. Keep the words brief. Leave out details that do not help the task. Do not start with 'picture of' unless that fact matters. If a photo is only for looks, an empty alt value may be best. Check that the text does not repeat the heading or caption word for word. Alt text depends on the page around it. The same photo may need a new description when it is used for a new reason.",
         "A good test is to read the page with its images hidden. The reader should still get the key facts and know what action to take. If an image holds data that the page does not state, add a text note or table near it."
+      ]},
+      { heading: "Final checks for this topic", paragraphs: [
+        "Do not use alt text to repeat search terms. Write what a person needs to know about the image in that spot. If the same image appears twice for the same reason, avoid repeating a long description when one copy is enough. If the image links to another page, describe the action or destination so the link still makes sense without sight."
       ]},
 
     ],
@@ -512,6 +530,9 @@ export const resources: ResourceArticle[] = [
         "Choose a file type based on what the image contains. A photo has many shades and soft detail, so a photo format is often a good fit. A logo may need a clear background or sharp edges at many sizes. A screen shot may have small words that need to stay crisp. Save a source copy before making a smaller web copy. Then compare the result at the size it will appear on the page. Look for fuzzy text, rough edges, colour bands or a background that has turned solid. Check that the browser can show the file type you chose. For a site with many images, test one from each group. Do not judge by file size alone. A tiny file is not a win if it makes the image hard to read or hides a key detail.",
         "Keep a record of the format and size that worked for each type of image. This helps when the same logo or photo is used again. Recheck the result after a browser, site theme or image tool changes. A past setting may not suit a new use."
       ]},
+      { heading: "Final checks for this topic", paragraphs: [
+        "A good image test includes the real page, not only the saved file. Check the image on a phone and a desktop screen. Look at how fast it appears, whether it keeps its shape and whether any text stays sharp. If the page uses several sizes, test each one. Keep notes so you can use the same checks after a site update."
+      ]},
 
     ],
     references: [{ label: "MDN: Image file type and format guide", url: "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types" }, { label: "web.dev: Image performance", url: "https://web.dev/learn/performance/image-performance" }],
@@ -540,6 +561,9 @@ export const resources: ResourceArticle[] = [
       ]},      { heading: "Apply the advice to a real task", paragraphs: [
         "Make captions from the final video file. If you edit the words after the captions are made, the text may no longer match the speech. Auto tools can save time, but they often miss names, numbers and words from a noisy room. Play the video and read each line as it appears. Fix wrong words and add speaker names when more than one person talks. Keep lines short enough to read before they change. A transcript can help people scan a long talk or find one point. Check it against the sound. Add headings or time marks when they help. If music or sound cues matter to the story, add a short note where needed. Test the captions on a phone and on a larger screen. Make sure they do not cover words or buttons the viewer needs to see.",
         "Keep the caption file with the final video and note its language. If you replace the video, review the captions again. A small edit can shift the timing. Check names and terms with the speaker or source notes when the sound is not clear."
+      ]},
+      { heading: "Final checks for this topic", paragraphs: [
+        "When a video has more than one speaker, check that the speaker labels are right. Keep sound notes brief and add them only when they help explain the clip. If the video uses a term that may be new to viewers, spell it the same way in the captions and transcript. Save the final files with a clear name and date."
       ]},
 
     ],
@@ -570,6 +594,9 @@ export const resources: ResourceArticle[] = [
         "A content plan should help a team make good posts on time. Start with the goal for the month, such as teaching a skill, showing a product or answering a common question. Add post ideas under those goals. For each idea, record the channel, owner, draft date and review date. Leave room for urgent updates and new questions from readers. A plan should not force you to post something that is no longer true. Mark which posts need a photo, video, link or approval. Check dates against holidays and events that matter to your readers. At the end of the week, note what was made, what moved and why. Use that note to plan the next week. Keep the plan simple enough for the whole team to update without special training.",
         "Give each post a clear owner and a review date. If a post needs approval, name the person who gives it. Mark the status when the draft is ready, checked or live. This simple record helps a team see what needs work without sending the same question many times."
       ]},
+      { heading: "Final checks for this topic", paragraphs: [
+        "A plan should also show what is waiting for review. A draft may be ready for a fact check but not ready to post. Use clear status labels and tell the team who owns the next step. At the end of each week, move finished posts to an archive. This keeps the current plan short and makes it easier to see what still needs work."
+      ]},
 
     ],
     references: [{ label: "Google Search Central: Helpful content", url: "https://developers.google.com/search/docs/fundamentals/creating-helpful-content" }, { label: "Instagram Help Center", url: "https://help.instagram.com/" }],
@@ -598,6 +625,9 @@ export const resources: ResourceArticle[] = [
       ]},      { heading: "Apply the advice to a real task", paragraphs: [
         "Write a title that tells viewers what the video really covers. Put the main topic near the start. Use words that a new viewer can know without knowing your channel. If the video shows one quick fix, do not call it a full course. If the result depends on a tool or skill level, say so in the video or description. Read the title next to the preview image. They should make one clear promise together. Avoid a big claim just to make the title sound exciting. A title can raise interest without hiding what the viewer will get. After posting, look at the words people use to find the video and the questions they leave. Use those notes to make the next title clearer. Do not change a title only because a short spell of low views makes it feel weak.",
         "Write two or three title drafts, then compare them with the final video. Remove words that add hype but no facts. Ask a person who has not seen the video what they expect to learn. If that guess does not match the content, make the promise clearer."
+      ]},
+      { heading: "Final checks for this topic", paragraphs: [
+        "Check the title on the page where viewers will see it. A title may be cut off on a phone, so place the main words early. Avoid a long string of tags or extra phrases. If the title names a result, make sure the video shows how that result is reached. A clear title helps the right viewers choose the video and helps avoid false expectations."
       ]},
 
     ],
@@ -628,6 +658,9 @@ export const resources: ResourceArticle[] = [
         "A privacy notice should match the site that is live today. Start by listing each way the site gets data. A contact form may collect a name and email. An analytics tool may record page views or device details. A file tool may process an image that a visitor chooses to upload. Explain what each item is used for and which service may get it. Check the site's code and settings before you write the notice. Do not say files stay on a device unless you have checked how the tool works. Give visitors a way to contact the site owner with a privacy question. Review the notice when you add a new form, ad tool, analytics tag or file feature. Laws can differ by place, so a web guide is not a replacement for legal advice. The key rule is simple: say what the site really does, in words people can follow.",
         "Keep a list of the tools that touch visitor data. Add a note when you install or remove a script. Review that list before you change the privacy notice. This helps prevent a gap between what the page says and what the site does."
       ]},
+      { heading: "Final checks for this topic", paragraphs: [
+        "Use plain words to explain choices visitors can make. If the site has a cookie banner, make sure the buttons work and the saved choice is respected. If a visitor can ask for a copy or removal of their data, explain how to contact the site owner. Do not promise a control that the site does not have. Check the live page after each change."
+      ]},
 
     ],
     references: [{ label: "Google Analytics: Safeguarding data", url: "https://support.google.com/analytics/answer/6004245" }, { label: "Google: EU user consent policy", url: "https://www.google.com/about/company/user-consent-policy/" }],
@@ -656,6 +689,9 @@ export const resources: ResourceArticle[] = [
       ]},      { heading: "Apply the advice to a real task", paragraphs: [
         "When a page is not in Google, start with the page itself. Open the URL in a browser and check that it loads without an error. Look at the page source or SEO settings to make sure the canonical points to the right address. Check that robots rules do not block the page and that a noindex tag is not there by mistake. Add a link from a related page so visitors and crawlers can find it. Make sure the sitemap lists the current URL. Then use URL Inspection in Search Console to read Google's report. If the page is new, Google may need time to crawl it. A request for indexing is not a promise that it will be added. Check the report again after the site has had time to be crawled. Fix the cause first. Sending the same request again will not solve a broken page.",
         "Keep a note of the URL, the reported status and the change you made. Check the same URL again after Google has had time to visit it. If the status does not change, inspect the cause instead of sending the same request again."
+      ]},
+      { heading: "Final checks for this topic", paragraphs: [
+        "Check that the page is useful before you ask Google to visit it. A page with little new value may stay out of search even when the technical setup is correct. Add clear steps, examples or facts that answer the reader's question. Link to it from a related page. Once the page is ready, use Search Console to inspect its status and note what Google reports."
       ]},
 
     ],
@@ -686,6 +722,9 @@ export const resources: ResourceArticle[] = [
         "A good tool page answers the visitor's first questions before they start. Say what the tool does, what kind of input it takes and what result it gives. Show one short example with safe sample data. Explain limits such as file size, image type or device support only when those limits are real. Tell people what happens after they press the main button. If a tool uses a file, explain how the file is handled only after checking the code. Put help text near the part of the tool it explains. Add a short FAQ for questions that are not clear from the page. Test the tool on a phone and a computer. Ask a person who has not seen the page to try it. Watch where they pause or make a mistake. Use that feedback to make the next version easier to use.",
         "Use sample input that is safe and easy to understand. Show the result a visitor should expect, then explain any step that may fail. If the tool has a limit, show it before the visitor spends time preparing a file that will not work."
       ]},
+      { heading: "Final checks for this topic", paragraphs: [
+        "Check the tool page with a real task from start to finish. Use a sample file or text that matches what a visitor may bring. Note any error message that is hard to understand. Make sure the result can be saved or copied when that is part of the tool. A short test by a new user can show where the help text needs one more step."
+      ]},
 
     ],
     references: [{ label: "Google Search Central: Creating helpful content", url: "https://developers.google.com/search/docs/fundamentals/creating-helpful-content" }, { label: "Google Search Central: SEO Starter Guide", url: "https://developers.google.com/search/docs/fundamentals/seo-starter-guide" }],
@@ -714,6 +753,9 @@ export const resources: ResourceArticle[] = [
       ]},      { heading: "Apply the advice to a real task", paragraphs: [
         "A QR code is only useful if it opens the right page and the page works on a phone. Before you print it, scan the code from the screen and from a test print. Try more than one phone if you can. Check the link on Wi-Fi and mobile data. Make sure the page loads and the main action is easy to find. Keep a clear space around the code so the camera can read it. Do not stretch the code or cover its corners with a logo. If you add a logo, scan it again at the size people will see. Save the final link and image file together. If you change the link later, test a new print before you order many copies. A short test can prevent a costly reprint and help visitors reach the page you meant to share.",
         "Keep the final code file and its destination URL together. Add the date of the last scan test. If a team member changes the page, ask them to test the printed code again. This small record helps avoid old codes that lead to a broken page."
+      ]},
+      { heading: "Final checks for this topic", paragraphs: [
+        "Think about the place where people will scan the code. A code on a poster may need to be larger than one on a desk card. Keep it away from folds, shiny areas and busy pictures. Check the print in the light where it will be used. If the code leads to a form, test the full form too. The scan is only the first step."
       ]},
 
     ],
