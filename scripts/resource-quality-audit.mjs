@@ -29,21 +29,42 @@ function flesch(text) {
   const syllableCount = tokenList.reduce((sum, word) => sum + syllables(word), 0);
   return 206.835 - 1.015 * (tokenList.length / sentenceList.length) - 84.6 * (syllableCount / tokenList.length);
 }
+const paragraphOwners = new Map();
+const articleRows = [];
 for (const [, slug, body] of articles) {
-  const proseBlocks = [
-    ...[...body.matchAll(/paragraphs:\s*\[([\s\S]*?)\]/g)].map((m) => m[1]),
-    ...[...body.matchAll(/bullets:\s*\[([\s\S]*?)\]/g)].map((m) => m[1]),
-  ];
-  const prose = proseBlocks.flatMap(readStrings).join(" ");
+  const paragraphBlocks = [...body.matchAll(/paragraphs:\s*\[([\s\S]*?)\]/g)].map((m) => m[1]);
+  const bulletBlocks = [...body.matchAll(/bullets:\s*\[([\s\S]*?)\]/g)].map((m) => m[1]);
+  const paragraphs = paragraphBlocks.flatMap(readStrings);
+  const prose = [...paragraphs, ...bulletBlocks.flatMap(readStrings)].join(" ");
   const count = words(prose);
   const score = flesch(prose);
+  let repeatedWords = 0;
+  for (const paragraph of paragraphs) {
+    const normalized = paragraph.toLowerCase().replace(/[^a-z0-9 ]/g, " ").replace(/\s+/g, " ").trim();
+    if (words(paragraph) < 15) continue;
+    const owners = paragraphOwners.get(normalized) || new Set();
+    owners.add(slug);
+    paragraphOwners.set(normalized, owners);
+  }
+  articleRows.push({ slug, count, score, paragraphs });
   if (count < 600) failures.push(`${slug}: ${count} prose words (minimum 600).`);
-  console.log(`${count >= 600 ? "PASS" : "FAIL"} ${slug}: ${count} prose words; estimated Flesch ${score.toFixed(1)}${score < 60 ? " (needs plain-language editing)" : ""}`);
+  if (score < 60) failures.push(`${slug}: estimated Flesch score ${score.toFixed(1)} (minimum 60).`);
+}
+for (const row of articleRows) {
+  let repeatedWords = 0;
+  for (const paragraph of row.paragraphs) {
+    const normalized = paragraph.toLowerCase().replace(/[^a-z0-9 ]/g, " ").replace(/\s+/g, " ").trim();
+    const owners = paragraphOwners.get(normalized);
+    if (owners && owners.size > 1 && words(paragraph) >= 15) repeatedWords += words(paragraph);
+  }
+  const uniqueShare = row.count ? 100 * (1 - repeatedWords / row.count) : 0;
+  console.log(`${row.count >= 600 && row.score >= 60 ? "PASS" : "FAIL"} ${row.slug}: ${row.count} words; Flesch ${row.score.toFixed(1)}; internal unique prose ${uniqueShare.toFixed(1)}%`);
+  if (uniqueShare < 80) failures.push(`${row.slug}: internal unique prose ${uniqueShare.toFixed(1)}% (minimum 80%).`);
 }
 if (failures.length) {
   failures.forEach((failure) => console.error("FAIL " + failure));
   process.exitCode = 1;
 } else {
-  console.log(`PASS ${articles.length} creator guides contain at least 600 words of paragraph and list content.`);
+  console.log(`PASS all ${articles.length} creator guides meet the 600-word, Flesch 60 and 80% internal-uniqueness checks.`);
 }
-console.log("NOTE Originality percentage cannot be verified by a word-count script; review sources and run a plagiarism check before making that claim.");
+console.log("NOTE Internal uniqueness is a site-wide duplicate-text check, not an external plagiarism score. Run a plagiarism checker to verify originality against other websites.");
