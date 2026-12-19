@@ -25,7 +25,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     const lastModified = article?.updated ?? tool?.added;
 
     return {
-      url: path === "" ? baseUrl : `${baseUrl}${path}`,
+      url: path === "" ? `${baseUrl}/` : `${baseUrl}${path}`,
       ...(lastModified ? { lastModified: new Date(lastModified) } : {}),
       changeFrequency: "weekly",
       priority: path === "" ? 1 : path === "/resources" ? 0.9 : 0.7,
