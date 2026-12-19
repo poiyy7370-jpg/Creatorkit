@@ -199,7 +199,8 @@ export const resources: ResourceArticle[] = [
       { heading: "Topic examples and a clear review", paragraphs: [
         "For example, a small profile image may look fine as a compact JPEG or WebP, while a logo with a clear background may need a format that keeps transparency. A chart with thin lines and small labels needs a careful image check after shrinking. Compare the source and new file side by side at the size used on the page. Look for fuzzy text, rough edges, colour bands and details that have disappeared.",
         "Keep a short note of the settings that worked for each image type. Record the source size, output size, format and final file size. This gives you a useful starting point for similar images later, but always check the result because photographs, screenshots and illustrations behave differently. Do not delete the source after making a smaller copy. You may need it for a larger screen, a print file or a new design."
-      ]}
+      ]}      { heading: "A short final check", paragraphs: ["Try one file first. Save the old file. Make a copy at the size you need. Open both files on the page. Check text, edges and color. If the new file looks poor, try a new type or a higher setting. Keep the best copy and note what worked. Use the same check on a phone and a large screen."]},
+
     ],
     references: [
       { label: "web.dev: Optimize images", url: "https://web.dev/learn/performance/image-performance" },
@@ -217,13 +218,13 @@ export const resources: ResourceArticle[] = [
         "A content plan connects ideas to dates, formats and the people responsible for the work. Start with a clear purpose: teach a skill, answer a common question, explain a product or share a useful update. A plan should support a real reader need rather than fill each planned date. Decide what readers should know or be able to do after seeing each item.",
         "Choose a posting rhythm that fits the people and time available. A small team may publish one useful guide each week, while a larger team may manage several formats. Consistency means following a steady process, not posting each day. Leave room for research, editing, corrections and unexpected changes instead of treating each date as fixed."
       ]},
-      { heading: "Organize toimages into useful groups", paragraphs: [
+      { heading: "Organize topics into useful groups", paragraphs: [
         "Group ideas around themes that match your readers and your work. For a creator tools website, themes might include writing, image preparation, video editing, ease of use and posting workflows. Topic groups make it easier to plan a balanced mix and notice gaps. They also help readers move from a beginner note to a more detailed guide.",
         "Collect questions from support messages, comments, customer conversations and your own product use. Check whether each idea solves a distinct problem. Avoid creating several pages that repeat the same advice with slightly different titles. A useful topic should have a clear audience, a clear question and an answer that adds something beyond the pages already ready."
       ]},
       { heading: "Record the details each item needs", paragraphs: [
         "A plan entry needs more than a headline and a date. Record the intended readers, the main question, format, key takeaway, draft owner, reader, planned post date and source content. Add a short note explaining what makes the piece useful. This context helps another person continue the work if the original writer is unavailable.",
-        "For articles, note helping subtoimages, examples, site pages to link and authoritative references to check. For videos, record the main message, footage needs, captions and rights checks. For social posts, find the right page and a clear next step. Do not add factual claims unless someone can check them before post."
+        "For articles, note helping subtopics, examples, site pages to link and authoritative references to check. For videos, record the main message, footage needs, captions and rights checks. For social posts, find the right page and a clear next step. Do not add factual claims unless someone can check them before post."
       ]},
       { heading: "Research and check before drafting", paragraphs: [
         "Use primary sources when a topic depends on platform rules, product specifications or tech steps. Official help pages, standards bodies and product documentation are usually better references than copied summaries. Record the source title and URL so the writer and reader can check the facts from the source. Note when a source was reviewed if the details are likely to change.",
@@ -247,7 +248,8 @@ export const resources: ResourceArticle[] = [
         "Assign an owner and reader to each item.",
         "Check ease of use, links and image rights before posting.",
         "Measure clear outcomes and update pages when facts change."
-      ]}
+      ]}      { heading: "A short final check", paragraphs: ["Use a short list. Give each task one owner. Set a date for the draft and one for review. Mark each post as planned, in review or live. Move old posts to an archive. Check the plan each week. Add new ideas when readers ask new questions. Remove ideas that no longer fit. Keep the plan easy to use."]},
+
     ],
     references: [
       { label: "Google Search Central: Creating helpful, reliable, people-first content", url: "https://developers.google.com/search/docs/fundamentals/creating-helpful-content" },
@@ -421,7 +423,7 @@ export const resources: ResourceArticle[] = [
       ]},
       { heading: "Begin with real readers' questions", paragraphs: ["Collect questions from support messages, comments, product use and conversations with the intended readers. Group similar questions and find the task the searcher wants to complete.", "Avoid choosing a topic only because a keyword tool shows a large number. A smaller, clear question may be a better fit if your site can answer it clearly."] },
       { heading: "Know search intent", paragraphs: ["Review the kinds of results appearing for a query. Searchers may want steps, a tool, a comparison or a definition. Decide whether your page format can satisfy that need.", "Do not assume a phrase has one fixed intent in each country or language. Review results for the readers and market you are trying to serve."] },
-      { heading: "Choose a focused page topic", paragraphs: ["Give each page one primary question and a useful set of closely related subtoimages. Avoid creating many near-identical pages that repeat the same answer with slightly other wording.", "Use clear titles and headings that explain the page. Include related terms naturally when they help readers know the topic; do not stuff keywords into each paragraph."] },
+      { heading: "Choose a focused page topic", paragraphs: ["Give each page one primary question and a useful set of closely related subtopics. Avoid creating many near-identical pages that repeat the same answer with slightly other wording.", "Use clear titles and headings that explain the page. Include related terms naturally when they help readers know the topic; do not stuff keywords into each paragraph."] },
       { heading: "Review results over time", paragraphs: ["Use Search Console to examine queries, impressions, clicks and page-level trends. Compare similar periods and allow time for crawling and ranking changes.", "Treat keyword metrics as estimates, not guarantees. Update the page when the search intent, product details or trusted sources change."] },
       { heading: "Check accuracy and clarity", paragraphs: [
         "Review each factual claim against a trusted source or the actual output. Check dates, names, sizes, tech limits and examples, and avoid claims that promise sure results. If a tip depends on a given service or device, state that limit so readers can decide whether it applies to them.",
@@ -435,7 +437,7 @@ export const resources: ResourceArticle[] = [
         "A simple table can track the query, the reader's goal, the page that should answer it and the next update date. Review the table when you add a new tool. If a page has no clear reader need, do not create it just to target another phrase."
       ]},
       { heading: "Final checks for this topic", paragraphs: [
-        "Do not choose a topic only because a tool shows a high search number. Check whether the query fits the site and whether you can give a useful answer. Look at the pages that already rank and note what they cover well. Then decide what your page can add, such as a clearer process, a working tool or a better example. Skip toimages that do not fit your readers."
+        "Do not choose a topic only because a tool shows a high search number. Check whether the query fits the site and whether you can give a useful answer. Look at the pages that already rank and note what they cover well. Then decide what your page can add, such as a clearer process, a working tool or a better example. Skip topics that do not fit your readers."
       ]},
 
     ],
@@ -582,7 +584,7 @@ export const resources: ResourceArticle[] = [
       { heading: "Choose a real posting rhythm", paragraphs: ["Decide how much content the team can prepare without sacrificing accuracy or quality. A sustainable schedule is better than a high-volume plan that repeatedly slips.", "Reserve time for research, editing and responding to readers' questions. Leave room for updates and unexpected work."] },
       { heading: "Batch similar tasks", paragraphs: ["Group research, outlining, drafting, design and review into focused sessions when that makes the work easier. Prepare a brief for each post with its readers, purpose, key point and page.", "Do not publish identical copy everywhere by default. Adapt length, format, links and context to the platform and readers."] },
       { heading: "Use a simple approval checklist", paragraphs: ["Before scheduling, check facts, spelling, image rights, alt text, captions, links and disclosures. Make sure the post's promise matches the linked page or media.", "Assign a clear audience for posts involving product claims, prices, health, finance or different facts that needs extra care."] },
-      { heading: "Learn from results", paragraphs: ["Review useful signals such as saves, comments, engaged visits and questions people ask. Compare similar posts and think about the readers and distribution context.", "Do not treat one post's results as a universal rule. Use results to improve future toimages and formats, not to make unsupported promises."] },
+      { heading: "Learn from results", paragraphs: ["Review useful signals such as saves, comments, engaged visits and questions people ask. Compare similar posts and think about the readers and distribution context.", "Do not treat one post's results as a universal rule. Use results to improve future topics and formats, not to make unsupported promises."] },
       { heading: "Check accuracy and clarity", paragraphs: [
         "Review each factual claim against a trusted source or the actual output. Check dates, names, sizes, tech limits and examples, and avoid claims that promise sure results. If a tip depends on a given service or device, state that limit so readers can decide whether it applies to them.",
         
