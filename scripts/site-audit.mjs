@@ -122,14 +122,12 @@ if (!layoutSource.includes("robots: { index: true, follow: true }")) {
 }
 for (const path of ["app/sitemap.ts", "app/robots.ts"]) read(path);
 
-const hasRootCanonical =
-  /canonical:\s*site\.url\.replace\(/.test(homepageSource) &&
-  /const canonicalHomeUrl = baseUrl;/.test(homepageSource);
+const hasRootCanonical = homepageSource.includes("canonical:") && homepageSource.includes("const canonicalHomeUrl = `${baseUrl}/`;");
 if (!hasRootCanonical) {
-  console.error("FAIL homepage must declare an explicit normalized root canonical");
+  console.error("FAIL homepage must declare an explicit slash-terminated root canonical");
   process.exitCode = 1;
 } else {
-  console.log("PASS homepage declares an explicit normalized root canonical");
+  console.log("PASS homepage declares an explicit slash-terminated root canonical");
 }
 
 if (resourcesSource.includes('heading: "Practical checks before you publish"')) {
@@ -139,11 +137,11 @@ if (resourcesSource.includes('heading: "Practical checks before you publish"')) 
   console.log("PASS creator guides use topic-specific closing sections");
 }
 
-if (!sitemapSource.includes('    "",') || sitemapSource.includes('    "/",') || !sitemapSource.includes('url: path === "" ? baseUrl :')) {
-  console.error("FAIL XML sitemap homepage URL must match the no-trailing-slash root canonical");
+if (!sitemapSource.includes('    "",') || sitemapSource.includes('    "/",') || !sitemapSource.includes('url: path === "" ? `${baseUrl}/` :')) {
+  console.error("FAIL XML sitemap homepage URL must match the slash-terminated root canonical");
   process.exitCode = 1;
 } else {
-  console.log("PASS XML sitemap homepage URL matches the no-trailing-slash root canonical");
+  console.log("PASS XML sitemap homepage URL matches the slash-terminated root canonical");
 }
 
 if (!sitemapSource.includes("tools.map")) {
