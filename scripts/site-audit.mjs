@@ -122,7 +122,11 @@ if (!layoutSource.includes("robots: { index: true, follow: true }")) {
 }
 for (const path of ["app/sitemap.ts", "app/robots.ts"]) read(path);
 
-if (!homepageSource.includes('canonical: "/"')) {
+const hasRootCanonical =
+  /canonical:\s*["\']\/["\']/.test(homepageSource) ||
+  (/canonical:\s*`\$\{site\.url\.replace\(/.test(homepageSource) &&
+    /\}\/$/.test(homepageSource.match(/canonical:\s*`([^`]+)`/)?.[1] ?? ""));
+if (!hasRootCanonical) {
   console.error("FAIL homepage must declare an explicit normalized root canonical");
   process.exitCode = 1;
 } else {
