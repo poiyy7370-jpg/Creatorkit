@@ -5,12 +5,12 @@ import { site } from "@/lib/tools";
 export const metadata: Metadata = {
   title: "About CreatorKit | MZ Digital Marketing",
   description: "Meet the CreatorKit Editorial Team, learn about our practical experience building creator tools, and review our publishing standards and sources.",
-  alternates: { canonical: `${site.url.replace(/\\/+$/, "")}/about` },
+  alternates: { canonical: `${site.url.replace(/\/+$/, "")}/about` },
   openGraph: {
     siteName: site.name,
     title: "About CreatorKit | MZ Digital Marketing",
     description: "Learn about CreatorKit, our team, practical tool-building experience and editorial approach.",
-    url: `${site.url.replace(/\\/+$/, "")}/about`,
+    url: `${site.url.replace(/\/+$/, "")}/about`,
     type: "website",
   },
 };
