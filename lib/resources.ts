@@ -23,7 +23,7 @@ export const resources: ResourceArticle[] = [
         "Think about the readers's existing knowledge. A beginner may need a short note of a term that an skilled readers already understands. Use the language your meant readers use, but avoid unexplained jargon and exaggerated promises."
       ]},
       { heading: "Use a simple caption structure", paragraphs: [
-        "A trusted starting structure is context, value and next step. The opening gives readers a reason to know the post. The middle supplies the good detail, case or instruction. The final line offers a good next step, such as trying a technique, reading a guide or asking a clear question.",
+        "A trusted starting structure is context, value and next step. The opening gives readers a reason to know the post. The middle supplies the good detail, case or instruction. The final line offers a clear next step, such as trying a technique, reading a guide or asking a clear question.",
         "This is a flexible framework, not a formula that each post must follow. A short announcement may need only a clear fact and a date. A guide may need numbered steps. A personal update may work better as a concise story with a genuine lesson."
       ], bullets: [
         "Opening: find the topic or problem without misleading clickbait.",
@@ -36,7 +36,7 @@ export const resources: ResourceArticle[] = [
       ]},
       { heading: "Review truth, ease of use and links", paragraphs: [
         "Check names, dates, prices, product details and claims against the source source before posting. If a post discusses a result, explain the conditions that produced it and avoid presenting one person's use as a universal outcome. Disclose sponsorships or affiliate relationships clearly when applicable.",
-        "Add good alternative text to informative pics when the platform provides that option. If the image contains key facts, include the key facts in the caption too. Use clear link text and send readers to the clear page that supports the caption."
+        "Add good alternative text to informative images when the platform provides that option. If the image contains key facts, include the key facts in the caption too. Use clear link text and send readers to the clear page that supports the caption."
       ]},
       { heading: "A final editing checklist", paragraphs: [
         "A good caption is not necessarily a long caption. It is one that gives the reader enough true context to know the post. Remove filler, check spelling, confirm that the call to action is good and make sure the caption matches the media it accompanies. Review the final post on a phone screen before posting."
@@ -48,11 +48,11 @@ export const resources: ResourceArticle[] = [
         "Have you checked the caption after adding the final media?"
       ]},
             { heading: "Adapt captions to the platform and readers", paragraphs: [
-        "The same message may need a other layout on each platform. A video text can provide context, credits and links, while a short social caption may need only the central point and a clear prompt. Check the current posting screen for link behaviour, formatting and display limits instead of guessing each platform works the same way.",
+        "The same message may need another layout on each platform. A video text can provide context, credits and links, while a short social caption may need only the central point and a clear prompt. Check the current posting screen for link behaviour, formatting and display limits instead of guessing each platform works the same way.",
         "Think about the way people encounter the post. A person who sees it in a tip feed may not know the background, while an existing follower may already know the topic. Include enough context for a new reader without repeating everything in the media. If the post is part of a series, find the episode or topic so people can know it when shared on its own."
       ]},
-      { heading: "Good examples and a easy to repeat review", paragraphs: [
-        "For case, a caption for a new editing feature can name the task, explain who may find it good and show where to try it. A caption for a lesson can share one tip and tell readers what they will learn next. These details help people decide whether the post is good. They also make the caption good when someone finds it without seeing the earlier posts in your series.",
+      { heading: "Good examples and an easy-to-repeat review", paragraphs: [
+        "For example, a caption for a new editing feature can name the task, explain who may find it good and show where to try it. A caption for a lesson can share one tip and tell readers what they will learn next. These details help people decide whether the post is good. They also make the caption good when someone finds it without seeing the earlier posts in your series.",
         "Keep a small record of captions that answer real questions from your readers. Note the topic, the format and the response you observed. Use those notes to plan future posts, but do not copy the same opening each time. Update examples when a product or platform changes. A caption should describe what is true today, not repeat an old claim because it once performed well."
       ]}
     ],
@@ -70,7 +70,7 @@ export const resources: ResourceArticle[] = [
     sections: [
       { heading: "Make the subject immediately clear", paragraphs: [
         "A preview is a small preview of a video, so its job is to share the subject quickly. Choose one central idea rather than trying to summarize each part of the video. A clear subject, a focused image and a short helping phrase are usually easier to know than a crowded layout.",
-        "Start by writing the video's actual takeaway in one sentence. Then choose a image that shows that takeaway. The preview should create interest without promising a result, event or demonstration that the video does not contain."
+        "Start by writing the video's actual takeaway in one sentence. Then choose an image that shows that takeaway. The preview should create interest without promising a result, event or demonstration that the video does not contain."
       ]},
       { heading: "Build a simple image hierarchy", paragraphs: [
         "Decide what viewers should notice first, second and third. The main subject should be visually distinct from the background. Helping text should be short enough to read at a glance. Avoid placing key words near the edges where platform overlays or cropping may interfere.",
@@ -81,16 +81,16 @@ export const resources: ResourceArticle[] = [
         "Clear separation between text, subject and background.",
         "Steady margins and alignment."
       ]},
-      { heading: "Use pics and text responsibly", paragraphs: [
+      { heading: "Use images and text responsibly", paragraphs: [
         "Use photographs, illustrations and logos that you own or have okay to use. Do not use another creator's image, a trademark or a recognizable person's likeness in a misleading way. If the preview has a quote, statistic or product claim, check it and make sure the video provides the promised context.",
         "Avoid excessive image effects that make the image difficult to interpret. Small for looks elements often disappear on phone screens. If you use an arrow, badge or highlight, it should point to something good rather than merely adding noise."
       ]},
       { heading: "Check the preview at real viewing sizes", paragraphs: [
-        "A design that looks polished on a large desktop canvas may become unreadable in a recommendations feed. Preview it at a small size and check whether the main subject and any text remain clear. Also inspect the image on a phone, where the ready display area is limited.",
-        "Export in the size and file format currently recommended by the platform. YouTube's published guidance is the best source for current preview specifications. Keep a high-look source so you can revise the design without repeatedly degrading the image."
+        "A design that looks polished on a large desktop canvas may become unreadable in a recommendations feed. Preview it at a small size and check whether the main subject and any text remain clear. Also inspect the image on a phone, where the screen area is limited.",
+        "Export in the size and file format currently recommended by the platform. YouTube's published guidance is the best source for current preview specifications. Keep a high-quality source so you can revise the design without repeatedly degrading the image."
       ]},
       { heading: "Before you publish", paragraphs: [
-        "Compare the preview with the video's title and opening. They should work together: the title adds context, while the image provides a image cue. Neither should misrepresent the content. After posting, use your own channel stats and controlled experiments where ready; do not assume that one design rule guarantees clicks or views."
+        "Compare the preview with the video's title and opening. They should work together: the title adds context, while the image provides an image cue. Neither should misrepresent the content. After posting, use your own channel stats and controlled experiments where ready; do not assume that one design rule guarantees clicks or views."
       ], bullets: [
         "The preview accurately shows the video.",
         "The main idea is clear at a small size.",
@@ -98,12 +98,12 @@ export const resources: ResourceArticle[] = [
         "Pics and brand assets are authorized for use.",
         "The exported file follows current platform needs."
       ]},
-            { heading: "Create a easy to repeat preview review", paragraphs: [
+            { heading: "Create an easy-to-repeat preview review", paragraphs: [
         "Before exporting, make a small preview and ask someone new with the video what they think it is about. If their interpretation does not match the actual subject, simplify the image or change the helping words. This is a clarity check, not a prediction of click-through rate. Keep a note of the design choices so you can know what changed between versions.",
         "Prepare a source folder containing the source photograph, licensed graphic assets, font facts and editable project file. This makes corrections easier and helps the team confirm that each element can be used. When a video topic changes after the preview is made, review the image again rather than guessing the old design still shows the final edit."
       ]},
-      { heading: "Good examples and a easy to repeat review", paragraphs: [
-        "For case, a cooking video about a quick pasta meal might use a clear image of the finished dish and a short phrase about the recipe. It does not need several arrows, tiny labels and unrelated pictures. A software guide might show the screen area that viewers will learn to use. In both cases, the image should match the lesson and remain clear when reduced to a small preview.",
+      { heading: "Good examples and an easy-to-repeat review", paragraphs: [
+        "For example, a cooking video about a quick pasta meal might use a clear image of the finished dish and a short phrase about the recipe. It does not need several arrows, tiny labels and unrelated pictures. A software guide might show the screen area that viewers will learn to use. In both cases, the image should match the lesson and remain clear when reduced to a small preview.",
         "Keep a simple review note for each design. Record the video topic, the main image, the words used and the date of the review. If you later test another version, change one clear element at a time where the platform supports testing. Compare results over a good period and think about the number of impressions. A small sample can change quickly, so avoid treating one result as a rule for each future video."
       ]}
     ],
@@ -149,8 +149,8 @@ export const resources: ResourceArticle[] = [
         "Confirm that you have okay to edit and publish the source footage, including any music, stock clips, logos or appearances that require approval. Okay to use a recording in one place does not automatically cover each platform or commercial use. Keep the good licence or consent notes with the project so that the posting team can check them later.",
         "Preserve the source recording and save the edit as a separate project. Record the source time range, any changes to captions and the export settings. If a short clip is taken from a longer discussion, include enough context to avoid changing the speaker's meaning. A clear title or caption can explain where the excerpt came from and point viewers to the full version when it is ready."
       ]},
-      { heading: "Good examples and a easy to repeat review", paragraphs: [
-        "For case, a long guide may contain a short note of one setting. Start the clip with the problem the setting solves, show the steps and end with the result. Do not remove a warning that changes how the advice should be used. If the full guide contains extra detail, add a clear note that points viewers to it. This gives the short clip a complete message without pretending it covers the whole subject.",
+      { heading: "Good examples and an easy-to-repeat review", paragraphs: [
+        "For example, a long guide may contain a short note of one setting. Start the clip with the problem the setting solves, show the steps and end with the result. Do not remove a warning that changes how the advice should be used. If the full guide contains extra detail, add a clear note that points viewers to it. This gives the short clip a complete message without pretending it covers the whole subject.",
         "Create a review copy before you publish. Ask a person who did not edit the clip to watch it once without the full video. Ask what they think the speaker meant and whether any step was unclear. If they misunderstand the point, add context or choose a better section. Keep the source file, project file and final export in separate folders. A clear file name with the topic and version date can save time when you need to make a correction."
       ]}
     ],
@@ -167,38 +167,38 @@ export const resources: ResourceArticle[] = [
     updated: "2026-12-16",
     sections: [
       { heading: "Why image file size matters", paragraphs: [
-        "Large image files take longer to transfer and can make pages feel slower, especially on phone connections. Shrinking reduces the amount of data an image needs. The goal is not always to create the smallest possible file; it is to find a good balance between file size, image look and the purpose of the image.",
-        "Start by deciding where the image will be used. A small preview, a product image and a full-width photograph have other needs. Uploading a very large image and displaying it at a tiny size often wastes bandwidth."
+        "Large image files take longer to transfer and can make pages feel slower, especially on phone connections. Shrinking reduces the amount of data an image needs. The goal is not always to create the smallest possible file; it is to find a good balance between file size, image quality and the purpose of the image.",
+        "Start by deciding where the image will be used. A small preview, a product image and a full-width photograph have different needs. Uploading a very large image and displaying it at a tiny size often wastes bandwidth."
       ]},
       { heading: "Choose an right format", paragraphs: [
         "JPEG is commonly used for photographs and can achieve small file sizes with lossy shrinking. PNG is good when sharp edges, transparency or lossless storage are key, although photographic PNG files can be large. WebP and AVIF can offer efficient shrinking in supported environments, but check compatibility with the tools and platforms that will receive the file.",
-        "No single format is best for each image. Compare the output in the actual context where it will appear. A logo with transparent areas has other needs from a detailed photograph."
+        "No single format is best for each image. Compare the output in the actual context where it will appear. A logo with transparent areas has different needs from a detailed photograph."
       ]},
       { heading: "Resize before compressing", paragraphs: [
         "If an image is much larger than its display area, resize it to size right for that use. Keep the source file so you can produce another version later. Avoid enlarging a small source image unnecessarily because upscaling cannot restore detail that was never present.",
-        "When preparing pics for responsive pages, think about the largest expected display size and whether the site can serve other image sizes to other devices. Include width and height facts in page markup so browsers can reserve space and reduce layout movement."
+        "When preparing images for responsive pages, think about the largest expected display size and whether the site can serve other image sizes to other devices. Include width and height facts in page markup so browsers can reserve space and reduce layout movement."
       ]},
       { heading: "Compare look at normal viewing size", paragraphs: [
         "Shrinking artifacts may be hard to notice when an image is zoomed out or viewed at a preview size. Compare the source and compressed versions at the size people will actually see. Pay given attention to faces, text, gradients, fine lines and areas with subtle detail.",
-        "If the image becomes visibly damaged, increase the look setting or choose a other format. For pics containing text or diagrams, focus on legibility over a small reduction in file size."
+        "If the image becomes visibly damaged, increase the quality setting or choose ananother format. For images containing text or diagrams, focus on legibility over a small reduction in file size."
       ]},
       { heading: "A safe image workflow", paragraphs: [
-        "Keep an untouched source, create a resized working copy, then test one or more shrinking settings. Check the size, file type and final size before uploading. Use clear filenames and good alternative text when the image conveys facts. For looks pics can use empty alternative text when right.",
-        "After posting, check the page on both desktop and phone. Efficient pics are only one part of page results: fonts, scripts, layout, hosting and caching also matter. Use a real results test to find the largest opportunities rather than guessing shrinking alone will solve each speed issue."
+        "Keep an untouched source, create a resized working copy, then test one or more shrinking settings. Check the size, file type and final size before uploading. Use clear filenames and good alternative text when the image conveys facts. For looks images can use empty alternative text when right.",
+        "After posting, check the page on both desktop and phone. Efficient images are only one part of page results: fonts, scripts, layout, hosting and caching also matter. Use a real results test to find the largest opportunities rather than guessing shrinking alone will solve each speed issue."
       ], bullets: [
-        "Keep an source copy before editing.",
+        "Keep a source copy before editing.",
         "Resize to the actual display need.",
         "Choose a format that suits the image content.",
-        "Compare image look at normal viewing size.",
+        "Compare image quality at normal viewing size.",
         "Check the final file and page on phone."
       ]},
             { heading: "Deliver the right image to each screen", paragraphs: [
-        "A compressed file is only good when the page serves an right size. Avoid sending a very large image to a small card or preview. Where the website supports responsive pics, provide multiple widths so the browser can select a suitable source for the ready screen and layout. Keep intrinsic width and height facts so the page can reserve space while the image loads.",
-        "Use clear filenames and write alternative text for pics that share facts. If an image is purely for looks, an empty alternative text value may be more right than repeating nearby text. After posting, inspect the page on a phone and a desktop connection. Check both image look and loading behaviour, because the best shrinking setting depends on the image and its actual use."
+        "A compressed file is only good when the page serves an right size. Avoid sending a very large image to a small card or preview. Where the website supports responsive images, provide multiple widths so the browser can select a suitable source for the ready screen and layout. Keep intrinsic width and height facts so the page can reserve space while the image loads.",
+        "Use clear filenames and write alternative text for images that share facts. If an image is purely for looks, an empty alternative text value may be more right than repeating nearby text. After posting, inspect the page on a phone and a desktop connection. Check both image quality and loading behaviour, because the best shrinking setting depends on the image and its actual use."
       ]},
-      { heading: "Good examples and a easy to repeat review", paragraphs: [
-        "For case, a small profile image may look fine as a compact JPEG or WebP, while a logo with a clear background may need a format that keeps transparency. A chart with thin lines and small labels needs a careful image check after shrinking. Compare the source and new file side by side at the size used on the page. Look for fuzzy text, rough edges, colour bands and details that have disappeared.",
-        "Keep a short note of the settings that worked for each image type. Record the source size, output size, format and final file size. This gives you a good starting point for similar pics later, but always check the result because photographs, screenshots and illustrations behave differently. Do not delete the source after making a smaller copy. You may need it for a larger screen, a print file or a new design."
+      { heading: "Good examples and an easy-to-repeat review", paragraphs: [
+        "For example, a small profile image may look fine as a compact JPEG or WebP, while a logo with a clear background may need a format that keeps transparency. A chart with thin lines and small labels needs a careful image check after shrinking. Compare the source and new file side by side at the size used on the page. Look for fuzzy text, rough edges, colour bands and details that have disappeared.",
+        "Keep a short note of the settings that worked for each image type. Record the source size, output size, format and final file size. This gives you a useful starting point for similar images later, but always check the result because photographs, screenshots and illustrations behave differently. Do not delete the source after making a smaller copy. You may need it for a larger screen, a print file or a new design."
       ]}
     ],
     references: [
@@ -214,32 +214,32 @@ export const resources: ResourceArticle[] = [
     updated: "2026-12-16",
     sections: [
       { heading: "Start with a clear purpose", paragraphs: [
-        "A content plan connects ideas to dates, formats and the people responsible for the work. Start with a clear purpose: teach a skill, answer a common question, explain a product or share a good update. A plan should support a real readers need rather than fill each ready date. Decide what readers should know or be able to do after seeing each item.",
+        "A content plan connects ideas to dates, formats and the people responsible for the work. Start with a clear purpose: teach a skill, answer a common question, explain a product or share a good update. A plan should support a real readers need rather than fill each planned date. Decide what readers should know or be able to do after seeing each item.",
         "Choose a posting rhythm that fits the people and time ready. A small team may publish one good guide each week, while a larger team may manage several formats. Consistency means following a sustainable process, not posting each day. Leave room for research, editing, corrections and unexpected changes instead of treating each date as fixed."
       ]},
-      { heading: "Organize topics into good groups", paragraphs: [
+      { heading: "Organize toimages into good groups", paragraphs: [
         "Group ideas around themes that match your readers and your work. For a creator tools website, themes might include writing, image preparation, video editing, ease of use and posting workflows. Topic groups make it easier to plan a balanced mix and notice gaps. They also help readers move from a beginner note to a more detailed guide.",
         "Collect questions from support messages, comments, customer conversations and your own product use. Check whether each idea solves a distinct problem. Avoid creating several pages that repeat the same advice with slightly other titles. A good topic should have a clear reader, a clear question and an answer that adds something beyond the pages already ready."
       ]},
       { heading: "Record the details each item needs", paragraphs: [
         "A plan entry needs more than a headline and a date. Record the meant readers, the main question, format, key takeaway, draft owner, reader, planned post date and source content. Add a short note explaining what makes the piece good. This context helps another person continue the work if the source planner is unavailable.",
-        "For articles, note helping subtopics, examples, site pages to link and authoritative references to check. For videos, record the main message, footage needs, captions and rights checks. For social posts, find the page page and a good next step. Do not add factual claims unless someone can check them before post."
+        "For articles, note helping subtoimages, examples, site pages to link and authoritative references to check. For videos, record the main message, footage needs, captions and rights checks. For social posts, find the right page and a clear next step. Do not add factual claims unless someone can check them before post."
       ]},
       { heading: "Research and check before drafting", paragraphs: [
         "Use primary sources when a topic depends on platform rules, product specifications or tech steps. Official help pages, standards bodies and product documentation are usually better references than copied summaries. Record the source title and URL so the writer and reader can check the source facts. Note when a source was reviewed if the details are likely to change.",
         "Separate facts from opinions and recommendations. If you describe a test, explain what was tested and what the result does and does not show. Do not invent statistics, customer stories, credentials or results guarantees to make an article sound convincing. If trusted evidence is unavailable, narrow the claim or explain the uncertainty in plain language."
       ]},
       { heading: "Set a simple review and posting workflow", paragraphs: [
-        "Give each item clear stages, such as idea, research, draft, review, approved, scheduled and published. Assign a reader to make the final truth and clarity check. Review links, spelling, dates, image rights, ease of use text and calls to action before post. Make sure the final page answers the question promised by its title.",
+        "Give each item clear stages, such as idea, research, draft, review, approved, scheduled and published. Assign a reader to make the final truth and clarity check. Review links, spelling, dates, image rights, alt text and calls to action before post. Make sure the final page answers the question promised by its title.",
         "After posting, check that the page loads, its canonical URL is correct, site links work and it appears in the XML sitemap. Add links from older pages where they genuinely help readers. A sitemap helps search engines discover URLs, but it does not guarantee crawling, indexing or ranking. Monitor search results using verified stats and search tools."
       ]},
       { heading: "Measure results and keep the plan", paragraphs: [
         "Use sizes that connect to the purpose of the content. Good signals may include good search impressions, engaged visits, helpful feedback, completed actions or fewer same support questions. A high page-view count alone does not prove that a page helped its readers. Compare similar content over a sensible period and account for seasonality or changes in distribution.",
-        "Update a page when its steps become outdated, a reference breaks or reader feedback reveals a real gap. Keep a note of good changes and update the displayed revision date only when the content has materially changed. If a page no longer serves a distinct purpose, improve it, combine it with a stronger page or remove it with an right redirect."
+        "Update a page when its steps become outdated, a reference breaks or reader feedback reveals a real gap. Keep a note of useful changes and update the displayed revision date only when the content has materially changed. If a page no longer serves a distinct purpose, improve it, combine it with a stronger page or remove it with an right redirect."
       ]},
       { heading: "A good plan checklist", paragraphs: [
         "Before approving a plan item, check that it has a clear readers, a clear purpose and a good answer. Confirm that the proposed format suits the topic and that the team has time to produce it well. Find the sources and rights needed, then assign a reader who can check the key details. A real plan is easier to keep than an ambitious schedule that repeatedly slips.",
-        "A content plan should guide decisions, not replace editorial judgment. Leave space to respond to genuine reader needs, correct mistakes and improve existing pages. Review the plan regularly and remove ideas that no longer fit. The strongest plan is not the fullest one; it is the one that helps a team publish true, source and good content consistently."
+        "A content plan should guide decisions, not replace editorial judgment. Leave space to respond to genuine reader's needs, correct mistakes and improve existing pages. Review the plan regularly and remove ideas that no longer fit. The strongest plan is not the fullest one; it is the one that helps a team publish true, source and good content consistently."
       ], bullets: [
         "Plan around readers questions and clear goals.",
         "Choose a sustainable posting rhythm.",
@@ -262,38 +262,23 @@ export const resources: ResourceArticle[] = [
     published: "2026-12-16",
     updated: "2026-12-16",
     sections: [
-      { heading: "A topic-clear case", paragraphs: [
+      { heading: "A topic example", paragraphs: [
         "When writing a video text, put the topic and the viewer's main question near the top. Add chapter times only when they match the final edit. List guest names, music credits and good links in clear groups. Before posting, open each link and check that it leads to the page you meant. If the video has a sponsor, state that in plain words. Save a copy of the final text so you can update links later."
       ]},
       { heading: "Explain what viewers will find", paragraphs: ["Start with a short, true summary of the video. Name the subject, explain the good outcome and include key context a viewer needs before watching. Avoid repeating a title without adding facts or promising results that the video does not deliver.", "Put the most key details near the beginning because viewers may see only a shortened preview. Write naturally for people first; do not fill the text with same keywords or unrelated phrases."] },
       { heading: "Organize links and resources", paragraphs: ["Add only links that help viewers follow up, such as sources discussed in the video, a related guide or the official website for a product mentioned. Use clear labels so people know where each link leads.", "Check each page before posting. Disclose affiliate links, sponsorships or other content relationships clearly and follow the platform's current policies. Never use misleading link text or hide the page's purpose."] },
       { heading: "Use chapters when they help", paragraphs: ["For longer videos, chapters can help viewers navigate to good sections. Use true timestamps and concise labels that describe the section. Confirm the current YouTube chapter needs in its Help Center because platform rules can change.", "Do not add chapters that misrepresent the content or split a short video into unnecessary fragments. Review timestamps after the final edit, especially if the video changes."] },
       { heading: "Review before posting", paragraphs: ["Check spelling, names, dates, product details and claims against the finished video. Make sure the text matches the actual content and has any needed credits or disclosures.", "Preview the text on phone and desktop. Remove outdated links and update it if the video, resources or good facts change."] },
-      { heading: "Define the reader's task", paragraphs: [
-        "Start by finding the exact task a reader is trying to complete with how to write a clear youtube video text. Separate key facts from extra detail, then arrange the note in the order a person will need it. The text should set a real goal and the main guidance should deliver on that promise.",
-        
-      ]},
-      { heading: "Create a easy to repeat workflow", paragraphs: [
-        "Turn the advice into a sequence that can be followed more than once. A good workflow names the input, the decision to make, the action to take and the result to review. For how to write a clear youtube video text, record key choices so future updates remain steady rather than relying on memory.",
-        
-      ]},
       { heading: "Check look and truth", paragraphs: [
         "Review each factual claim against a trusted source or the actual output. Check dates, names, sizes, tech limits and examples, and avoid claims that promise sure results. If a tip depends on a given service or device, state that limit so readers can decide whether it applies to them.",
         
       ]},
-      { heading: "Make the guidance easy to use", paragraphs: [
-        ,
-        
-      ]},
-      { heading: "Test the result before sharing", paragraphs: [
-        ,
-        
-      ]},
       { heading: "Measure and improve over time", paragraphs: [
-        "Choose a small number of good signals that relate to the reader's main goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that each reader has the same experience.",
+        "Choose a small number of useful signals that relate to the reader's main goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that each reader has the same experience.",
         
       ]},      { heading: "Apply the advice to a real task", paragraphs: [
-        "Give each link a clear reason to be in the description. A link to a worksheet should say what the viewer will get. A link to a product should lead to the item shown in the video, not a broad home page. Put the most useful link near the top. Group the rest under short labels, such as tools, sources or more lessons. Open every link on a phone before you post. Check that it loads and that the page still matches the words beside it. Add time marks only after the final edit. Play the video and check each time mark against the scene. If a guest, song or outside source appears, check the name and credit. If the video is paid or sponsored, add a clear notice. Keep a copy of the final text. It will help when a link changes or a viewer reports a problem."
+        "Give each link a clear reason to be in the description. A link to a worksheet should say what the viewer will get. A link to a product should lead to the item shown in the video, not a broad home page. Put the most useful link near the top. Group the rest under short labels, such as tools, sources or more lessons. Open every link on a phone before you post. Check that it loads and that the page still matches the words beside it. Add time marks only after the final edit. Play the video and check each time mark against the scene. If a guest, song or outside source appears, check the name and credit. If the video is paid or sponsored, add a clear notice. Keep a copy of the final text. It will help when a link changes or a viewer reports a problem.",
+        "For a tutorial, the first lines can state the result and list any files used in the lesson. For a review, they can name the item and note who may find it useful. Keep the wording tied to the video that viewers can see. If a link or product changes, update the description and check it again."
       ]},
 
     ],
@@ -306,38 +291,23 @@ export const resources: ResourceArticle[] = [
     published: "2026-12-16",
     updated: "2026-12-16",
     sections: [
-      { heading: "A topic-clear case", paragraphs: [
+      { heading: "A topic example", paragraphs: [
         "For a preview, start with one clear subject. Use a close crop and leave enough space around any words. Check the image at the small size people see in a feed. If the words blend into the background, add contrast or remove extra detail. A person should be able to tell what the video covers without having to read a long line of text."
       ]},
       { heading: "Choose one image message", paragraphs: ["Decide what the video is actually about and choose one image idea that shows it. A preview should help viewers know the subject, not introduce a promise or scene that does not appear in the video.", "Use a clear focal point and remove for looks elements that compete with it. If text is needed, keep it brief and make sure it adds context rather than repeating the entire video title."] },
       { heading: "Check contrast and type size", paragraphs: ["Use enough contrast between text and its background. Avoid thin lettering, crowded edges and small details that disappear when the image is reduced to a phone-sized preview.", "Preview the design at the approximate size viewers will encounter. If the message is hard to read at that scale, simplify the composition or adjust the contrast and type."] },
-      { heading: "Represent people and subjects accurately", paragraphs: ["Choose pics that genuinely relate to the video. Avoid misleading expressions, edited scenes or image claims that the content cannot support. Get okay for pics you do not own and respect privacy and publicity rights.", "Keep key faces, objects and words away from areas that may be covered by screen elements or cropped in other placements. Check the final image in the actual upload workflow."] },
+      { heading: "Represent people and subjects accurately", paragraphs: ["Choose images that genuinely relate to the video. Avoid misleading expressions, edited scenes or image claims that the content cannot support. Get okay for images you do not own and respect privacy and publicity rights.", "Keep key faces, objects and words away from areas that may be covered by screen elements or cropped in other placements. Check the final image in the actual upload workflow."] },
       { heading: "Export and review the final file", paragraphs: ["Use the platform's current recommended size, aspect ratio, file type and size limits. These specifications can change, so confirm them in YouTube Help before exporting.", "Open the exported file, not just the design canvas. Check sharpness, spelling, color, crop and file size, then compare it with the video title to make sure both share the same subject."] },
-      { heading: "Define the reader's task", paragraphs: [
-        "Start by finding the exact task a reader is trying to complete with make youtube thumbnails easy to read and easy to use. Separate key facts from extra detail, then arrange the note in the order a person will need it. The text should set a real goal and the main guidance should deliver on that promise.",
-        
-      ]},
-      { heading: "Create a easy to repeat workflow", paragraphs: [
-        "Turn the advice into a sequence that can be followed more than once. A good workflow names the input, the decision to make, the action to take and the result to review. For make youtube thumbnails easy to read and easy to use, record key choices so future updates remain steady rather than relying on memory.",
-        
-      ]},
       { heading: "Check look and truth", paragraphs: [
         "Review each factual claim against a trusted source or the actual output. Check dates, names, sizes, tech limits and examples, and avoid claims that promise sure results. If a tip depends on a given service or device, state that limit so readers can decide whether it applies to them.",
         
       ]},
-      { heading: "Make the guidance easy to use", paragraphs: [
-        ,
-        
-      ]},
-      { heading: "Test the result before sharing", paragraphs: [
-        ,
-        
-      ]},
       { heading: "Measure and improve over time", paragraphs: [
-        "Choose a small number of good signals that relate to the reader's main goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that each reader has the same experience.",
+        "Choose a small number of useful signals that relate to the reader's main goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that each reader has the same experience.",
         
       ]},      { heading: "Apply the advice to a real task", paragraphs: [
-        "A preview has only a moment to show what a video is about. Pick one main subject and make it large. Use a short phrase only when it adds a fact the image cannot show. Keep the words away from the edges. Some apps crop the image in small views. Use clear contrast between the text and the background. Check the design on a phone at the size people will see in a feed. If the words are hard to read, remove some of them. Do not add arrows, badges or extra faces unless they help explain the topic. The title and preview should make one clear promise. Save the source file so you can fix a typo or update the design later. Ask someone who has not seen the video what they think it covers. If their guess is wrong, make the main subject clearer."
+        "A preview has only a moment to show what a video is about. Pick one main subject and make it large. Use a short phrase only when it adds a fact the image cannot show. Keep the words away from the edges. Some apps crop the image in small views. Use clear contrast between the text and the background. Check the design on a phone at the size people will see in a feed. If the words are hard to read, remove some of them. Do not add arrows, badges or extra faces unless they help explain the topic. The title and preview should make one clear promise. Save the source file so you can fix a typo or update the design later. Ask someone who has not seen the video what they think it covers. If their guess is wrong, make the main subject clearer.",
+        "Try the preview in a small feed view and ask someone to name the subject in a few seconds. If they cannot, make the main item larger or remove extra words. Keep a clean source file with the fonts and image rights noted. This makes future edits faster and safer."
       ]},
 
     ],
@@ -350,38 +320,23 @@ export const resources: ResourceArticle[] = [
     published: "2026-12-16",
     updated: "2026-12-16",
     sections: [
-      { heading: "A topic-clear case", paragraphs: [
+      { heading: "A topic example", paragraphs: [
         "Treat the bio as a quick answer to three questions: who is this account for, what does it share and what should a visitor do next? Use a name people can search for. Add one clear call to action and make sure the linked page matches it. Read the bio on a phone. If the key point is hidden behind a cut-off line, shorten it."
       ]},
       { heading: "Describe the account clearly", paragraphs: ["Start by finding the person, organization or topic behind the account. A visitor should quickly know what the profile is about and whether its content is good to them.", "Use clear language instead of broad claims such as best or number one. If the account serves a given readers, say so in plain words."] },
       { heading: "Choose good profile details", paragraphs: ["Include a concise text of the content, service or subject people can expect. Use line breaks only when they improve scanning, and avoid for looks symbols that make the text harder to read.", "If credentials or skilled claims matter, state only qualifications that can be verified. Do not imply an official relationship with a brand or organization unless it exists."] },
-      { heading: "Add one good next step", paragraphs: ["A call to action should tell visitors what good action is ready, such as viewing a resource, contacting the business or exploring a product. Make sure the linked page matches the invitation.", "Check the link on a phone and make sure it opens the meant page. Avoid urgency or promises that are not supported by the offer."] },
+      { heading: "Add one clear next step", paragraphs: ["A call to action should tell visitors what good action is ready, such as viewing a resource, contacting the business or exploring a product. Make sure the linked page matches the invitation.", "Check the link on a phone and make sure it opens the meant page. Avoid urgency or promises that are not supported by the offer."] },
       { heading: "Review the profile regularly", paragraphs: ["Check spelling, contact details, link destinations and the account category. Update the bio when the account focus or ready services change.", "Preview the profile as a new visitor would see it. Remove outdated promotions and make sure the bio and recent posts describe the same account."] },
-      { heading: "Define the reader's task", paragraphs: [
-        "Start by finding the exact task a reader is trying to complete with write a clear instagram bio for your profile. Separate key facts from extra detail, then arrange the note in the order a person will need it. The text should set a real goal and the main guidance should deliver on that promise.",
-        
-      ]},
-      { heading: "Create a easy to repeat workflow", paragraphs: [
-        "Turn the advice into a sequence that can be followed more than once. A good workflow names the input, the decision to make, the action to take and the result to review. For write a clear instagram bio for your profile, record key choices so future updates remain steady rather than relying on memory.",
-        
-      ]},
       { heading: "Check look and truth", paragraphs: [
         "Review each factual claim against a trusted source or the actual output. Check dates, names, sizes, tech limits and examples, and avoid claims that promise sure results. If a tip depends on a given service or device, state that limit so readers can decide whether it applies to them.",
         
       ]},
-      { heading: "Make the guidance easy to use", paragraphs: [
-        ,
-        
-      ]},
-      { heading: "Test the result before sharing", paragraphs: [
-        ,
-        
-      ]},
       { heading: "Measure and improve over time", paragraphs: [
-        "Choose a small number of good signals that relate to the reader's main goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that each reader has the same experience.",
+        "Choose a small number of useful signals that relate to the reader's main goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that each reader has the same experience.",
         
       ]},      { heading: "Apply the advice to a real task", paragraphs: [
-        "A new visitor should learn the main point of the account in a few seconds. Start with the topic or service in plain words. Add one detail that makes the account stand out, such as the kind of tips, lessons or work it shares. Then give one next step. You might ask people to view a guide, send a question or visit a shop. Do not add several calls to action. They compete for space. Check the profile name and bio as one unit. The name can help people find the account. The bio tells them what they will get by following it. Open the profile on a phone and check where the lines break. Make sure the key point is not hidden. Tap the profile link while signed out if you can. It should open the right page and match the promise in the bio. Update the bio when the offer, topic or link changes."
+        "A new visitor should learn the main point of the account in a few seconds. Start with the topic or service in plain words. Add one detail that makes the account stand out, such as the kind of tips, lessons or work it shares. Then give one next step. You might ask people to view a guide, send a question or visit a shop. Do not add several calls to action. They compete for space. Check the profile name and bio as one unit. The name can help people find the account. The bio tells them what they will get by following it. Open the profile on a phone and check where the lines break. Make sure the key point is not hidden. Tap the profile link while signed out if you can. It should open the right page and match the promise in the bio. Update the bio when the offer, topic or link changes.",
+        "For a service account, name the service and the people it helps. For a creator account, name the topic and the kind of posts people can expect. Keep the promise honest. If the account changes focus, update the bio and link at the same time so visitors do not land on an old offer."
       ]},
 
     ],
@@ -394,38 +349,23 @@ export const resources: ResourceArticle[] = [
     published: "2026-12-16",
     updated: "2026-12-16",
     sections: [
-      { heading: "A topic-clear case", paragraphs: [
+      { heading: "A topic example", paragraphs: [
         "Write the caption so the main point makes sense even when a person cannot see the photo. Name the subject, explain why it matters and include any key detail shown only in the image. Add alt text for the image itself when the app offers that field. Keep alt text factual. It should describe the image, not repeat a full caption or add a string of keywords."
       ]},
       { heading: "Do not put each message inside an image", paragraphs: ["If an image contains key facts, repeat the key details in the post caption or accompanying text. This helps people who cannot see the image and makes the message ready in more contexts.", "Keep text in graphics concise and easy to read. Avoid relying on color alone to share status or meaning, and use enough contrast."] },
-      { heading: "Write good alternative text", paragraphs: ["When a platform offers alt text, describe the informative content of the image in context. Focus on what matters to the post rather than beginning with phrases such as image of unless that distinction is good.", "For looks pics may not need detailed descriptions. Avoid guessing a person's identity, feelings or other characteristics from appearance."] },
+      { heading: "Write good alternative text", paragraphs: ["When a platform offers alt text, describe the informative content of the image in context. Focus on what matters to the post rather than beginning with phrases such as image of unless that distinction is good.", "For looks images may not need detailed descriptions. Avoid guessing a person's identity, feelings or other characteristics from appearance."] },
       { heading: "Caption video and audio", paragraphs: ["Add true captions to spoken content where the platform supports them. Review automatic captions for names, specialist terms, punctuation and timing rather than guessing the generated text is correct.", "Include good non-speech audio facts when it affects understanding. Make sure captions do not cover key image details."] },
       { heading: "Check the complete post", paragraphs: ["Review the image, caption, alt text, video captions and link together. The post should make sense without depending on one inaccessible element.", "Test on a small screen and correct errors before posting. Ease of use is an ongoing review process, not a one-time formatting step."] },
-      { heading: "Define the reader's task", paragraphs: [
-        "Start by finding the exact task a reader is trying to complete with improve social posts with easy to use captions and pics. Separate key facts from extra detail, then arrange the note in the order a person will need it. The text should set a real goal and the main guidance should deliver on that promise.",
-        
-      ]},
-      { heading: "Create a easy to repeat workflow", paragraphs: [
-        "Turn the advice into a sequence that can be followed more than once. A good workflow names the input, the decision to make, the action to take and the result to review. For improve social posts with easy to use captions and pics, record key choices so future updates remain steady rather than relying on memory.",
-        
-      ]},
       { heading: "Check look and truth", paragraphs: [
         "Review each factual claim against a trusted source or the actual output. Check dates, names, sizes, tech limits and examples, and avoid claims that promise sure results. If a tip depends on a given service or device, state that limit so readers can decide whether it applies to them.",
         
       ]},
-      { heading: "Make the guidance easy to use", paragraphs: [
-        ,
-        
-      ]},
-      { heading: "Test the result before sharing", paragraphs: [
-        ,
-        
-      ]},
       { heading: "Measure and improve over time", paragraphs: [
-        "Choose a small number of good signals that relate to the reader's main goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that each reader has the same experience.",
+        "Choose a small number of useful signals that relate to the reader's main goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that each reader has the same experience.",
         
       ]},      { heading: "Apply the advice to a real task", paragraphs: [
-        "A caption and alt text do two jobs. The caption can tell a story, share a tip or ask a question. Alt text tells a person who cannot see the image what matters in it. For a product photo, name the item and the feature being shown. For a chart, state the main result in nearby text too. A short alt line cannot carry every value in a chart. Do not add a long list of tags to alt text. Do not guess a person's name or role if the image does not show it. If an image is only for looks, an empty alt value may be right when the app supports it. Read the caption without looking at the image. If a key fact is missing, add it to the caption. Then check that the alt text adds a useful visual detail. It should not repeat the whole caption."
+        "A caption and alt text do two jobs. The caption can tell a story, share a tip or ask a question. Alt text tells a person who cannot see the image what matters in it. For a product photo, name the item and the feature being shown. For a chart, state the main result in nearby text too. A short alt line cannot carry every value in a chart. Do not add a long list of tags to alt text. Do not guess a person's name or role if the image does not show it. If an image is only for looks, an empty alt value may be right when the app supports it. Read the caption without looking at the image. If a key fact is missing, add it to the caption. Then check that the alt text adds a useful visual detail. It should not repeat the whole caption.",
+        "For a travel photo, name the place only when you know it. For a product photo, describe the feature that matters to the post. For a chart, add the key figures in text nearby. These small choices help a reader get the same key facts without seeing the image."
       ]},
 
     ],
@@ -438,38 +378,23 @@ export const resources: ResourceArticle[] = [
     published: "2026-12-16",
     updated: "2026-12-16",
     sections: [
-      { heading: "A topic-clear case", paragraphs: [
+      { heading: "A topic example", paragraphs: [
         "Start with the source idea, not the old post format. A webinar can become a short tip, a step-by-step post and a written FAQ, but each version needs its own opening and context. Check that the shorter version keeps the speaker's meaning. Link back to the full source when more detail is needed. Do not reuse a quote or image outside the okay you have."
       ]},
       { heading: "Start with the source content", paragraphs: ["Choose a source that contains a clear, good idea, such as a guide, interview, research summary or product demonstration. Confirm that you have okay to reuse the content and that its facts are still current.", "Find the central takeaway and helping evidence. Record key qualifications so that a short version does not accidentally change the source meaning."] },
       { heading: "Adapt the format to the readers", paragraphs: ["A long article may become a checklist, while a demonstration may become a short step-by-step clip. Each format should have a purpose and should make sense to someone who has not seen the source.", "Do not simply split a long piece into smaller fragments without context. Add a short introduction, define new terms and link to the full note when right."] },
       { heading: "Preserve context and attribution", paragraphs: ["Keep names, dates, statistics and source references attached to the claims they support. If you quote or use third-party media, follow the applicable rights, licensing and attribution needs.", "Do not present another creator's work as source. Check music, footage, photographs and graphics separately because okay for one asset does not automatically cover another."] },
       { heading: "Measure usefulness and update", paragraphs: ["Review readers questions, good response and whether each format helps people complete the meant task. Do not assume that more posts automatically mean better results.", "Update the repurposed version if the source facts change. Keep a source note so future editors can find the source content."] },
-      { heading: "Define the reader's task", paragraphs: [
-        "Start by finding the exact task a reader is trying to complete with repurpose content without simply reposting it. Separate key facts from extra detail, then arrange the note in the order a person will need it. The text should set a real goal and the main guidance should deliver on that promise.",
-        
-      ]},
-      { heading: "Create a easy to repeat workflow", paragraphs: [
-        "Turn the advice into a sequence that can be followed more than once. A good workflow names the input, the decision to make, the action to take and the result to review. For repurpose content without simply reposting it, record key choices so future updates remain steady rather than relying on memory.",
-        
-      ]},
       { heading: "Check look and truth", paragraphs: [
         "Review each factual claim against a trusted source or the actual output. Check dates, names, sizes, tech limits and examples, and avoid claims that promise sure results. If a tip depends on a given service or device, state that limit so readers can decide whether it applies to them.",
         
       ]},
-      { heading: "Make the guidance easy to use", paragraphs: [
-        ,
-        
-      ]},
-      { heading: "Test the result before sharing", paragraphs: [
-        ,
-        
-      ]},
       { heading: "Measure and improve over time", paragraphs: [
-        "Choose a small number of good signals that relate to the reader's main goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that each reader has the same experience.",
+        "Choose a small number of useful signals that relate to the reader's main goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that each reader has the same experience.",
         
       ]},      { heading: "Apply the advice to a real task", paragraphs: [
-        "Start with the idea in the source, not the old post layout. A long talk may hold a strong quote, a short tip and an answer to a common question. Each can become a new post. Give each one its own opening and enough context to make sense alone. Check every quote against the recording. Keep the speaker's meaning. Do not cut out a warning or a key step. A short clip may need a note that points to the full talk. A written post may need a link to the source and a brief summary. Check image, music and guest rights before sharing a new version. Keep a note of the source date, speaker and link. This makes it easier to fix a post if the source changes or a guest asks for an edit. Do not post the same words on every channel without checking the fit."
+        "Start with the idea in the source, not the old post layout. A long talk may hold a strong quote, a short tip and an answer to a common question. Each can become a new post. Give each one its own opening and enough context to make sense alone. Check every quote against the recording. Keep the speaker's meaning. Do not cut out a warning or a key step. A short clip may need a note that points to the full talk. A written post may need a link to the source and a brief summary. Check image, music and guest rights before sharing a new version. Keep a note of the source date, speaker and link. This makes it easier to fix a post if the source changes or a guest asks for an edit. Do not post the same words on every channel without checking the fit.",
+        "Keep a source note for each new version. Record where the quote came from, who approved it and which edits were made. This helps the team answer questions later. It also makes it easier to remove a post if a source is corrected or a guest withdraws permission."
       ]},
 
     ],
@@ -482,38 +407,23 @@ export const resources: ResourceArticle[] = [
     published: "2026-12-16",
     updated: "2026-12-16",
     sections: [
-      { heading: "A topic-clear case", paragraphs: [
+      { heading: "A topic example", paragraphs: [
         "Begin with a real question from a reader. Search the words they might use, then compare the results that appear. Note whether people want a guide, a tool, a product or a quick answer. Choose one main purpose for each page. If two pages answer the same question, combine them or make their difference clear instead of repeating the same text."
       ]},
       { heading: "Begin with real readers questions", paragraphs: ["Collect questions from support messages, comments, product use and conversations with the meant readers. Group similar questions and find the task the searcher wants to complete.", "Avoid choosing a topic only because a keyword tool shows a large number. A smaller, clear question may be a better fit if your site can answer it clearly."] },
       { heading: "Know search intent", paragraphs: ["Review the kinds of results appearing for a query. Searchers may want steps, a tool, a comparison or a definition. Decide whether your page format can satisfy that need.", "Do not assume a phrase has one fixed intent in each country or language. Review results for the readers and market you are trying to serve."] },
-      { heading: "Choose a focused page topic", paragraphs: ["Give each page one primary question and a good set of closely related subtopics. Avoid creating many near-identical pages that repeat the same answer with slightly other wording.", "Use clear titles and headings that explain the page. Include related terms naturally when they help readers know the topic; do not stuff keywords into each paragraph."] },
+      { heading: "Choose a focused page topic", paragraphs: ["Give each page one primary question and a good set of closely related subtoimages. Avoid creating many near-identical pages that repeat the same answer with slightly other wording.", "Use clear titles and headings that explain the page. Include related terms naturally when they help readers know the topic; do not stuff keywords into each paragraph."] },
       { heading: "Review results over time", paragraphs: ["Use Search Console to examine queries, impressions, clicks and page-level trends. Compare similar periods and allow time for crawling and ranking changes.", "Treat keyword metrics as estimates, not guarantees. Update the page when the search intent, product details or trusted sources change."] },
-      { heading: "Define the reader's task", paragraphs: [
-        "Start by finding the exact task a reader is trying to complete with a good keyword research process for creator websites. Separate key facts from extra detail, then arrange the note in the order a person will need it. The text should set a real goal and the main guidance should deliver on that promise.",
-        
-      ]},
-      { heading: "Create a easy to repeat workflow", paragraphs: [
-        "Turn the advice into a sequence that can be followed more than once. A good workflow names the input, the decision to make, the action to take and the result to review. For a good keyword research process for creator websites, record key choices so future updates remain steady rather than relying on memory.",
-        
-      ]},
       { heading: "Check look and truth", paragraphs: [
         "Review each factual claim against a trusted source or the actual output. Check dates, names, sizes, tech limits and examples, and avoid claims that promise sure results. If a tip depends on a given service or device, state that limit so readers can decide whether it applies to them.",
         
       ]},
-      { heading: "Make the guidance easy to use", paragraphs: [
-        ,
-        
-      ]},
-      { heading: "Test the result before sharing", paragraphs: [
-        ,
-        
-      ]},
       { heading: "Measure and improve over time", paragraphs: [
-        "Choose a small number of good signals that relate to the reader's main goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that each reader has the same experience.",
+        "Choose a small number of useful signals that relate to the reader's main goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that each reader has the same experience.",
         
       ]},      { heading: "Apply the advice to a real task", paragraphs: [
-        "Start with questions people ask before they use your tool or read your guide. Write those questions in plain words. Search each one and look at the pages that rank. Are they guides, free tools, product pages or short answers? That can show what a searcher wants. Pick one main question for each page. A page about image size does not need to cover all of photo editing. Add related questions only when they help the same reader finish the task. Use the words people know in the title and headings. Do not repeat a phrase in every line. Read the page aloud. If it sounds forced, rewrite it. Check your keyword list when your tools change or readers start asking new questions. A small site can do well by covering a clear topic in depth. It does not need many pages that all say the same thing."
+        "Start with questions people ask before they use your tool or read your guide. Write those questions in plain words. Search each one and look at the pages that rank. Are they guides, free tools, product pages or short answers? That can show what a searcher wants. Pick one main question for each page. A page about image size does not need to cover all of photo editing. Add related questions only when they help the same reader finish the task. Use the words people know in the title and headings. Do not repeat a phrase in every line. Read the page aloud. If it sounds forced, rewrite it. Check your keyword list when your tools change or readers start asking new questions. A small site can do well by covering a clear topic in depth. It does not need many pages that all say the same thing.",
+        "A simple table can track the query, the reader's goal, the page that should answer it and the next update date. Review the table when you add a new tool. If a page has no clear reader need, do not create it just to target another phrase."
       ]},
 
     ],
@@ -526,38 +436,23 @@ export const resources: ResourceArticle[] = [
     published: "2026-12-16",
     updated: "2026-12-16",
     sections: [
-      { heading: "A topic-clear case", paragraphs: [
+      { heading: "A topic example", paragraphs: [
         "Choose links that help a reader take the next step. A guide about image size can link to an image resizer, while a guide about captions can point to a caption tool. Use link words that explain the page. Check each link after a page is moved or renamed. A short list of related guides is good only when each item adds value."
       ]},
       { heading: "Link where the next step is good", paragraphs: ["Add a link when it helps readers continue a task, know a term or find a related tool. A good link should make sense in the sentence around it.", "Avoid adding links simply to increase their count. Too many unrelated links can distract from the page's main purpose."] },
-      { heading: "Write clear anchor text", paragraphs: ["Use words that explain what the page offers. A link labelled image compressor is clearer than a same click here label when the page is a tool for compressing pics.", "Keep anchor text natural and concise. Do not force exact-match keywords into each link or use misleading text."] },
+      { heading: "Write clear anchor text", paragraphs: ["Use words that explain what the page offers. A link labelled image compressor is clearer than a same click here label when the page is a tool for compressing images.", "Keep anchor text natural and concise. Do not force exact-match keywords into each link or use misleading text."] },
       { heading: "Create good topic pathways", paragraphs: ["A guide can link to a good tool, and a tool page can link back to a guide explaining when and how to use it. Resource hubs can group related articles by topic.", "Check that key pages are reachable through ordinary links, not only through a sitemap or search box. Avoid orphan pages that have no good site route."] },
       { heading: "Keep links over time", paragraphs: ["Test links after changing slugs, moving pages or removing content. Use right redirects when a URL changes and update site links to the final page.", "Review the site as a visitor. Make sure link labels, focus states and contrast are clear on both desktop and phone."] },
-      { heading: "Define the reader's task", paragraphs: [
-        "Start by finding the exact task a reader is trying to complete with build helpful site links across your website. Separate key facts from extra detail, then arrange the note in the order a person will need it. The text should set a real goal and the main guidance should deliver on that promise.",
-        
-      ]},
-      { heading: "Create a easy to repeat workflow", paragraphs: [
-        "Turn the advice into a sequence that can be followed more than once. A good workflow names the input, the decision to make, the action to take and the result to review. For build helpful site links across your website, record key choices so future updates remain steady rather than relying on memory.",
-        
-      ]},
       { heading: "Check look and truth", paragraphs: [
         "Review each factual claim against a trusted source or the actual output. Check dates, names, sizes, tech limits and examples, and avoid claims that promise sure results. If a tip depends on a given service or device, state that limit so readers can decide whether it applies to them.",
         
       ]},
-      { heading: "Make the guidance easy to use", paragraphs: [
-        ,
-        
-      ]},
-      { heading: "Test the result before sharing", paragraphs: [
-        ,
-        
-      ]},
       { heading: "Measure and improve over time", paragraphs: [
-        "Choose a small number of good signals that relate to the reader's main goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that each reader has the same experience.",
+        "Choose a small number of useful signals that relate to the reader's main goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that each reader has the same experience.",
         
       ]},      { heading: "Apply the advice to a real task", paragraphs: [
-        "Place a link where it helps the reader take the next step. A guide about image size can point to an image resizer after it explains how to choose a size. A post about social captions can point to a caption tool when the reader is ready to write one. Use link words that tell people what will open. Avoid vague labels such as 'click here'. Open each link and check that the page loads. Make sure it answers the need named in the link. When a page moves, update links that still use the old address. Add a link from an older guide to a new one when the new page adds a useful step. Do not add a long list of links just to raise the count. A few clear links can help visitors move around the site and help search engines see how the pages fit together."
+        "Place a link where it helps the reader take the next step. A guide about image size can point to an image resizer after it explains how to choose a size. A post about social captions can point to a caption tool when the reader is ready to write one. Use link words that tell people what will open. Avoid vague labels such as 'click here'. Open each link and check that the page loads. Make sure it answers the need named in the link. When a page moves, update links that still use the old address. Add a link from an older guide to a new one when the new page adds a useful step. Do not add a long list of links just to raise the count. A few clear links can help visitors move around the site and help search engines see how the pages fit together.",
+        "Check links after each site update. A link may still look correct in the editor but lead to a missing page after a slug changes. Test the page on a phone too. Make sure the linked guide or tool is easy to find and works without extra steps."
       ]},
 
     ],
@@ -570,38 +465,23 @@ export const resources: ResourceArticle[] = [
     published: "2026-12-16",
     updated: "2026-12-16",
     sections: [
-      { heading: "A topic-clear case", paragraphs: [
+      { heading: "A topic example", paragraphs: [
         "Describe the good facts in the image. For a photo, name the main subject and action. For a chart, explain the key point or provide the data in nearby text. Do not start each text with 'image of'. Leave alt text empty for a purely for looks image when the page structure supports that choice. Keep it short and do not guess details you cannot see."
       ]},
       { heading: "Know the purpose of the image", paragraphs: ["Ask what facts the image contributes to the page. A chart may need its key trend described, while a for looks background may not need a spoken text.", "Alt text is not a place to add keywords or repeat the entire caption. It should share the good image facts in the context of the page."] },
       { heading: "Describe the key details", paragraphs: ["Use concise, clear language. For a diagram, explain its purpose and the relationship that matters. For a product screenshot, describe the feature being showed rather than each screen detail.", "Do not infer sensitive personal traits, identity or emotions from a photograph. Describe visible content only when it is good to the page's purpose."] },
-      { heading: "Handle for looks and complex pics", paragraphs: ["For looks pics that add no facts can often use empty alt text so assistive technology can skip them. Complex charts may need a nearby text note or data table also to short alt text.", "If text appears inside an image, provide the same key text in the page itself where good. Do not make a graphic the only place where steps or key details appear."] },
-      { heading: "Review in context", paragraphs: ["Read the page with pics disabled or use a screen reader to think about whether the text alternatives preserve the meaning. Check that the alt text does not duplicate nearby content unnecessarily.", "Update descriptions when an image changes. Treat alt text as part of the content review, not a last-minute SEO field."] },
-      { heading: "Define the reader's task", paragraphs: [
-        "Start by finding the exact task a reader is trying to complete with write good alt text for website pics. Separate key facts from extra detail, then arrange the note in the order a person will need it. The text should set a real goal and the main guidance should deliver on that promise.",
-        
-      ]},
-      { heading: "Create a easy to repeat workflow", paragraphs: [
-        "Turn the advice into a sequence that can be followed more than once. A good workflow names the input, the decision to make, the action to take and the result to review. For write good alt text for website pics, record key choices so future updates remain steady rather than relying on memory.",
-        
-      ]},
+      { heading: "Handle for looks and complex images", paragraphs: ["For looks images that add no facts can often use empty alt text so assistive technology can skip them. Complex charts may need a nearby text note or data table also to short alt text.", "If text appears inside an image, provide the same key text in the page itself where good. Do not make a graphic the only place where steps or key details appear."] },
+      { heading: "Review in context", paragraphs: ["Read the page with images disabled or use a screen reader to think about whether the text alternatives preserve the meaning. Check that the alt text does not duplicate nearby content unnecessarily.", "Update descriptions when an image changes. Treat alt text as part of the content review, not a last-minute SEO field."] },
       { heading: "Check look and truth", paragraphs: [
         "Review each factual claim against a trusted source or the actual output. Check dates, names, sizes, tech limits and examples, and avoid claims that promise sure results. If a tip depends on a given service or device, state that limit so readers can decide whether it applies to them.",
         
       ]},
-      { heading: "Make the guidance easy to use", paragraphs: [
-        ,
-        
-      ]},
-      { heading: "Test the result before sharing", paragraphs: [
-        ,
-        
-      ]},
       { heading: "Measure and improve over time", paragraphs: [
-        "Choose a small number of good signals that relate to the reader's main goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that each reader has the same experience.",
+        "Choose a small number of useful signals that relate to the reader's main goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that each reader has the same experience.",
         
       ]},      { heading: "Apply the advice to a real task", paragraphs: [
-        "Ask what a person would miss if they could not see the image. For a photo, name the main subject and what is happening. For a product image, name the item and the feature that matters on the page. For a chart, state the main finding in nearby text. A chart may also need a data table, since a short alt line cannot carry every value. Keep the words brief. Leave out details that do not help the task. Do not start with 'picture of' unless that fact matters. If a photo is only for looks, an empty alt value may be best. Check that the text does not repeat the heading or caption word for word. Alt text depends on the page around it. The same photo may need a new description when it is used for a new reason."
+        "Ask what a person would miss if they could not see the image. For a photo, name the main subject and what is happening. For a product image, name the item and the feature that matters on the page. For a chart, state the main finding in nearby text. A chart may also need a data table, since a short alt line cannot carry every value. Keep the words brief. Leave out details that do not help the task. Do not start with 'picture of' unless that fact matters. If a photo is only for looks, an empty alt value may be best. Check that the text does not repeat the heading or caption word for word. Alt text depends on the page around it. The same photo may need a new description when it is used for a new reason.",
+        "A good test is to read the page with its images hidden. The reader should still get the key facts and know what action to take. If an image holds data that the page does not state, add a text note or table near it."
       ]},
 
     ],
@@ -614,38 +494,23 @@ export const resources: ResourceArticle[] = [
     published: "2026-12-16",
     updated: "2026-12-16",
     sections: [
-      { heading: "A topic-clear case", paragraphs: [
+      { heading: "A topic example", paragraphs: [
         "Pick a file type based on what the image contains. Photos often work well as JPEG or WebP. Logos and icons may need SVG or a format with a clear background. A screenshot with small text needs a careful check after shrinking. Test the file in the real page, because the best choice depends on image detail, browser support and how large it appears."
       ]},
-      { heading: "Match the format to the image", paragraphs: ["JPEG is commonly used for photographs, PNG supports lossless graphics and transparency, SVG is good for scalable vector artwork, and modern formats such as WebP and AVIF can reduce file sizes in supported environments.", "No format is best for each image. A logo, screenshot, photograph and animation have other needs. Think about both the image result and the browsers or platforms that need to display it."] },
-      { heading: "Think about transparency and sharp edges", paragraphs: ["Logos and screen graphics may need transparency or crisp edges. Choose a format that preserves those features and check that the exported background behaves as expected.", "Photographs often tolerate lossy shrinking better than diagrams containing small text. Compare output carefully when selecting look settings."] },
-      { heading: "Think about responsive delivery", paragraphs: ["A page should not send a huge image to a small display when a smaller source would be enough. Use responsive image techniques where ready and provide size to reduce layout movement.", "Keep an source copy of key assets. Generate optimized derivatives for other contexts rather than repeatedly compressing an already compressed file."] },
+      { heading: "Match the format to the image", paragraphs: ["JPEG is commonly used for photographs, PNG supports lossless graphics and transparency, SVG is good for scalable vector artwork, and modern formats such as WebP and AVIF can reduce file sizes in supported environments.", "No format is best for each image. A logo, screenshot, photograph and animation have different needs. Think about both the image result and the browsers or platforms that need to display it."] },
+      { heading: "Think about transparency and sharp edges", paragraphs: ["Logos and screen graphics may need transparency or crisp edges. Choose a format that preserves those features and check that the exported background behaves as expected.", "Photographs often tolerate lossy shrinking better than diagrams containing small text. Compare output carefully when selecting quality settings."] },
+      { heading: "Think about responsive delivery", paragraphs: ["A page should not send a huge image to a small display when a smaller source would be enough. Use responsive image techniques where ready and provide size to reduce layout movement.", "Keep a source copy of key assets. Generate optimized derivatives for other contexts rather than repeatedly compressing an already compressed file."] },
       { heading: "Test the final image", paragraphs: ["Open the exported file and inspect it at its real display size. Check transparency, text edges, color gradients, sharpness and file size.", "Check compatibility in the actual browsers and posting platforms you support. Update format guidance when platform support changes."] },
-      { heading: "Define the reader's task", paragraphs: [
-        "Start by finding the exact task a reader is trying to complete with choose the right image format for your website. Separate key facts from extra detail, then arrange the note in the order a person will need it. The text should set a real goal and the main guidance should deliver on that promise.",
-        
-      ]},
-      { heading: "Create a easy to repeat workflow", paragraphs: [
-        "Turn the advice into a sequence that can be followed more than once. A good workflow names the input, the decision to make, the action to take and the result to review. For choose the right image format for your website, record key choices so future updates remain steady rather than relying on memory.",
-        
-      ]},
       { heading: "Check look and truth", paragraphs: [
         "Review each factual claim against a trusted source or the actual output. Check dates, names, sizes, tech limits and examples, and avoid claims that promise sure results. If a tip depends on a given service or device, state that limit so readers can decide whether it applies to them.",
         
       ]},
-      { heading: "Make the guidance easy to use", paragraphs: [
-        ,
-        
-      ]},
-      { heading: "Test the result before sharing", paragraphs: [
-        ,
-        
-      ]},
       { heading: "Measure and improve over time", paragraphs: [
-        "Choose a small number of good signals that relate to the reader's main goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that each reader has the same experience.",
+        "Choose a small number of useful signals that relate to the reader's main goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that each reader has the same experience.",
         
       ]},      { heading: "Apply the advice to a real task", paragraphs: [
-        "Choose a file type based on what the image contains. A photo has many shades and soft detail, so a photo format is often a good fit. A logo may need a clear background or sharp edges at many sizes. A screen shot may have small words that need to stay crisp. Save a source copy before making a smaller web copy. Then compare the result at the size it will appear on the page. Look for fuzzy text, rough edges, colour bands or a background that has turned solid. Check that the browser can show the file type you chose. For a site with many images, test one from each group. Do not judge by file size alone. A tiny file is not a win if it makes the image hard to read or hides a key detail."
+        "Choose a file type based on what the image contains. A photo has many shades and soft detail, so a photo format is often a good fit. A logo may need a clear background or sharp edges at many sizes. A screen shot may have small words that need to stay crisp. Save a source copy before making a smaller web copy. Then compare the result at the size it will appear on the page. Look for fuzzy text, rough edges, colour bands or a background that has turned solid. Check that the browser can show the file type you chose. For a site with many images, test one from each group. Do not judge by file size alone. A tiny file is not a win if it makes the image hard to read or hides a key detail.",
+        "Keep a record of the format and size that worked for each type of image. This helps when the same logo or photo is used again. Recheck the result after a browser, site theme or image tool changes. A past setting may not suit a new use."
       ]},
 
     ],
@@ -658,38 +523,23 @@ export const resources: ResourceArticle[] = [
     published: "2026-12-16",
     updated: "2026-12-16",
     sections: [
-      { heading: "A topic-clear case", paragraphs: [
+      { heading: "A topic example", paragraphs: [
         "Make captions from the final video, not an early draft. Listen for names, numbers and words that speech tools may get wrong. Add speaker labels when they help the viewer follow a talk. Keep each caption on screen long enough to read. A transcript can help people scan the full topic, but check it against the audio before you publish it."
       ]},
       { heading: "Prepare a clean transcript", paragraphs: ["Start with the final audio or video edit so the transcript matches what viewers hear. Include speaker changes when they help understanding and preserve names and tech terms accurately.", "Automatic speech recognition can provide a first draft, but it may mishear accents, background speech, specialist vocabulary and names. A person should review the result."] },
       { heading: "Synchronize and format captions", paragraphs: ["Break captions into easy to read phrases and synchronize them with the speech. Avoid displaying too much text at once or covering key image facts.", "Include good non-speech sounds when they contribute to understanding. Use the platform's supported caption format and check its current upload needs."] },
       { heading: "Publish a transcript when good", paragraphs: ["A transcript can make a guide easier to scan and help people find a clear note. Structure long transcripts with headings or timestamps when that improves menus.", "Check that the transcript shows the actual video and does not omit key qualifications. If the video changes, update the transcript too."] },
       { heading: "Test the viewing use", paragraphs: ["Watch the video with captions enabled and check timing, spelling, line breaks and speaker labels. Review on a small screen and in the platform where the video will appear.", "Do not rely on auto-generated captions without checking them. Keep source files so corrections can be made later."] },
-      { heading: "Define the reader's task", paragraphs: [
-        "Start by finding the exact task a reader is trying to complete with add true captions and transcripts to videos. Separate key facts from extra detail, then arrange the note in the order a person will need it. The text should set a real goal and the main guidance should deliver on that promise.",
-        
-      ]},
-      { heading: "Create a easy to repeat workflow", paragraphs: [
-        "Turn the advice into a sequence that can be followed more than once. A good workflow names the input, the decision to make, the action to take and the result to review. For add true captions and transcripts to videos, record key choices so future updates remain steady rather than relying on memory.",
-        
-      ]},
       { heading: "Check look and truth", paragraphs: [
         "Review each factual claim against a trusted source or the actual output. Check dates, names, sizes, tech limits and examples, and avoid claims that promise sure results. If a tip depends on a given service or device, state that limit so readers can decide whether it applies to them.",
         
       ]},
-      { heading: "Make the guidance easy to use", paragraphs: [
-        ,
-        
-      ]},
-      { heading: "Test the result before sharing", paragraphs: [
-        ,
-        
-      ]},
       { heading: "Measure and improve over time", paragraphs: [
-        "Choose a small number of good signals that relate to the reader's main goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that each reader has the same experience.",
+        "Choose a small number of useful signals that relate to the reader's main goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that each reader has the same experience.",
         
       ]},      { heading: "Apply the advice to a real task", paragraphs: [
-        "Make captions from the final video file. If you edit the words after the captions are made, the text may no longer match the speech. Auto tools can save time, but they often miss names, numbers and words from a noisy room. Play the video and read each line as it appears. Fix wrong words and add speaker names when more than one person talks. Keep lines short enough to read before they change. A transcript can help people scan a long talk or find one point. Check it against the sound. Add headings or time marks when they help. If music or sound cues matter to the story, add a short note where needed. Test the captions on a phone and on a larger screen. Make sure they do not cover words or buttons the viewer needs to see."
+        "Make captions from the final video file. If you edit the words after the captions are made, the text may no longer match the speech. Auto tools can save time, but they often miss names, numbers and words from a noisy room. Play the video and read each line as it appears. Fix wrong words and add speaker names when more than one person talks. Keep lines short enough to read before they change. A transcript can help people scan a long talk or find one point. Check it against the sound. Add headings or time marks when they help. If music or sound cues matter to the story, add a short note where needed. Test the captions on a phone and on a larger screen. Make sure they do not cover words or buttons the viewer needs to see.",
+        "Keep the caption file with the final video and note its language. If you replace the video, review the captions again. A small edit can shift the timing. Check names and terms with the speaker or source notes when the sound is not clear."
       ]},
 
     ],
@@ -702,38 +552,23 @@ export const resources: ResourceArticle[] = [
     published: "2026-12-16",
     updated: "2026-12-16",
     sections: [
-      { heading: "A topic-clear case", paragraphs: [
-        "Plan each post around a clear purpose. A product update may need a demo, while a group post may ask one good question. Add the owner, draft date, review date and planned channel to the plan. Leave room for timely news and changes. A plan should guide the work, not force you to publish a post that is no longer correct."
+      { heading: "A topic example", paragraphs: [
+        "Plan each post around a clear purpose. A product update may need a demo, while a group post may ask one useful question. Add the owner, draft date, review date and planned channel to the plan. Leave room for timely news and changes. A plan should guide the work, not force you to publish a post that is no longer correct."
       ]},
-      { heading: "Choose a real posting rhythm", paragraphs: ["Decide how much content the team can prepare without sacrificing truth or look. A sustainable schedule is more good than a high-volume plan that repeatedly slips.", "Reserve time for research, editing and responding to readers questions. Leave room for updates and unexpected work."] },
+      { heading: "Choose a real posting rhythm", paragraphs: ["Decide how much content the team can prepare without sacrificing truth or look. A sustainable schedule is better than a high-volume plan that repeatedly slips.", "Reserve time for research, editing and responding to readers questions. Leave room for updates and unexpected work."] },
       { heading: "Batch similar tasks", paragraphs: ["Group research, outlining, drafting, design and review into focused sessions when that makes the work easier. Prepare a brief for each post with its readers, purpose, key point and page.", "Do not publish identical copy everywhere by default. Adapt length, format, links and context to the platform and readers."] },
       { heading: "Use a simple approval checklist", paragraphs: ["Before scheduling, check facts, spelling, image rights, alt text, captions, links and disclosures. Make sure the post's promise matches the linked page or media.", "Assign a clear reader for posts involving product claims, prices, health, finance or other facts that needs extra care."] },
-      { heading: "Learn from results", paragraphs: ["Review good signals such as saves, comments, good visits and questions people ask. Compare similar posts and think about the readers and distribution context.", "Do not treat one post's results as a universal rule. Use results to improve future topics and formats, not to make unsupported promises."] },
-      { heading: "Define the reader's task", paragraphs: [
-        "Start by finding the exact task a reader is trying to complete with create a easy to repeat weekly social content workflow. Separate key facts from extra detail, then arrange the note in the order a person will need it. The text should set a real goal and the main guidance should deliver on that promise.",
-        
-      ]},
-      { heading: "Create a easy to repeat workflow", paragraphs: [
-        "Turn the advice into a sequence that can be followed more than once. A good workflow names the input, the decision to make, the action to take and the result to review. For create a easy to repeat weekly social content workflow, record key choices so future updates remain steady rather than relying on memory.",
-        
-      ]},
+      { heading: "Learn from results", paragraphs: ["Review useful signals such as saves, comments, engaged visits and questions people ask. Compare similar posts and think about the readers and distribution context.", "Do not treat one post's results as a universal rule. Use results to improve future toimages and formats, not to make unsupported promises."] },
       { heading: "Check look and truth", paragraphs: [
         "Review each factual claim against a trusted source or the actual output. Check dates, names, sizes, tech limits and examples, and avoid claims that promise sure results. If a tip depends on a given service or device, state that limit so readers can decide whether it applies to them.",
         
       ]},
-      { heading: "Make the guidance easy to use", paragraphs: [
-        ,
-        
-      ]},
-      { heading: "Test the result before sharing", paragraphs: [
-        ,
-        
-      ]},
       { heading: "Measure and improve over time", paragraphs: [
-        "Choose a small number of good signals that relate to the reader's main goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that each reader has the same experience.",
+        "Choose a small number of useful signals that relate to the reader's main goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that each reader has the same experience.",
         
       ]},      { heading: "Apply the advice to a real task", paragraphs: [
-        "A content plan should help a team make good posts on time. Start with the goal for the month, such as teaching a skill, showing a product or answering a common question. Add post ideas under those goals. For each idea, record the channel, owner, draft date and review date. Leave room for urgent updates and new questions from readers. A plan should not force you to post something that is no longer true. Mark which posts need a photo, video, link or approval. Check dates against holidays and events that matter to your readers. At the end of the week, note what was made, what moved and why. Use that note to plan the next week. Keep the plan simple enough for the whole team to update without special training."
+        "A content plan should help a team make good posts on time. Start with the goal for the month, such as teaching a skill, showing a product or answering a common question. Add post ideas under those goals. For each idea, record the channel, owner, draft date and review date. Leave room for urgent updates and new questions from readers. A plan should not force you to post something that is no longer true. Mark which posts need a photo, video, link or approval. Check dates against holidays and events that matter to your readers. At the end of the week, note what was made, what moved and why. Use that note to plan the next week. Keep the plan simple enough for the whole team to update without special training.",
+        "Give each post a clear owner and a review date. If a post needs approval, name the person who gives it. Mark the status when the draft is ready, checked or live. This simple record helps a team see what needs work without sending the same question many times."
       ]},
 
     ],
@@ -746,38 +581,23 @@ export const resources: ResourceArticle[] = [
     published: "2026-12-16",
     updated: "2026-12-16",
     sections: [
-      { heading: "A topic-clear case", paragraphs: [
+      { heading: "A topic example", paragraphs: [
         "Write the title after the video has a clear final edit. Name the subject early and use words viewers are likely to know. If the video shows one method, do not promise a complete course. Read the title beside the preview. Together they should explain the same video, not make two other claims. Remove extra words that do not help a viewer decide."
       ]},
       { heading: "Find the main viewer question", paragraphs: ["Write down the question the video answers or the task it shows. The title should make that subject clear to someone who has not seen the channel before.", "Choose the most clear true wording. Avoid vague superlatives when the video does not provide evidence for them."] },
       { heading: "Put key words early", paragraphs: ["Lead with the central subject or outcome so viewers can know the topic quickly. Keep extra context only when it helps tell apart the video.", "Avoid repeating the same phrase several times or adding unrelated trending terms. Natural language is easier to know and more trustworthy."] },
       { heading: "Make the title match the content", paragraphs: ["Check that the video actually delivers the steps, comparison or result implied by the title. If the content has limitations, do not hide them behind a broad promise.", "For a series, tell apart each episode by its actual focus. Do not use the same title for several other videos."] },
       { heading: "Review after posting", paragraphs: ["Use viewer feedback and ready stats to learn whether the title sets the right goal. A high click rate is not good if viewers quickly discover that the video is unrelated to the promise.", "Update a title when it is unclear or wrong, and make sure the preview communicates the same topic."] },
-      { heading: "Define the reader's task", paragraphs: [
-        "Start by finding the exact task a reader is trying to complete with write true and clear youtube video titles. Separate key facts from extra detail, then arrange the note in the order a person will need it. The text should set a real goal and the main guidance should deliver on that promise.",
-        
-      ]},
-      { heading: "Create a easy to repeat workflow", paragraphs: [
-        "Turn the advice into a sequence that can be followed more than once. A good workflow names the input, the decision to make, the action to take and the result to review. For write true and clear youtube video titles, record key choices so future updates remain steady rather than relying on memory.",
-        
-      ]},
       { heading: "Check look and truth", paragraphs: [
         "Review each factual claim against a trusted source or the actual output. Check dates, names, sizes, tech limits and examples, and avoid claims that promise sure results. If a tip depends on a given service or device, state that limit so readers can decide whether it applies to them.",
         
       ]},
-      { heading: "Make the guidance easy to use", paragraphs: [
-        ,
-        
-      ]},
-      { heading: "Test the result before sharing", paragraphs: [
-        ,
-        
-      ]},
       { heading: "Measure and improve over time", paragraphs: [
-        "Choose a small number of good signals that relate to the reader's main goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that each reader has the same experience.",
+        "Choose a small number of useful signals that relate to the reader's main goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that each reader has the same experience.",
         
       ]},      { heading: "Apply the advice to a real task", paragraphs: [
-        "Write a title that tells viewers what the video really covers. Put the main topic near the start. Use words that a new viewer can know without knowing your channel. If the video shows one quick fix, do not call it a full course. If the result depends on a tool or skill level, say so in the video or description. Read the title next to the preview image. They should make one clear promise together. Avoid a big claim just to make the title sound exciting. A title can raise interest without hiding what the viewer will get. After posting, look at the words people use to find the video and the questions they leave. Use those notes to make the next title clearer. Do not change a title only because a short spell of low views makes it feel weak."
+        "Write a title that tells viewers what the video really covers. Put the main topic near the start. Use words that a new viewer can know without knowing your channel. If the video shows one quick fix, do not call it a full course. If the result depends on a tool or skill level, say so in the video or description. Read the title next to the preview image. They should make one clear promise together. Avoid a big claim just to make the title sound exciting. A title can raise interest without hiding what the viewer will get. After posting, look at the words people use to find the video and the questions they leave. Use those notes to make the next title clearer. Do not change a title only because a short spell of low views makes it feel weak.",
+        "Write two or three title drafts, then compare them with the final video. Remove words that add hype but no facts. Ask a person who has not seen the video what they expect to learn. If that guess does not match the content, make the promise clearer."
       ]},
 
     ],
@@ -790,38 +610,23 @@ export const resources: ResourceArticle[] = [
     published: "2026-12-16",
     updated: "2026-12-16",
     sections: [
-      { heading: "A topic-clear case", paragraphs: [
-        "List the data your site really collects before writing a privacy notice. This may include contact form details, stats events, cookies or files a visitor chooses to upload. Explain why each item is used and name the services that receive it. Do not copy a policy from another site without checking it. Your notice must match the tools and settings that are live."
+      { heading: "A topic example", paragraphs: [
+        "List the data your site really collects before writing a privacy notice. This may include contact form details, analytics events, cookies or files a visitor chooses to upload. Explain why each item is used and name the services that receive it. Do not copy a policy from another site without checking it. Your notice must match the tools and settings that are live."
       ]},
-      { heading: "Map what the website collects", paragraphs: ["List the facts the site processes, including stats events, contact form submissions, cookies and files users choose to process. Tell apart data handled in the browser from data sent to a server or provider.", "Review each third-party script and service. A privacy notice should describe the real implementation, not a generic list of services that the site does not use."] },
-      { heading: "Explain stats and consent", paragraphs: ["Describe what extra stats does and how visitors can change their preference. Where consent is required, configure a compliant consent mechanism before enabling good tags.", "Do not describe an stats preference as advertising consent. Advertising technologies may require separate controls and regional compliance steps."] },
+      { heading: "Map what the website collects", paragraphs: ["List the facts the site processes, including analytics events, contact form submissions, cookies and files users choose to process. Tell apart data handled in the browser from data sent to a server or provider.", "Review each third-party script and service. A privacy notice should describe the real implementation, not a generic list of services that the site does not use."] },
+      { heading: "Explain stats and consent", paragraphs: ["Describe what extra stats does and how visitors can change their preference. Where consent is required, configure a compliant consent mechanism before enabling analytics tags.", "Do not describe an stats preference as advertising consent. Advertising technologies may require separate controls and regional compliance steps."] },
       { heading: "Be clear about file handling", paragraphs: ["For each tool, explain whether files remain in the browser, are uploaded to a service or are stored. Do not claim local-only processing unless the code actually works that way.", "Avoid asking users to submit passwords, payment details or sensitive documents through basic support channels. Provide a clear route for privacy questions."] },
       { heading: "Keep notices true", paragraphs: ["Find the publisher and provide a contact route for privacy questions. Explain third-party links and good limitations in plain language.", "Review the notice whenever scripts, vendors, data flows or legal needs change. A policy page is not a substitute for implementing the described controls."] },
-      { heading: "Define the reader's task", paragraphs: [
-        "Start by finding the exact task a reader is trying to complete with website privacy basics for creator tool websites. Separate key facts from extra detail, then arrange the note in the order a person will need it. The text should set a real goal and the main guidance should deliver on that promise.",
-        
-      ]},
-      { heading: "Create a easy to repeat workflow", paragraphs: [
-        "Turn the advice into a sequence that can be followed more than once. A good workflow names the input, the decision to make, the action to take and the result to review. For website privacy basics for creator tool websites, record key choices so future updates remain steady rather than relying on memory.",
-        
-      ]},
       { heading: "Check look and truth", paragraphs: [
         "Review each factual claim against a trusted source or the actual output. Check dates, names, sizes, tech limits and examples, and avoid claims that promise sure results. If a tip depends on a given service or device, state that limit so readers can decide whether it applies to them.",
         
       ]},
-      { heading: "Make the guidance easy to use", paragraphs: [
-        ,
-        
-      ]},
-      { heading: "Test the result before sharing", paragraphs: [
-        ,
-        
-      ]},
       { heading: "Measure and improve over time", paragraphs: [
-        "Choose a small number of good signals that relate to the reader's main goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that each reader has the same experience.",
+        "Choose a small number of useful signals that relate to the reader's main goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that each reader has the same experience.",
         
       ]},      { heading: "Apply the advice to a real task", paragraphs: [
-        "A privacy notice should match the site that is live today. Start by listing each way the site gets data. A contact form may collect a name and email. An analytics tool may record page views or device details. A file tool may process an image that a visitor chooses to upload. Explain what each item is used for and which service may get it. Check the site's code and settings before you write the notice. Do not say files stay on a device unless you have checked how the tool works. Give visitors a way to contact the site owner with a privacy question. Review the notice when you add a new form, ad tool, analytics tag or file feature. Laws can differ by place, so a web guide is not a replacement for legal advice. The key rule is simple: say what the site really does, in words people can follow."
+        "A privacy notice should match the site that is live today. Start by listing each way the site gets data. A contact form may collect a name and email. An analytics tool may record page views or device details. A file tool may process an image that a visitor chooses to upload. Explain what each item is used for and which service may get it. Check the site's code and settings before you write the notice. Do not say files stay on a device unless you have checked how the tool works. Give visitors a way to contact the site owner with a privacy question. Review the notice when you add a new form, ad tool, analytics tag or file feature. Laws can differ by place, so a web guide is not a replacement for legal advice. The key rule is simple: say what the site really does, in words people can follow.",
+        "Keep a list of the tools that touch visitor data. Add a note when you install or remove a script. Review that list before you change the privacy notice. This helps prevent a gap between what the page says and what the site does."
       ]},
 
     ],
@@ -834,38 +639,23 @@ export const resources: ResourceArticle[] = [
     published: "2026-12-16",
     updated: "2026-12-16",
     sections: [
-      { heading: "A topic-clear case", paragraphs: [
+      { heading: "A topic example", paragraphs: [
         "When a page is not indexed, check its URL, response status, robots rules and canonical tag first. Make sure the page is linked from a good page on your site and appears in the sitemap. Then use URL Inspection in Search Console to read Google's reported status. A sitemap helps discovery, but it does not promise that Google will index the page."
       ]},
       { heading: "Confirm the page is easy to use", paragraphs: ["Open the exact URL and confirm it returns the meant page rather than an error, login screen or unexpected redirect. Check that robots.txt and page-level robots directives do not block crawling.", "Use Search Console URL Inspection to review Google's known version and the latest crawl facts. A good live test does not mean the page is already indexed."] },
       { heading: "Check canonical consistency", paragraphs: ["Use one preferred URL format and make site links, redirects and sitemap entries steady with it. Each key page should find the meant canonical URL where right.", "Avoid posting duplicate versions with other hostnames, trailing slash patterns or query parameters unless there is a clear reason."] },
       { heading: "Submit a good sitemap", paragraphs: ["Include canonical, indexable URLs that return good responses. Remove redirects, errors, noindex pages and duplicate URLs from the sitemap.", "A sitemap helps discovery but does not guarantee crawling or indexing. Keep key pages connected through good site links as well."] },
       { heading: "Improve the page before requesting indexing", paragraphs: ["Make sure the page offers distinct value, has a clear title and answers the question implied by its heading. Avoid thin pages created only to target slightly other keywords.", "After correcting tech or content problems, request indexing for key URLs in Search Console. Google decides when and whether to crawl and index them."] },
-      { heading: "Define the reader's task", paragraphs: [
-        "Start by finding the exact task a reader is trying to complete with a good google search console indexing checklist. Separate key facts from extra detail, then arrange the note in the order a person will need it. The text should set a real goal and the main guidance should deliver on that promise.",
-        
-      ]},
-      { heading: "Create a easy to repeat workflow", paragraphs: [
-        "Turn the advice into a sequence that can be followed more than once. A good workflow names the input, the decision to make, the action to take and the result to review. For a good google search console indexing checklist, record key choices so future updates remain steady rather than relying on memory.",
-        
-      ]},
       { heading: "Check look and truth", paragraphs: [
         "Review each factual claim against a trusted source or the actual output. Check dates, names, sizes, tech limits and examples, and avoid claims that promise sure results. If a tip depends on a given service or device, state that limit so readers can decide whether it applies to them.",
         
       ]},
-      { heading: "Make the guidance easy to use", paragraphs: [
-        ,
-        
-      ]},
-      { heading: "Test the result before sharing", paragraphs: [
-        ,
-        
-      ]},
       { heading: "Measure and improve over time", paragraphs: [
-        "Choose a small number of good signals that relate to the reader's main goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that each reader has the same experience.",
+        "Choose a small number of useful signals that relate to the reader's main goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that each reader has the same experience.",
         
       ]},      { heading: "Apply the advice to a real task", paragraphs: [
-        "When a page is not in Google, start with the page itself. Open the URL in a browser and check that it loads without an error. Look at the page source or SEO settings to make sure the canonical points to the right address. Check that robots rules do not block the page and that a noindex tag is not there by mistake. Add a link from a related page so visitors and crawlers can find it. Make sure the sitemap lists the current URL. Then use URL Inspection in Search Console to read Google's report. If the page is new, Google may need time to crawl it. A request for indexing is not a promise that it will be added. Check the report again after the site has had time to be crawled. Fix the cause first. Sending the same request again will not solve a broken page."
+        "When a page is not in Google, start with the page itself. Open the URL in a browser and check that it loads without an error. Look at the page source or SEO settings to make sure the canonical points to the right address. Check that robots rules do not block the page and that a noindex tag is not there by mistake. Add a link from a related page so visitors and crawlers can find it. Make sure the sitemap lists the current URL. Then use URL Inspection in Search Console to read Google's report. If the page is new, Google may need time to crawl it. A request for indexing is not a promise that it will be added. Check the report again after the site has had time to be crawled. Fix the cause first. Sending the same request again will not solve a broken page.",
+        "Keep a note of the URL, the reported status and the change you made. Check the same URL again after Google has had time to visit it. If the status does not change, inspect the cause instead of sending the same request again."
       ]},
 
     ],
@@ -878,38 +668,23 @@ export const resources: ResourceArticle[] = [
     published: "2026-12-16",
     updated: "2026-12-16",
     sections: [
-      { heading: "A topic-clear case", paragraphs: [
+      { heading: "A topic example", paragraphs: [
         "A tool page should tell visitors what the tool does before asking them to use it. Show the input it accepts, the result it creates and any limits that matter. Add a short case with sample input and output. Explain whether files stay in the browser or are sent to a server only when you have checked the code. Keep the help text close to the tool."
       ]},
       { heading: "Describe the actual task", paragraphs: ["Start with a clear note of the task the tool performs and who may find it good. Avoid generic claims that could describe any online tool.", "State the inputs and outputs so visitors know what to expect before they begin. Explain whether the tool requires an account or installation only if that is true."] },
       { heading: "Give true usage steps", paragraphs: ["Write steps that match the current screen. Include key settings, file formats, limitations and how to save or export the result.", "Test the steps on a phone and desktop. Remove steps that refer to controls that no longer exist."] },
       { heading: "Explain limitations honestly", paragraphs: ["Describe what the tool cannot do, whether it uses live data, and any browser or file-size limitations that matter. Do not imply sure truth or skilled results without evidence.", "If a tool processes files locally, check that behaviour in the implementation. Explain third-party processing where applicable."] },
       { heading: "Answer real user questions", paragraphs: ["Add FAQs only when they answer distinct questions visitors are likely to have. Keep answers factual and avoid repeating the same paragraph under several headings.", "Link to good guides, policies and related tools when those links help the user complete the task."] },
-      { heading: "Define the reader's task", paragraphs: [
-        "Start by finding the exact task a reader is trying to complete with write helpful landing pages for free online tools. Separate key facts from extra detail, then arrange the note in the order a person will need it. The text should set a real goal and the main guidance should deliver on that promise.",
-        
-      ]},
-      { heading: "Create a easy to repeat workflow", paragraphs: [
-        "Turn the advice into a sequence that can be followed more than once. A good workflow names the input, the decision to make, the action to take and the result to review. For write helpful landing pages for free online tools, record key choices so future updates remain steady rather than relying on memory.",
-        
-      ]},
       { heading: "Check look and truth", paragraphs: [
         "Review each factual claim against a trusted source or the actual output. Check dates, names, sizes, tech limits and examples, and avoid claims that promise sure results. If a tip depends on a given service or device, state that limit so readers can decide whether it applies to them.",
         
       ]},
-      { heading: "Make the guidance easy to use", paragraphs: [
-        ,
-        
-      ]},
-      { heading: "Test the result before sharing", paragraphs: [
-        ,
-        
-      ]},
       { heading: "Measure and improve over time", paragraphs: [
-        "Choose a small number of good signals that relate to the reader's main goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that each reader has the same experience.",
+        "Choose a small number of useful signals that relate to the reader's main goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that each reader has the same experience.",
         
       ]},      { heading: "Apply the advice to a real task", paragraphs: [
-        "A good tool page answers the visitor's first questions before they start. Say what the tool does, what kind of input it takes and what result it gives. Show one short example with safe sample data. Explain limits such as file size, image type or device support only when those limits are real. Tell people what happens after they press the main button. If a tool uses a file, explain how the file is handled only after checking the code. Put help text near the part of the tool it explains. Add a short FAQ for questions that are not clear from the page. Test the tool on a phone and a computer. Ask a person who has not seen the page to try it. Watch where they pause or make a mistake. Use that feedback to make the next version easier to use."
+        "A good tool page answers the visitor's first questions before they start. Say what the tool does, what kind of input it takes and what result it gives. Show one short example with safe sample data. Explain limits such as file size, image type or device support only when those limits are real. Tell people what happens after they press the main button. If a tool uses a file, explain how the file is handled only after checking the code. Put help text near the part of the tool it explains. Add a short FAQ for questions that are not clear from the page. Test the tool on a phone and a computer. Ask a person who has not seen the page to try it. Watch where they pause or make a mistake. Use that feedback to make the next version easier to use.",
+        "Use sample input that is safe and easy to understand. Show the result a visitor should expect, then explain any step that may fail. If the tool has a limit, show it before the visitor spends time preparing a file that will not work."
       ]},
 
     ],
@@ -922,38 +697,23 @@ export const resources: ResourceArticle[] = [
     published: "2026-12-16",
     updated: "2026-12-16",
     sections: [
-      { heading: "A topic-clear case", paragraphs: [
+      { heading: "A topic example", paragraphs: [
         "Before sharing a QR code, scan it with more than one phone. Test the link on mobile data as well as Wi-Fi. Check that the landing page loads, fits a small screen and does not ask for details that are not needed. Keep a record of the final page. If you change the link later, make a new test print before ordering a large batch."
       ]},
       { heading: "Check the page first", paragraphs: ["Confirm the URL or text is correct and uses the meant secure page. Test the link in a browser before generating the code.", "Use a page that will remain ready. If the page changes later, update the page or provide a stable redirect that you control."] },
-      { heading: "Keep the code easy to scan", paragraphs: ["Use strong contrast between the modules and background. Preserve the quiet zone around the code and avoid placing for looks elements over key modules.", "Do not shrink the code so much that the camera cannot resolve it. The right size depends on print look, viewing distance and the scanning device."] },
+      { heading: "Keep the code easy to scan", paragraphs: ["Use strong contrast between the modules and background. Preserve the quiet zone around the code and avoid placing for looks elements over key modules.", "Do not shrink the code so much that the camera cannot resolve it. The right size depends on print quality, viewing distance and the scanning device."] },
       { heading: "Test on real devices and surfaces", paragraphs: ["Scan the exported file from another screen and from a printed sample when the code will be printed. Try more than one device and check that the page opens correctly.", "Test after resizing, recoloring or adding a logo. A code that looked fine in the editor may fail after export or printing."] },
       { heading: "Provide an easy to use alternative", paragraphs: ["Include a short, easy to read URL or clear instruction near the code when good. This gives people another way to reach the page if they cannot scan it.", "Do not use a QR code as the only way to access key facts. Make sure the linked page itself is usable on phone."] },
-      { heading: "Define the reader's task", paragraphs: [
-        "Start by finding the exact task a reader is trying to complete with design and test qr codes before sharing them. Separate key facts from extra detail, then arrange the note in the order a person will need it. The text should set a real goal and the main guidance should deliver on that promise.",
-        
-      ]},
-      { heading: "Create a easy to repeat workflow", paragraphs: [
-        "Turn the advice into a sequence that can be followed more than once. A good workflow names the input, the decision to make, the action to take and the result to review. For design and test qr codes before sharing them, record key choices so future updates remain steady rather than relying on memory.",
-        
-      ]},
       { heading: "Check look and truth", paragraphs: [
         "Review each factual claim against a trusted source or the actual output. Check dates, names, sizes, tech limits and examples, and avoid claims that promise sure results. If a tip depends on a given service or device, state that limit so readers can decide whether it applies to them.",
         
       ]},
-      { heading: "Make the guidance easy to use", paragraphs: [
-        ,
-        
-      ]},
-      { heading: "Test the result before sharing", paragraphs: [
-        ,
-        
-      ]},
       { heading: "Measure and improve over time", paragraphs: [
-        "Choose a small number of good signals that relate to the reader's main goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that each reader has the same experience.",
+        "Choose a small number of useful signals that relate to the reader's main goal. Depending on the task, these may include successful completion, fewer repeated errors, clearer feedback or less time spent finding an answer. Do not treat a single metric as proof that each reader has the same experience.",
         
       ]},      { heading: "Apply the advice to a real task", paragraphs: [
-        "A QR code is only useful if it opens the right page and the page works on a phone. Before you print it, scan the code from the screen and from a test print. Try more than one phone if you can. Check the link on Wi-Fi and mobile data. Make sure the page loads and the main action is easy to find. Keep a clear space around the code so the camera can read it. Do not stretch the code or cover its corners with a logo. If you add a logo, scan it again at the size people will see. Save the final link and image file together. If you change the link later, test a new print before you order many copies. A short test can prevent a costly reprint and help visitors reach the page you meant to share."
+        "A QR code is only useful if it opens the right page and the page works on a phone. Before you print it, scan the code from the screen and from a test print. Try more than one phone if you can. Check the link on Wi-Fi and mobile data. Make sure the page loads and the main action is easy to find. Keep a clear space around the code so the camera can read it. Do not stretch the code or cover its corners with a logo. If you add a logo, scan it again at the size people will see. Save the final link and image file together. If you change the link later, test a new print before you order many copies. A short test can prevent a costly reprint and help visitors reach the page you meant to share.",
+        "Keep the final code file and its destination URL together. Add the date of the last scan test. If a team member changes the page, ask them to test the printed code again. This small record helps avoid old codes that lead to a broken page."
       ]},
 
     ],
