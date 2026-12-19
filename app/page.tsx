@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     "Use free online tools for YouTube, Instagram, TikTok and digital marketing. Create hashtags, thumbnails, QR codes and more with CreatorKit.",
   alternates: {
     // Next.js normalizes the root canonical to the origin without a trailing slash.
-    canonical: `${site.url.replace(/\\/+$/, "")}/`,
+    canonical: `${site.url.replace(/\/+$/, "")}/`,
   },
   openGraph: {
     siteName: site.name,
