@@ -1,5 +1,6 @@
 import type { ResourceArticle } from "@/lib/resources";
 import { resources } from "@/lib/resources";
+import { tools, type Tool } from "@/lib/tools";
 
 type ContentSource = {
   slug: string;
@@ -48,4 +49,23 @@ export function getRelatedResources(source: ContentSource, limit = 3): ResourceA
     .slice(0, limit - matched.length);
 
   return [...matched, ...fallback].map((item) => item.article);
+}
+
+
+/** Finds tools that match the subject of a creator guide. */
+export function getRelatedTools(source: ContentSource, limit = 3): Tool[] {
+  const sourceKeywords = keywords(`${source.title} ${source.description}`);
+  return tools
+    .map((tool) => {
+      const toolKeywords = keywords(`${tool.name} ${tool.category} ${tool.description}`);
+      const score = [...sourceKeywords].reduce(
+        (total, word) => total + (toolKeywords.has(word) ? 1 : 0),
+        0,
+      );
+      return { tool, score };
+    })
+    .filter((item) => item.score > 0)
+    .sort((a, b) => b.score - a.score || a.tool.name.localeCompare(b.tool.name))
+    .slice(0, limit)
+    .map((item) => item.tool);
 }
