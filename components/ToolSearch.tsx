@@ -21,6 +21,7 @@ export default function ToolSearch() {
         Search tools
       </label>
 
+      <form role="search" aria-label="Search CreatorKit tools" onSubmit={(event) => event.preventDefault()}>
       <div className="relative">
         <span className="absolute left-4 top-1/2 -translate-y-1/2 text-xl text-amber-400">
           ⌕
@@ -28,12 +29,16 @@ export default function ToolSearch() {
 
         <input
           id="s"
+          name="q"
+          type="search"
+          aria-label="Search CreatorKit tools"
           className="w-full rounded-xl border border-amber-400/40 bg-slate-950/90 py-4 pl-12 pr-4 text-sm text-white placeholder:text-slate-500 shadow-lg transition-all focus:border-amber-400 focus:outline-none focus:ring-2 focus:ring-amber-400/20"
           placeholder="Search tools, e.g. hashtags..."
           value={q}
           onChange={(e) => setQ(e.target.value)}
         />
       </div>
+      </form>
 
       {q.trim() && (
         <ul className="mt-2 max-h-64 overflow-y-auto rounded-xl border border-amber-400/30 bg-slate-950 text-left shadow-2xl">
