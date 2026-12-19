@@ -50,6 +50,10 @@ export const resources: ResourceArticle[] = [
             { heading: "Adapt captions to the platform and audience", paragraphs: [
         "The same message may need a different presentation on each platform. A video description can provide context, credits and links, while a short social caption may need only the central point and a clear prompt. Check the current publishing interface for link behaviour, formatting and display limits instead of assuming every platform works the same way.",
         "Consider the way people encounter the post. A person who sees it in a recommendation feed may not know the background, while an existing follower may already understand the topic. Include enough context for a new reader without repeating everything in the media. If the post is part of a series, identify the episode or topic so people can understand it when shared on its own."
+      ]},
+      { heading: "Practical examples and a repeatable review", paragraphs: [
+        "For example, a caption for a new editing feature can name the task, explain who may find it useful and show where to try it. A caption for a lesson can share one tip and tell readers what they will learn next. These details help people decide whether the post is relevant. They also make the caption useful when someone finds it without seeing the earlier posts in your series.",
+        "Keep a small record of captions that answer real questions from your audience. Note the topic, the format and the response you observed. Use those notes to plan future posts, but do not copy the same opening every time. Update examples when a product or platform changes. A caption should describe what is true today, not repeat an old claim because it once performed well."
       ]}
     ],
     references: [
@@ -97,6 +101,10 @@ export const resources: ResourceArticle[] = [
             { heading: "Create a repeatable thumbnail review", paragraphs: [
         "Before exporting, make a small preview and ask someone unfamiliar with the video what they think it is about. If their interpretation does not match the actual subject, simplify the visual or change the supporting words. This is a clarity check, not a prediction of click-through rate. Keep a note of the design choices so you can understand what changed between versions.",
         "Prepare a source folder containing the original photograph, licensed graphic assets, font information and editable project file. This makes corrections easier and helps the team confirm that every element can be used. When a video topic changes after the thumbnail is made, review the image again rather than assuming the old design still represents the final edit."
+      ]},
+      { heading: "Practical examples and a repeatable review", paragraphs: [
+        "For example, a cooking video about a quick pasta meal might use a clear image of the finished dish and a short phrase about the recipe. It does not need several arrows, tiny labels and unrelated pictures. A software tutorial might show the screen area that viewers will learn to use. In both cases, the visual should match the lesson and remain clear when reduced to a small preview.",
+        "Keep a simple review note for each design. Record the video topic, the main visual, the words used and the date of the review. If you later test another version, change one clear element at a time where the platform supports testing. Compare results over a useful period and consider the number of impressions. A small sample can change quickly, so avoid treating one result as a rule for every future video."
       ]}
     ],
     references: [
@@ -140,6 +148,10 @@ export const resources: ResourceArticle[] = [
             { heading: "Keep source files, permissions and context", paragraphs: [
         "Confirm that you have permission to edit and publish the original footage, including any music, stock clips, logos or appearances that require approval. Permission to use a recording in one place does not automatically cover every platform or commercial use. Keep the relevant licence or consent notes with the project so that the publishing team can check them later.",
         "Preserve the original recording and save the edit as a separate project. Record the source time range, any changes to captions and the export settings. If a short clip is taken from a longer discussion, include enough context to avoid changing the speaker's meaning. A clear title or caption can explain where the excerpt came from and point viewers to the full version when it is available."
+      ]},
+      { heading: "Practical examples and a repeatable review", paragraphs: [
+        "For example, a long tutorial may contain a short explanation of one setting. Start the clip with the problem the setting solves, show the steps and end with the result. Do not remove a warning that changes how the advice should be used. If the full tutorial contains extra detail, add a clear note that points viewers to it. This gives the short clip a complete message without pretending it covers the whole subject.",
+        "Create a review copy before you publish. Ask a person who did not edit the clip to watch it once without the full video. Ask what they think the speaker meant and whether any step was unclear. If they misunderstand the point, add context or choose a better section. Keep the original file, project file and final export in separate folders. A clear file name with the topic and version date can save time when you need to make a correction."
       ]}
     ],
     references: [
@@ -183,6 +195,10 @@ export const resources: ResourceArticle[] = [
             { heading: "Deliver the right image to each screen", paragraphs: [
         "A compressed file is only useful when the page serves an appropriate size. Avoid sending a very large image to a small card or thumbnail. Where the website supports responsive images, provide multiple widths so the browser can select a suitable source for the available screen and layout. Keep intrinsic width and height information so the page can reserve space while the image loads.",
         "Use descriptive filenames and write alternative text for images that communicate information. If an image is purely decorative, an empty alternative text value may be more appropriate than repeating nearby text. After publishing, inspect the page on a phone and a desktop connection. Check both visual quality and loading behaviour, because the best compression setting depends on the image and its actual use."
+      ]},
+      { heading: "Practical examples and a repeatable review", paragraphs: [
+        "For example, a small profile image may look fine as a compact JPEG or WebP, while a logo with a clear background may need a format that keeps transparency. A chart with thin lines and small labels needs a careful visual check after compression. Compare the original and new file side by side at the size used on the page. Look for fuzzy text, rough edges, colour bands and details that have disappeared.",
+        "Keep a short note of the settings that worked for each image type. Record the source dimensions, output dimensions, format and final file size. This gives you a useful starting point for similar images later, but always check the result because photographs, screenshots and illustrations behave differently. Do not delete the original after making a smaller copy. You may need it for a larger screen, a print file or a new design."
       ]}
     ],
     references: [
