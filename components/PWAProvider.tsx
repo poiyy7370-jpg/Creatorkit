@@ -11,6 +11,7 @@ interface BeforeInstallPromptEvent extends Event {
 export default function PWAProvider() {
   const [installPrompt, setInstallPrompt] = useState<BeforeInstallPromptEvent | null>(null);
   const [showIOSHelp, setShowIOSHelp] = useState(false);
+  const [showManualHelp, setShowManualHelp] = useState(false);
   const [dismissed, setDismissed] = useState(true);
 
   useEffect(() => {
@@ -68,6 +69,23 @@ export default function PWAProvider() {
     setDismissed(true);
   };
 
+  useEffect(() => {
+    const handleInstallRequest = async () => {
+      if (installPrompt) {
+        await installPrompt.prompt();
+        const choice = await installPrompt.userChoice;
+        if (choice.outcome === "accepted") setInstallPrompt(null);
+        return;
+      }
+      const isIOS = /iphone|ipad|ipod/i.test(window.navigator.userAgent);
+      if (isIOS) setShowIOSHelp(true);
+      else setShowManualHelp(true);
+      setDismissed(false);
+    };
+    window.addEventListener("creatorkit:install", handleInstallRequest);
+    return () => window.removeEventListener("creatorkit:install", handleInstallRequest);
+  }, [installPrompt]);
+
   const install = async () => {
     if (!installPrompt) return;
     await installPrompt.prompt();
@@ -75,7 +93,7 @@ export default function PWAProvider() {
     if (choice.outcome === "accepted") setInstallPrompt(null);
   };
 
-  if (dismissed || (!installPrompt && !showIOSHelp)) return null;
+  if (dismissed || (!installPrompt && !showIOSHelp && !showManualHelp)) return null;
 
   return (
     <aside
@@ -89,8 +107,10 @@ export default function PWAProvider() {
         <p className="text-sm font-bold text-white">Use CreatorKit like an app</p>
         <p className="mt-0.5 text-xs leading-relaxed text-slate-300">
           {showIOSHelp && !installPrompt
-            ? "Tap Share in Safari, then choose Add to Home Screen."
-            : "Install CreatorKit on your phone for quick access."}
+            ? "In Safari, tap Share, then choose Add to Home Screen."
+            : showManualHelp && !installPrompt
+              ? "Open your browser menu (⋮) and choose Install app or Add to Home screen."
+              : "Install CreatorKit on your phone for quick access."}
         </p>
       </div>
       {installPrompt && (
