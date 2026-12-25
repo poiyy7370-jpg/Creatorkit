@@ -233,6 +233,75 @@ export default function Home() {
         </div>
       </section>
 
+      <section aria-labelledby="choose-workflow" className="space-y-6">
+        <div>
+          <h2 id="choose-workflow" className="text-3xl font-extrabold text-white">Choose the Right Tool for Your Creative Workflow</h2>
+          <p className="mt-3 max-w-3xl leading-8 text-slate-300">
+            Different creative tasks need different tools. A useful workflow starts by identifying the result you need, checking the requirements of the platform where you will publish, and choosing a tool that supports that task. CreatorKit groups its tools by common work areas so you can compare options before opening a tool.
+          </p>
+        </div>
+        <div className="grid gap-5 md:grid-cols-2">
+          <article className="rounded-2xl border border-white/10 bg-slate-900/70 p-6">
+            <h3 className="text-xl font-bold text-white">Writing and text preparation</h3>
+            <p className="mt-3 leading-7 text-slate-300">
+              Text tools help with the preparation and review of written material. A word counter can help you check the length of an article, assignment or script. A character counter is useful when a profile, caption or title has a length limit. Generators for video titles, descriptions, hashtags, tags, captions and scripts can provide starting ideas, but the final wording should always match the actual content you plan to publish.
+            </p>
+            <p className="mt-3 leading-7 text-slate-300">
+              For better results, enter a specific topic and audience rather than a broad one-word prompt. Review every suggestion, remove unsupported claims, and add details that only you know about your project. Generated text is a draft for editing, not a substitute for checking facts or understanding your audience.
+            </p>
+            <Link href="/tools" className="mt-4 inline-flex font-semibold text-amber-400 hover:text-amber-300">Explore text and writing tools →</Link>
+          </article>
+          <article className="rounded-2xl border border-white/10 bg-slate-900/70 p-6">
+            <h3 className="text-xl font-bold text-white">Images and visual design</h3>
+            <p className="mt-3 leading-7 text-slate-300">
+              Image tools support practical preparation tasks such as resizing, compression, thumbnail creation, collages, watermarks, background adjustments and file conversion. Before changing an image, keep an original copy. Choose dimensions based on the destination, check that important details remain visible, and inspect the exported file at the size where people will actually see it.
+            </p>
+            <p className="mt-3 leading-7 text-slate-300">
+              Compression settings involve a balance between file size and visual quality. A smaller file is not automatically a better image if text becomes hard to read or important detail disappears. Compare the result with the original before using it on a website, in a presentation or on a social profile.
+            </p>
+            <Link href="/tools" className="mt-4 inline-flex font-semibold text-amber-400 hover:text-amber-300">Explore image tools →</Link>
+          </article>
+          <article className="rounded-2xl border border-white/10 bg-slate-900/70 p-6">
+            <h3 className="text-xl font-bold text-white">Video and audio workflows</h3>
+            <p className="mt-3 leading-7 text-slate-300">
+              Video utilities can help prepare clips, extract frames or audio, compress files, convert supported formats and draft subtitles. Start with a copy of the source file and confirm that the output format is accepted by the platform or editing application you intend to use. For short-form clips, review the beginning and ending carefully so the selected section has context and does not cut off an important point.
+            </p>
+            <p className="mt-3 leading-7 text-slate-300">
+              Automated subtitles and scripts need human review. Check names, technical terms, punctuation and timing against the original recording. A transcript can improve accessibility, but inaccurate captions may confuse viewers. Always preview the exported media before publishing or sharing it.
+            </p>
+            <Link href="/tools" className="mt-4 inline-flex font-semibold text-amber-400 hover:text-amber-300">Explore video tools →</Link>
+          </article>
+          <article className="rounded-2xl border border-white/10 bg-slate-900/70 p-6">
+            <h3 className="text-xl font-bold text-white">Files, QR codes and everyday utilities</h3>
+            <p className="mt-3 leading-7 text-slate-300">
+              CreatorKit also includes utilities for QR codes and document workflows, including extracting text from supported images or PDFs and converting between image and PDF formats. Check the source file before processing it, make sure you have permission to use its contents, and compare extracted text with the original because OCR can misread small, blurred or complex text.
+            </p>
+            <p className="mt-3 leading-7 text-slate-300">
+              A QR code stores the text or destination supplied when it is created. Scan the downloaded code with a phone before printing it, and confirm that the destination is correct. If the destination changes later, create and test an updated code rather than assuming an existing static code will update itself.
+            </p>
+            <Link href="/tools" className="mt-4 inline-flex font-semibold text-amber-400 hover:text-amber-300">Browse all CreatorKit utilities →</Link>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="responsible-use" className="rounded-3xl border border-amber-400/20 bg-slate-900/70 p-7 sm:p-9">
+        <h2 id="responsible-use" className="text-2xl font-extrabold text-white">Review Your Results Before Publishing</h2>
+        <p className="mt-4 leading-8 text-slate-300">
+          Online tools can make routine tasks faster, but the person publishing the result remains responsible for its accuracy, quality and suitability. Read generated copy aloud, check that titles and captions describe the real content, and verify links and contact details. For images and videos, inspect the complete export rather than relying only on a small preview. For extracted text, compare important names, numbers and dates with the source document.
+        </p>
+        <p className="mt-4 leading-8 text-slate-300">
+          Platform requirements can change, and a suggested size, title or format may not be suitable for every account or publication. Use the official guidance from the destination platform when an exact technical limit matters. CreatorKit provides practical browser-based utilities and educational guidance; it does not guarantee search rankings, audience growth, engagement, monetization or approval by another service.
+        </p>
+        <p className="mt-4 leading-8 text-slate-300">
+          Many CreatorKit file tools perform processing in your browser. The exact behavior depends on the individual tool and the file format it supports. Keep a backup of important source files, avoid uploading sensitive material to services you do not trust, and read the Privacy Policy for information about website data and optional analytics preferences.
+        </p>
+        <div className="mt-5 flex flex-wrap gap-4">
+          <Link href="/privacy-policy" className="font-semibold text-amber-400 hover:text-amber-300">Privacy Policy →</Link>
+          <Link href="/editorial-policy" className="font-semibold text-amber-400 hover:text-amber-300">Editorial Policy →</Link>
+          <Link href="/contact" className="font-semibold text-amber-400 hover:text-amber-300">Contact the team →</Link>
+        </div>
+      </section>
+
       <section className="rounded-3xl border border-amber-400/20 bg-slate-900 p-7 sm:p-10">
         <div className="mx-auto max-w-3xl">
           <p className="text-sm font-bold uppercase tracking-widest text-amber-400">
