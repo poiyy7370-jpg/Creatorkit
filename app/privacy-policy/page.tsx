@@ -94,10 +94,13 @@ export default function PrivacyPolicyPage() {
             visits to this website or other websites. Google's use of advertising
             cookies enables Google and its partners to serve ads based on visits
             to this site and/or other sites. Visitors may opt out of personalized
-            advertising through Google Ads Settings or visit AboutAds.info to opt
-            out of some third-party vendors' use of cookies for personalized
-            advertising. For more information, read how Google uses information
-            from sites or apps that use its services. Where required, the site
+            advertising through{" "}
+            <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer" className="text-amber-400 underline">Google Ads Settings</a>
+            {" "}or visit{" "}
+            <a href="https://www.aboutads.info/" target="_blank" rel="noopener noreferrer" className="text-amber-400 underline">AboutAds.info</a>
+            {" "}to opt out of some third-party vendors' use of cookies for
+            personalized advertising. For more information, read{" "}
+            <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer" className="text-amber-400 underline">how Google uses information from sites or apps that use its services</a>. Where required, the site
             owner must configure a Google-certified consent-management platform
             (CMP) and applicable regional consent settings in the AdSense account.
             The site's analytics preference banner is not a substitute for that CMP.
