@@ -30,7 +30,7 @@ export default function PrivacyPolicyPage() {
           <h1 className="mb-5 text-4xl font-extrabold text-white sm:text-5xl">
             Privacy <span className="gold-text">Policy</span>
           </h1>
-          <p className="text-slate-400">Last updated: December 14, 2026</p>
+          <p className="text-slate-400">Last updated: December 26, 2026</p>
         </div>
 
         <section className="mb-8 rounded-2xl border border-amber-400/20 bg-slate-900 p-7">
@@ -87,12 +87,23 @@ export default function PrivacyPolicyPage() {
             until the site owner enables it after checking the AdSense account,
             publisher details and applicable consent requirements. If advertising
             is enabled, Google and its partners may process information and use
-            cookies or similar technologies for ad delivery, measurement and
-            personalization subject to the visitor's location, choices and
-            Google's settings. Where required, the site owner must configure a
-            Google-certified consent-management platform (CMP) and applicable
-            regional consent settings in the AdSense account. The site's analytics
-            preference banner is not a substitute for that CMP.
+            cookies, web beacons, IP addresses and similar identifiers for ad
+            delivery, measurement and personalization, subject to the visitor's
+            location, choices and Google's settings. Third-party vendors,
+            including Google, may use cookies to serve ads based on a user's prior
+            visits to this website or other websites. Google's use of advertising
+            cookies enables Google and its partners to serve ads based on visits
+            to this site and/or other sites. Visitors may opt out of personalized
+            advertising through{" "}
+            <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer" className="text-amber-400 underline">Google Ads Settings</a>
+            {" "}or visit{" "}
+            <a href="https://www.aboutads.info/" target="_blank" rel="noopener noreferrer" className="text-amber-400 underline">AboutAds.info</a>
+            {" "}to opt out of some third-party vendors' use of cookies for
+            personalized advertising. For more information, read{" "}
+            <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer" className="text-amber-400 underline">how Google uses information from sites or apps that use its services</a>. Where required, the site
+            owner must configure a Google-certified consent-management platform
+            (CMP) and applicable regional consent settings in the AdSense account.
+            The site's analytics preference banner is not a substitute for that CMP.
           </p>
         </section>
 
