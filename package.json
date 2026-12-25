@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "next lint",
     "audit:site": "node scripts/site-audit.mjs",
-    "audit:links": "node scripts/internal-link-audit.mjs"
+    "audit:links": "node scripts/internal-link-audit.mjs",
+    "audit:live-links": "node scripts/check-live-internal-links.mjs"
   },
   "dependencies": {
     "@ffmpeg/ffmpeg": "^0.12.15",

@@ -1,0 +1,26 @@
+name: Internal link health check
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "23 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-internal-links:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Crawl production sitemap and verify internal links
+        run: node scripts/check-live-internal-links.mjs
+        env:
+          SITE_URL: https://creatorkit-three.vercel.app
