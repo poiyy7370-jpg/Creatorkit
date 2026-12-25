@@ -41,6 +41,7 @@ const nav = [
   ["Resources", "/resources"],
   ["About", "/about"],
   ["Contact", "/contact"],
+  ["Install App", "/install"],
 ] as const;
 
 const companyLinks = [
@@ -52,6 +53,7 @@ const companyLinks = [
   ["Terms & Conditions", "/terms"],
   ["Disclaimer", "/disclaimer"],
   ["HTML Sitemap", "/sitemap"],
+  ["Install CreatorKit", "/install"],
 ] as const;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -90,7 +92,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               </div>
             </Link>
             <nav aria-label="Main" className="hidden items-center gap-6 text-sm font-semibold md:flex">
-              {nav.map(([label, href]) => <Link key={href} href={href} className="transition-colors hover:text-amber-400">{label}</Link>)}
+              {nav.map(([label, href]) => <Link key={href} href={href} className={label === "Install App" ? "rounded-lg bg-amber-400 px-3 py-2 font-extrabold text-black transition-colors hover:bg-amber-300" : "transition-colors hover:text-amber-400"}>{label}</Link>)}
             </nav>
             <MobileMenu links={nav} />
           </div>
