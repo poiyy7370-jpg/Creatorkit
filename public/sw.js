@@ -1,4 +1,4 @@
-const CACHE_NAME = "creatorkit-pwa-v3";
+const CACHE_NAME = "creatorkit-pwa-v4";
 const OFFLINE_URL = "/offline";
 
 self.addEventListener("install", (event) => {
@@ -25,6 +25,7 @@ self.addEventListener("fetch", (event) => {
   if (url.origin !== self.location.origin) return;
   if (url.pathname.startsWith("/api/") || url.pathname.startsWith("/_next/data/")) return;
 
+  // Always request the latest document. The offline page is the navigation fallback.
   if (request.mode === "navigate") {
     event.respondWith(
       fetch(request).catch(async () => {
@@ -35,7 +36,8 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  if (url.pathname.startsWith("/_next/static/") || url.pathname.startsWith("/icons/") || /\.(?:png|jpg|jpeg|webp|svg|ico|css|js|woff2?)$/i.test(url.pathname)) {
+  // Next.js static chunks are content-hashed and safe to cache for their full lifetime.
+  if (url.pathname.startsWith("/_next/static/")) {
     event.respondWith(
       caches.match(request).then((cached) => {
         if (cached) return cached;
@@ -46,6 +48,23 @@ self.addEventListener("fetch", (event) => {
           }
           return response;
         });
+      })
+    );
+    return;
+  }
+
+  // Public assets may keep the same URL after an update. Prefer the network so an
+  // installed PWA receives the current logo, icons, styles and scripts; use cache offline.
+  if (url.pathname.startsWith("/icons/") || /\.(?:png|jpg|jpeg|webp|svg|ico|css|js|woff2?)$/i.test(url.pathname)) {
+    event.respondWith(
+      fetch(request).then((response) => {
+        if (response.ok && response.type === "basic") {
+          const copy = response.clone();
+          event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.put(request, copy)));
+        }
+        return response;
+      }).catch(async () => {
+        return (await caches.match(request)) || Response.error();
       })
     );
   }
